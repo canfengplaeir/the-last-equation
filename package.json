@@ -1,0 +1,14 @@
+{
+  "name": "the-last-equation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "THE LAST EQUATION — a 15-second, 4K native WebGL2/GLSL film: a Schwarzschild black hole devouring a gilded codex of mathematics.",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "preview": "node tools/serve.mjs",
+    "capture": "node tools/capture.mjs --app src/index.html --audio auto --out out/THE_LAST_EQUATION_4K_master.mp4 --review --report out/capture-report.json",
+    "capture:resume": "node tools/capture.mjs --app src/index.html --audio auto --out out/THE_LAST_EQUATION_4K_master.mp4 --review --resume --report out/capture-report.json",
+    "titles": "python tools/make_titles.py"
+  }
+}

@@ -1,0 +1,3687 @@
+{
+ "newton_grav": {
+  "tex": "\\mathbf{F} = G\\,\\frac{m_{1}m_{2}}{r^{2}}\\,\\hat{\\mathbf{r}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 1
+   }
+  ]
+ },
+ "grav_poisson": {
+  "tex": "\\nabla^{2}\\Phi = 4\\pi G\\rho",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 1
+   }
+  ]
+ },
+ "kepler3": {
+  "tex": "T^{2} = \\frac{4\\pi^{2}a^{3}}{GM}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 1
+   }
+  ]
+ },
+ "escape_velocity": {
+  "tex": "v_{\\mathrm{esc}} = \\sqrt{\\frac{2GM}{R}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 1
+   }
+  ]
+ },
+ "orbital_velocity": {
+  "tex": "v_{\\mathrm{orb}} = \\sqrt{\\frac{GM}{r}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 1
+   }
+  ]
+ },
+ "tidal_accel": {
+  "tex": "\\Delta a = \\frac{2GM\\,\\ell}{r^{3}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 1
+   }
+  ]
+ },
+ "gauss_grav": {
+  "tex": "\\oint_{\\partial V}\\mathbf{g}\\cdot d\\mathbf{A} = -4\\pi G M_{\\mathrm{enc}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 1
+   }
+  ]
+ },
+ "efe": {
+  "tex": "G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^{4}}\\,T_{\\mu\\nu}",
+  "uses": []
+ },
+ "efe_expanded": {
+  "tex": "R_{\\mu\\nu} - \\tfrac{1}{2}R\\,g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^{4}}\\,T_{\\mu\\nu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 6
+   }
+  ]
+ },
+ "efe_brace": {
+  "tex": "\\underbrace{R_{\\mu\\nu} - \\tfrac{1}{2}R\\,g_{\\mu\\nu}}_{G_{\\mu\\nu}} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^{4}}\\,T_{\\mu\\nu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 2
+   }
+  ]
+ },
+ "einstein_tensor": {
+  "tex": "G_{\\mu\\nu} = R_{\\mu\\nu} - \\tfrac{1}{2}R\\,g_{\\mu\\nu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 2
+   }
+  ]
+ },
+ "eh_action": {
+  "tex": "S_{\\mathrm{EH}} = \\frac{c^{4}}{16\\pi G}\\int d^{4}x\\,\\sqrt{-g}\\,\\left(R - 2\\Lambda\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 3
+   }
+  ]
+ },
+ "bianchi": {
+  "tex": "\\nabla^{\\mu}G_{\\mu\\nu} = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 2
+   }
+  ]
+ },
+ "bianchi_diff": {
+  "tex": "\\nabla_{[\\lambda}R_{\\mu\\nu]\\rho\\sigma} = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 2
+   }
+  ]
+ },
+ "tmunu": {
+  "tex": "T^{\\mu\\nu} = \\frac{2}{\\sqrt{-g}}\\,\\frac{\\delta\\left(\\sqrt{-g}\\,\\mathcal{L}_{\\mathrm{m}}\\right)}{\\delta g_{\\mu\\nu}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 2
+   },
+   {
+    "channel": "R",
+    "row": 52
+   }
+  ]
+ },
+ "conservation": {
+  "tex": "\\nabla_{\\mu}T^{\\mu\\nu} = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 2
+   },
+   {
+    "channel": "R",
+    "row": 52
+   }
+  ]
+ },
+ "adm_constraint": {
+  "tex": "{}^{(3)}R + K^{2} - K_{ij}K^{ij} = \\frac{16\\pi G}{c^{2}}\\,\\rho",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 3
+   }
+  ]
+ },
+ "adm_momentum": {
+  "tex": "D_{j}\\left(K^{ij} - h^{ij}K\\right) = \\frac{8\\pi G}{c^{3}}\\,j^{i}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 3
+   }
+  ]
+ },
+ "schwarzschild": {
+  "tex": "ds^{2} = -\\left(1-\\frac{r_{s}}{r}\\right)c^{2}dt^{2} + \\left(1-\\frac{r_{s}}{r}\\right)^{-1}dr^{2} + r^{2}d\\Omega^{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 4
+   }
+  ]
+ },
+ "rs": {
+  "tex": "r_{s} = \\frac{2GM}{c^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 4
+   }
+  ]
+ },
+ "kerr_horizon": {
+  "tex": "r_{\\pm} = \\frac{GM}{c^{2}} \\pm \\sqrt{\\left(\\frac{GM}{c^{2}}\\right)^{2} - \\left(\\frac{J}{Mc}\\right)^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 4
+   }
+  ]
+ },
+ "isco": {
+  "tex": "r_{\\mathrm{ISCO}} = \\frac{6GM}{c^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 4
+   }
+  ]
+ },
+ "geodesic": {
+  "tex": "\\frac{d^{2}x^{\\mu}}{d\\tau^{2}} + \\Gamma^{\\mu}_{\\alpha\\beta}\\frac{dx^{\\alpha}}{d\\tau}\\frac{dx^{\\beta}}{d\\tau} = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 5
+   }
+  ]
+ },
+ "christoffel": {
+  "tex": "\\Gamma^{\\lambda}_{\\mu\\nu} = \\tfrac{1}{2}g^{\\lambda\\rho}\\left(\\partial_{\\mu}g_{\\nu\\rho} + \\partial_{\\nu}g_{\\rho\\mu} - \\partial_{\\rho}g_{\\mu\\nu}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 5
+   }
+  ]
+ },
+ "riemann": {
+  "tex": "R^{\\rho}{}_{\\sigma\\mu\\nu} = \\partial_{\\mu}\\Gamma^{\\rho}_{\\nu\\sigma} - \\partial_{\\nu}\\Gamma^{\\rho}_{\\mu\\sigma} + \\Gamma^{\\rho}_{\\mu\\lambda}\\Gamma^{\\lambda}_{\\nu\\sigma} - \\Gamma^{\\rho}_{\\nu\\lambda}\\Gamma^{\\lambda}_{\\mu\\sigma}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 6
+   }
+  ]
+ },
+ "ricci": {
+  "tex": "R_{\\mu\\nu} = R^{\\rho}{}_{\\mu\\rho\\nu},\\qquad R = g^{\\mu\\nu}R_{\\mu\\nu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 6
+   }
+  ]
+ },
+ "weyl": {
+  "tex": "C_{\\mu\\nu\\rho\\sigma} = R_{\\mu\\nu\\rho\\sigma} - \\frac{2}{n-2}\\left(g_{\\mu[\\rho}R_{\\sigma]\\nu} - g_{\\nu[\\rho}R_{\\sigma]\\mu}\\right) + \\frac{2}{(n-1)(n-2)}\\,R\\,g_{\\mu[\\rho}g_{\\sigma]\\nu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 6
+   }
+  ]
+ },
+ "ray_chor": {
+  "tex": "\\dot{\\theta} = -\\tfrac{1}{3}\\theta^{2} - \\sigma_{\\mu\\nu}\\sigma^{\\mu\\nu} + \\omega_{\\mu\\nu}\\omega^{\\mu\\nu} - R_{\\mu\\nu}u^{\\mu}u^{\\nu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 6
+   }
+  ]
+ },
+ "frame_drag": {
+  "tex": "\\omega_{\\mathrm{LT}} = \\frac{2GJ}{c^{2}r^{3}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 4
+   }
+  ]
+ },
+ "redshift_static": {
+  "tex": "1 + z = \\left(1-\\frac{r_{s}}{r}\\right)^{-1/2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 4
+   }
+  ]
+ },
+ "photon_sphere": {
+  "tex": "r_{\\mathrm{ph}} = \\frac{3GM}{c^{2}},\\qquad b_{c} = \\frac{3\\sqrt{3}\\,GM}{c^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 4
+   }
+  ]
+ },
+ "quadrupole": {
+  "tex": "P = \\frac{G}{5c^{5}}\\left\\langle \\dddot{Q}_{ij}\\,\\dddot{Q}_{ij}\\right\\rangle",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 3
+   }
+  ]
+ },
+ "wave_eq": {
+  "tex": "\\Box\\,\\bar{h}_{\\mu\\nu} = -\\frac{16\\pi G}{c^{4}}\\,T_{\\mu\\nu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 3
+   }
+  ]
+ },
+ "htrace": {
+  "tex": "\\bar{h}_{\\mu\\nu} = h_{\\mu\\nu} - \\tfrac{1}{2}\\eta_{\\mu\\nu}h",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 3
+   }
+  ]
+ },
+ "kerr_sigma": {
+  "tex": "\\rho^{2} = r^{2} + a^{2}\\cos^{2}\\theta",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 5
+   }
+  ]
+ },
+ "kerr_delta": {
+  "tex": "\\Delta = r^{2} - r_{s}r + a^{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 5
+   }
+  ]
+ },
+ "kerr_a": {
+  "tex": "a = \\frac{J}{Mc}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 5
+   }
+  ]
+ },
+ "flrw_metric": {
+  "tex": "ds^{2} = -c^{2}dt^{2} + a(t)^{2}\\left[\\frac{dr^{2}}{1-kr^{2}} + r^{2}d\\Omega^{2}\\right]",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 5
+   },
+   {
+    "channel": "R",
+    "row": 57
+   }
+  ]
+ },
+ "schrodinger": {
+  "tex": "i\\hbar\\frac{\\partial}{\\partial t}\\Psi(\\mathbf{r},t) = \\left[-\\frac{\\hbar^{2}}{2m}\\nabla^{2} + V(\\mathbf{r},t)\\right]\\Psi(\\mathbf{r},t)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 9
+   }
+  ]
+ },
+ "schrodinger_short": {
+  "tex": "i\\hbar\\,\\frac{\\partial}{\\partial t}\\psi = \\hat{H}\\psi",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 10
+   }
+  ]
+ },
+ "tise": {
+  "tex": "\\hat{H}\\psi = E\\psi,\\qquad \\hat{H} = -\\frac{\\hbar^{2}}{2m}\\nabla^{2} + V(\\mathbf{r})",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 9
+   }
+  ]
+ },
+ "heisenberg": {
+  "tex": "\\Delta x\\,\\Delta p \\ge \\frac{\\hbar}{2},\\qquad \\Delta E\\,\\Delta t \\ge \\frac{\\hbar}{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 10
+   }
+  ]
+ },
+ "heisenberg_ro": {
+  "tex": "\\sigma_{A}\\sigma_{B} \\ge \\tfrac{1}{2}\\left|\\left\\langle[\\hat{A},\\hat{B}]\\right\\rangle\\right|",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 10
+   }
+  ]
+ },
+ "commutator": {
+  "tex": "[\\hat{x}_{i},\\hat{p}_{j}] = i\\hbar\\,\\delta_{ij}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 10
+   }
+  ]
+ },
+ "heisenberg_eq": {
+  "tex": "\\frac{d\\hat{A}}{dt} = \\frac{i}{\\hbar}\\left[\\hat{H},\\hat{A}\\right] + \\frac{\\partial\\hat{A}}{\\partial t}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 10
+   }
+  ]
+ },
+ "ehrenfest": {
+  "tex": "m\\frac{d\\langle x\\rangle}{dt} = \\langle p\\rangle,\\qquad \\frac{d\\langle p\\rangle}{dt} = -\\left\\langle\\frac{\\partial V}{\\partial x}\\right\\rangle",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 10
+   }
+  ]
+ },
+ "dirac": {
+  "tex": "\\left(i\\hbar\\gamma^{\\mu}\\partial_{\\mu} - mc\\right)\\psi(\\mathbf{x},t) = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 11
+   }
+  ]
+ },
+ "gamma": {
+  "tex": "\\{\\gamma^{\\mu},\\gamma^{\\nu}\\} = 2\\eta^{\\mu\\nu}\\mathbf{1}_{4}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 11
+   }
+  ]
+ },
+ "dirac_adjoint": {
+  "tex": "\\bar{\\psi} = \\psi^{\\dagger}\\gamma^{0},\\qquad \\gamma^{0\\dagger} = \\gamma^{0}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 11
+   }
+  ]
+ },
+ "kg": {
+  "tex": "\\left(\\Box + \\frac{m^{2}c^{2}}{\\hbar^{2}}\\right)\\phi(\\mathbf{x},t) = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 11
+   }
+  ]
+ },
+ "born": {
+  "tex": "P(\\mathbf{x}) = |\\psi(\\mathbf{x})|^{2},\\qquad \\int_{\\mathbb{R}^{3}}|\\psi|^{2}\\,d^{3}x = 1",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 12
+   }
+  ]
+ },
+ "expect": {
+  "tex": "\\langle \\hat{A}\\rangle = \\int \\psi^{*}(\\mathbf{x})\\,\\hat{A}\\,\\psi(\\mathbf{x})\\,d^{3}x",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 12
+   }
+  ]
+ },
+ "qm_continuity": {
+  "tex": "\\frac{\\partial\\rho}{\\partial t} + \\nabla\\cdot\\mathbf{j} = 0,\\qquad \\mathbf{j} = \\frac{\\hbar}{2mi}\\left(\\psi^{*}\\nabla\\psi - \\psi\\nabla\\psi^{*}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 12
+   }
+  ]
+ },
+ "planck": {
+  "tex": "E = h\\nu = \\hbar\\omega,\\qquad \\lambda = \\frac{h}{p}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 9
+   }
+  ]
+ },
+ "energy_momentum": {
+  "tex": "E^{2} = p^{2}c^{2} + m^{2}c^{4}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 9
+   }
+  ]
+ },
+ "gamma_rel": {
+  "tex": "\\gamma = \\frac{1}{\\sqrt{1-\\beta^{2}}},\\qquad \\beta = \\frac{v}{c}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 9
+   }
+  ]
+ },
+ "four_momentum": {
+  "tex": "p^{\\mu} = \\left(\\frac{E}{c},\\,\\mathbf{p}\\right),\\qquad p_{\\mu}p^{\\mu} = -m^{2}c^{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 9
+   }
+  ]
+ },
+ "photoelectric": {
+  "tex": "K_{\\max} = h\\nu - W",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 9
+   }
+  ]
+ },
+ "hydrogen": {
+  "tex": "E_{n} = -\\frac{m_{e}e^{4}}{8\\varepsilon_{0}^{2}h^{2}n^{2}} = -\\frac{13.6057\\,\\mathrm{eV}}{n^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 12
+   }
+  ]
+ },
+ "bohr": {
+  "tex": "a_{0} = \\frac{4\\pi\\varepsilon_{0}\\hbar^{2}}{m_{e}e^{2}} \\approx 5.29177\\times10^{-11}\\,\\mathrm{m}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 12
+   }
+  ]
+ },
+ "rydberg": {
+  "tex": "\\frac{1}{\\lambda} = R_{\\infty}\\left(\\frac{1}{n_{1}^{2}} - \\frac{1}{n_{2}^{2}}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 12
+   }
+  ]
+ },
+ "fine_structure": {
+  "tex": "\\alpha = \\frac{e^{2}}{4\\pi\\varepsilon_{0}\\hbar c} \\approx \\frac{1}{137.035999}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 12
+   }
+  ]
+ },
+ "pauli": {
+  "tex": "\\sigma_{x}=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix},\\quad \\sigma_{y}=\\begin{pmatrix}0&-i\\\\i&0\\end{pmatrix},\\quad \\sigma_{z}=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 13
+   }
+  ]
+ },
+ "spin": {
+  "tex": "\\hat{\\mathbf{S}} = \\tfrac{1}{2}\\hbar\\,\\boldsymbol{\\sigma},\\qquad S_{z} = \\pm\\tfrac{1}{2}\\hbar",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 11
+   }
+  ]
+ },
+ "spinor": {
+  "tex": "\\psi = \\begin{pmatrix}\\phi\\\\\\chi\\end{pmatrix},\\qquad \\psi^{\\dagger}\\psi = |\\phi|^{2} + |\\chi|^{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 11
+   }
+  ]
+ },
+ "orbital": {
+  "tex": "\\psi_{nlm}(r,\\theta,\\phi) = R_{nl}(r)\\,Y_{lm}(\\theta,\\phi)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 13
+   }
+  ]
+ },
+ "qho": {
+  "tex": "E_{n} = \\hbar\\omega\\left(n + \\tfrac{1}{2}\\right),\\qquad n = 0,1,2,\\dots",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 13
+   }
+  ]
+ },
+ "ladder": {
+  "tex": "\\hat{a} = \\sqrt{\\frac{m\\omega}{2\\hbar}}\\left(\\hat{x} + \\frac{i\\hat{p}}{m\\omega}\\right),\\qquad \\hat{a}^{\\dagger}|n\\rangle = \\sqrt{n+1}\\,|n+1\\rangle",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 13
+   }
+  ]
+ },
+ "angular": {
+  "tex": "[\\hat{L}_{i},\\hat{L}_{j}] = i\\hbar\\,\\varepsilon_{ijk}\\hat{L}_{k},\\qquad \\hat{L}^{2}|lm\\rangle = \\hbar^{2}l(l+1)|lm\\rangle",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 13
+   }
+  ]
+ },
+ "density": {
+  "tex": "\\hat{\\rho} = \\sum_{k}p_{k}\\,|\\psi_{k}\\rangle\\langle\\psi_{k}|,\\qquad i\\hbar\\,\\dot{\\hat{\\rho}} = [\\hat{H},\\hat{\\rho}]",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 14
+   }
+  ]
+ },
+ "vn_entropy": {
+  "tex": "S = -k_{B}\\operatorname{Tr}\\left(\\hat{\\rho}\\ln\\hat{\\rho}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 14
+   }
+  ]
+ },
+ "chsh": {
+  "tex": "\\left|E(a,b) - E(a,b') + E(a',b) + E(a',b')\\right| \\le 2",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 14
+   }
+  ]
+ },
+ "qhall": {
+  "tex": "\\sigma_{xy} = \\nu\\,\\frac{e^{2}}{h},\\qquad \\nu\\in\\mathbb{Z}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 14
+   }
+  ]
+ },
+ "fermi_golden": {
+  "tex": "\\Gamma_{i\\to f} = \\frac{2\\pi}{\\hbar}\\left|\\langle f|\\hat{H}'|i\\rangle\\right|^{2}\\rho(E_{f})",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 14
+   }
+  ]
+ },
+ "occ": {
+  "tex": "\\bar{n}(\\varepsilon) = \\frac{1}{e^{(\\varepsilon-\\mu)/k_{B}T} \\pm 1}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 15
+   },
+   {
+    "channel": "R",
+    "row": 26
+   }
+  ]
+ },
+ "second_quant": {
+  "tex": "\\{\\hat{a}_{i},\\hat{a}_{j}^{\\dagger}\\} = \\delta_{ij},\\qquad \\hat{n}_{i} = \\hat{a}_{i}^{\\dagger}\\hat{a}_{i}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 15
+   },
+   {
+    "channel": "R",
+    "row": 26
+   }
+  ]
+ },
+ "bose_stat": {
+  "tex": "[\\hat{a}_{i},\\hat{a}_{j}^{\\dagger}] = \\delta_{ij},\\qquad \\hat{n}_{i} = \\hat{a}_{i}^{\\dagger}\\hat{a}_{i}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 15
+   },
+   {
+    "channel": "R",
+    "row": 29
+   }
+  ]
+ },
+ "path_integral": {
+  "tex": "\\langle\\phi_{f}|e^{-i\\hat{H}T/\\hbar}|\\phi_{i}\\rangle = \\int_{\\phi_{i}}^{\\phi_{f}}\\mathcal{D}\\phi\\;e^{\\,iS[\\phi]/\\hbar}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 53
+   }
+  ]
+ },
+ "partition_path": {
+  "tex": "Z = \\int\\mathcal{D}\\phi\\;e^{-S_{E}[\\phi]/\\hbar}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 53
+   }
+  ]
+ },
+ "propagator": {
+  "tex": "D_{F}(x-y) = \\int\\frac{d^{4}k}{(2\\pi)^{4}}\\,\\frac{i\\,e^{-ik\\cdot(x-y)}}{k^{2}-m^{2}+i\\epsilon}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 53
+   }
+  ]
+ },
+ "qft_dirac_lag": {
+  "tex": "\\mathcal{L}_{D} = \\bar{\\psi}\\left(i\\gamma^{\\mu}\\partial_{\\mu} - m\\right)\\psi",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 52
+   }
+  ]
+ },
+ "kg_lag": {
+  "tex": "\\mathcal{L}_{KG} = \\tfrac{1}{2}\\,\\partial_{\\mu}\\phi\\,\\partial^{\\mu}\\phi - \\tfrac{1}{2}m^{2}\\phi^{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 52
+   }
+  ]
+ },
+ "virasoro": {
+  "tex": "[L_{m},L_{n}] = (m-n)L_{m+n} + \\frac{c}{12}\\,m(m^{2}-1)\\,\\delta_{m+n,0}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 53
+   }
+  ]
+ },
+ "ng_action": {
+  "tex": "S_{\\mathrm{NG}} = -T\\int d^{2}\\sigma\\,\\sqrt{-\\det\\left(\\partial_{a}X^{\\mu}\\,\\partial_{b}X_{\\mu}\\right)}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 53
+   }
+  ]
+ },
+ "ads_cft": {
+  "tex": "Z_{\\mathrm{CFT}}[\\phi_{0}] = Z_{\\mathrm{AdS}}\\left[\\phi|_{\\partial} = \\phi_{0}\\right]",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 53
+   }
+  ]
+ },
+ "bekenstein_bound": {
+  "tex": "S \\le \\frac{2\\pi k_{B}RE}{\\hbar c}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 54
+   }
+  ]
+ },
+ "unruh": {
+  "tex": "T_{U} = \\frac{\\hbar a}{2\\pi k_{B}c}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 54
+   }
+  ]
+ },
+ "hawking_kappa": {
+  "tex": "T_{H} = \\frac{\\hbar\\kappa}{2\\pi k_{B}c}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 54
+   }
+  ]
+ },
+ "wdw_expanded": {
+  "tex": "\\left[-16\\pi G\\hbar^{2}G_{ijkl}\\frac{\\delta^{2}}{\\delta h_{ij}\\delta h_{kl}} - \\frac{\\sqrt{h}}{16\\pi G}\\left({}^{(3)}R - 2\\Lambda\\right) + \\hat{\\mathcal{H}}_{\\mathrm{m}}\\right]\\Psi[h_{ij}] = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 54
+   }
+  ]
+ },
+ "wdw_short": {
+  "tex": "\\hat{\\mathcal{H}}\\,\\Psi[h_{ij}] = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 54
+   },
+   {
+    "channel": "R",
+    "row": 63
+   }
+  ]
+ },
+ "hamiltonian_constraint": {
+  "tex": "\\hat{H}_{\\perp}\\Psi[h_{ij}] = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 54
+   }
+  ]
+ },
+ "gauss_e": {
+  "tex": "\\nabla\\cdot\\mathbf{E} = \\frac{\\rho}{\\varepsilon_{0}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 17
+   }
+  ]
+ },
+ "gauss_b": {
+  "tex": "\\nabla\\cdot\\mathbf{B} = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 17
+   }
+  ]
+ },
+ "faraday": {
+  "tex": "\\nabla\\times\\mathbf{E} = -\\frac{\\partial\\mathbf{B}}{\\partial t}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 17
+   }
+  ]
+ },
+ "ampere": {
+  "tex": "\\nabla\\times\\mathbf{B} = \\mu_{0}\\mathbf{J} + \\frac{1}{c^{2}}\\frac{\\partial\\mathbf{E}}{\\partial t}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 17
+   }
+  ]
+ },
+ "maxwell_cov": {
+  "tex": "\\partial_{\\mu}F^{\\mu\\nu} = \\mu_{0}J^{\\nu},\\qquad \\partial_{[\\lambda}F_{\\mu\\nu]} = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 18
+   }
+  ]
+ },
+ "field_tensor": {
+  "tex": "F_{\\mu\\nu} = \\partial_{\\mu}A_{\\nu} - \\partial_{\\nu}A_{\\mu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 18
+   }
+  ]
+ },
+ "em_lag": {
+  "tex": "\\mathcal{L}_{\\mathrm{EM}} = -\\tfrac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu} - J^{\\mu}A_{\\mu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 18
+   }
+  ]
+ },
+ "em_lag_vec": {
+  "tex": "\\mathcal{L}_{\\mathrm{EM}} = \\tfrac{\\varepsilon_{0}}{2}\\left(\\mathbf{E}^{2} - c^{2}\\mathbf{B}^{2}\\right) - \\rho\\phi + \\mathbf{J}\\cdot\\mathbf{A}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 18
+   }
+  ]
+ },
+ "coulomb": {
+  "tex": "\\mathbf{F} = \\frac{1}{4\\pi\\varepsilon_{0}}\\,\\frac{q_{1}q_{2}}{r^{2}}\\,\\hat{\\mathbf{r}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 17
+   }
+  ]
+ },
+ "lorentz": {
+  "tex": "\\mathbf{F} = q\\left(\\mathbf{E} + \\mathbf{v}\\times\\mathbf{B}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 17
+   }
+  ]
+ },
+ "poynting": {
+  "tex": "\\mathbf{S} = \\frac{1}{\\mu_{0}}\\,\\mathbf{E}\\times\\mathbf{B},\\qquad u = \\tfrac{\\varepsilon_{0}}{2}E^{2} + \\frac{B^{2}}{2\\mu_{0}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 19
+   }
+  ]
+ },
+ "poynting_thm": {
+  "tex": "\\frac{\\partial u}{\\partial t} + \\nabla\\cdot\\mathbf{S} = -\\mathbf{J}\\cdot\\mathbf{E}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 19
+   }
+  ]
+ },
+ "potentials": {
+  "tex": "\\mathbf{E} = -\\nabla\\phi - \\frac{\\partial\\mathbf{A}}{\\partial t},\\qquad \\mathbf{B} = \\nabla\\times\\mathbf{A}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 18
+   }
+  ]
+ },
+ "gauge": {
+  "tex": "A_{\\mu} \\to A_{\\mu} + \\partial_{\\mu}\\chi",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 18
+   }
+  ]
+ },
+ "larmor": {
+  "tex": "P = \\frac{q^{2}a^{2}}{6\\pi\\varepsilon_{0}c^{3}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 20
+   }
+  ]
+ },
+ "larmor_rel": {
+  "tex": "P = \\frac{q^{2}\\gamma^{6}}{6\\pi\\varepsilon_{0}c^{3}}\\left(a^{2} - \\frac{(\\mathbf{v}\\times\\mathbf{a})^{2}}{c^{2}}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 20
+   }
+  ]
+ },
+ "ab_phase": {
+  "tex": "\\Delta\\varphi = \\frac{q}{\\hbar}\\oint_{C}\\mathbf{A}\\cdot d\\boldsymbol{\\ell}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 20
+   }
+  ]
+ },
+ "em_stress": {
+  "tex": "T^{\\mu\\nu} = \\varepsilon_{0}\\left(F^{\\mu\\alpha}F^{\\nu}{}_{\\alpha} - \\tfrac{1}{4}\\eta^{\\mu\\nu}F_{\\alpha\\beta}F^{\\alpha\\beta}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 19
+   }
+  ]
+ },
+ "plasma": {
+  "tex": "\\omega_{p} = \\sqrt{\\frac{ne^{2}}{\\varepsilon_{0}m_{e}}},\\qquad \\omega_{c} = \\frac{eB}{m_{e}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 21
+   }
+  ]
+ },
+ "drude": {
+  "tex": "\\sigma(\\omega) = \\frac{\\sigma_{0}}{1 - i\\omega\\tau}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 21
+   }
+  ]
+ },
+ "skin_depth": {
+  "tex": "\\delta = \\sqrt{\\frac{2}{\\omega\\mu\\sigma}},\\qquad Z_{0} = \\sqrt{\\frac{\\mu_{0}}{\\varepsilon_{0}}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 21
+   }
+  ]
+ },
+ "flux_quantum": {
+  "tex": "\\Phi_{0} = \\frac{h}{2e} \\approx 2.067833848\\times10^{-15}\\,\\mathrm{Wb}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 20
+   }
+  ]
+ },
+ "qed_lag": {
+  "tex": "\\mathcal{L}_{\\mathrm{QED}} = \\bar{\\psi}\\left(i\\gamma^{\\mu}D_{\\mu} - m\\right)\\psi - \\tfrac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu},\\qquad D_{\\mu} = \\partial_{\\mu} + ieA_{\\mu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 21
+   }
+  ]
+ },
+ "anomalous": {
+  "tex": "a_{e} = \\frac{g-2}{2} \\approx \\frac{\\alpha}{2\\pi} \\approx 1.1614\\times10^{-3}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 21
+   }
+  ]
+ },
+ "maxwell_wave": {
+  "tex": "\\Box\\mathbf{E} = 0,\\qquad c = \\frac{1}{\\sqrt{\\mu_{0}\\varepsilon_{0}}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 19
+   }
+  ]
+ },
+ "wave_eq_scalar": {
+  "tex": "\\frac{\\partial^{2}u}{\\partial t^{2}} = c^{2}\\nabla^{2}u",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 19
+   }
+  ]
+ },
+ "snell": {
+  "tex": "n_{1}\\sin\\theta_{1} = n_{2}\\sin\\theta_{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 19
+   }
+  ]
+ },
+ "dipole": {
+  "tex": "\\mathbf{p} = q\\mathbf{d},\\qquad \\boldsymbol{\\tau} = \\mathbf{p}\\times\\mathbf{E}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 19
+   }
+  ]
+ },
+ "radiated_power": {
+  "tex": "\\left\\langle P\\right\\rangle = \\frac{\\mu_{0}p_{0}^{2}\\omega^{4}}{12\\pi c}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 20
+   }
+  ]
+ },
+ "ohm": {
+  "tex": "\\mathbf{J} = \\sigma\\mathbf{E}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 20
+   }
+  ]
+ },
+ "first_law": {
+  "tex": "dU = T\\,dS - p\\,dV + \\mu\\,dN",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 25
+   }
+  ]
+ },
+ "second_law": {
+  "tex": "dS \\ge \\frac{\\delta Q}{T},\\qquad \\Delta S_{\\mathrm{univ}} \\ge 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 25
+   }
+  ]
+ },
+ "boltzmann_S": {
+  "tex": "S = k_{B}\\ln\\Omega",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 25
+   }
+  ]
+ },
+ "gibbs_entropy": {
+  "tex": "S = -k_{B}\\sum_{i}p_{i}\\ln p_{i}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 25
+   }
+  ]
+ },
+ "shannon": {
+  "tex": "H = -\\sum_{i}p_{i}\\log_{2}p_{i}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 25
+   }
+  ]
+ },
+ "boltzmann_dist": {
+  "tex": "p_{i} = \\frac{1}{Z}\\,e^{-E_{i}/k_{B}T},\\qquad Z = \\sum_{i}e^{-E_{i}/k_{B}T}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 26
+   }
+  ]
+ },
+ "free_energy": {
+  "tex": "F = U - TS,\\qquad G = H - TS,\\qquad H = U + pV",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 26
+   }
+  ]
+ },
+ "helmholtz": {
+  "tex": "F = -k_{B}T\\ln Z",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 26
+   }
+  ]
+ },
+ "ideal_gas": {
+  "tex": "pV = nRT = Nk_{B}T",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 27
+   }
+  ]
+ },
+ "vdw": {
+  "tex": "\\left(p + \\frac{an^{2}}{V^{2}}\\right)\\left(V - nb\\right) = nRT",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 27
+   }
+  ]
+ },
+ "clausius_clapeyron": {
+  "tex": "\\frac{dp}{dT} = \\frac{L}{T\\,\\Delta V}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 27
+   }
+  ]
+ },
+ "carnot": {
+  "tex": "\\eta = 1 - \\frac{T_{C}}{T_{H}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 27
+   }
+  ]
+ },
+ "otto": {
+  "tex": "\\eta_{\\mathrm{Otto}} = 1 - r^{1-\\gamma},\\qquad \\gamma = \\frac{C_{p}}{C_{V}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 27
+   }
+  ]
+ },
+ "stefan": {
+  "tex": "j^{\\star} = \\sigma T^{4},\\qquad \\sigma = \\frac{2\\pi^{5}k_{B}^{4}}{15h^{3}c^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 28
+   }
+  ]
+ },
+ "planck_law": {
+  "tex": "B_{\\nu}(T) = \\frac{2h\\nu^{3}}{c^{2}}\\,\\frac{1}{e^{h\\nu/k_{B}T}-1}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 28
+   }
+  ]
+ },
+ "wien": {
+  "tex": "\\lambda_{\\max}T = \\frac{hc}{xk_{B}} \\approx 2.897771955\\times10^{-3}\\,\\mathrm{m\\,K}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 28
+   }
+  ]
+ },
+ "planck_u": {
+  "tex": "u = \\frac{\\pi^{2}}{15}\\,\\frac{(k_{B}T)^{4}}{\\hbar^{3}c^{3}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 28
+   }
+  ]
+ },
+ "debye": {
+  "tex": "C_{V} = \\frac{12\\pi^{4}}{5}Nk_{B}\\left(\\frac{T}{\\Theta_{D}}\\right)^{3}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 28
+   }
+  ]
+ },
+ "equipartition": {
+  "tex": "\\langle E\\rangle = \\frac{f}{2}k_{B}T",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 27
+   }
+  ]
+ },
+ "maxwell_relations": {
+  "tex": "\\left(\\frac{\\partial S}{\\partial V}\\right)_{T} = \\left(\\frac{\\partial p}{\\partial T}\\right)_{V}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 29
+   }
+  ]
+ },
+ "gibbs_duhem": {
+  "tex": "S\\,dT - V\\,dp + N\\,d\\mu = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 26
+   }
+  ]
+ },
+ "chemical_potential": {
+  "tex": "\\mu = \\left(\\frac{\\partial F}{\\partial N}\\right)_{T,V}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 26
+   }
+  ]
+ },
+ "jarzynski": {
+  "tex": "\\left\\langle e^{-\\beta W}\\right\\rangle = e^{-\\beta\\Delta F}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 29
+   }
+  ]
+ },
+ "landauer": {
+  "tex": "E \\ge k_{B}T\\ln 2",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 29
+   }
+  ]
+ },
+ "ising": {
+  "tex": "Z = \\sum_{\\{s_{i}\\}}\\exp\\left(\\beta J\\sum_{\\langle ij\\rangle}s_{i}s_{j} + \\beta h\\sum_{i}s_{i}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 29
+   }
+  ]
+ },
+ "bose_Tc": {
+  "tex": "T_{c} = \\frac{2\\pi\\hbar^{2}}{mk_{B}}\\left(\\frac{n}{\\zeta(3/2)}\\right)^{2/3}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 30
+   }
+  ]
+ },
+ "fluctuation": {
+  "tex": "\\left\\langle(\\Delta E)^{2}\\right\\rangle = k_{B}T^{2}C_{V}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 29
+   }
+  ]
+ },
+ "entropy_prod": {
+  "tex": "\\sigma = \\sum_{k}J_{k}X_{k} \\ge 0,\\qquad L_{ij} = L_{ji}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 25
+   }
+  ]
+ },
+ "mean_free_path": {
+  "tex": "\\ell = \\frac{1}{\\sqrt{2}\\,n\\sigma_{\\mathrm{coll}}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 29
+   }
+  ]
+ },
+ "kinetic_energy": {
+  "tex": "\\langle E_{\\mathrm{kin}}\\rangle = \\frac{3}{2}k_{B}T,\\qquad v_{\\mathrm{rms}} = \\sqrt{\\frac{3k_{B}T}{m}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 27
+   }
+  ]
+ },
+ "heat_capacity": {
+  "tex": "C_{V} = \\left(\\frac{\\partial U}{\\partial T}\\right)_{V},\\qquad C_{p} - C_{V} = \\frac{TV\\alpha^{2}}{\\kappa_{T}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 28
+   }
+  ]
+ },
+ "curie": {
+  "tex": "\\chi = \\frac{C}{T},\\qquad C = \\frac{\\mu_{0}n\\,g^{2}\\mu_{B}^{2}J(J+1)}{3k_{B}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 28
+   }
+  ]
+ },
+ "entropy_units": {
+  "tex": "S = k_{B}\\ln W,\\qquad W = \\frac{N!}{\\prod_{i}N_{i}!}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 25
+   }
+  ]
+ },
+ "incompressible": {
+  "tex": "\\nabla\\cdot\\mathbf{v} = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 33
+   }
+  ]
+ },
+ "continuity": {
+  "tex": "\\frac{\\partial\\rho}{\\partial t} + \\nabla\\cdot(\\rho\\mathbf{v}) = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 33
+   }
+  ]
+ },
+ "euler": {
+  "tex": "\\rho\\frac{D\\mathbf{v}}{Dt} = -\\nabla p + \\rho\\mathbf{g},\\qquad \\frac{D}{Dt} = \\frac{\\partial}{\\partial t} + \\mathbf{v}\\cdot\\nabla",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 33
+   }
+  ]
+ },
+ "euler_fluid": {
+  "tex": "\\rho\\left(\\frac{\\partial\\mathbf{v}}{\\partial t} + (\\mathbf{v}\\cdot\\nabla)\\mathbf{v}\\right) = -\\nabla p + \\rho\\mathbf{g}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 37
+   }
+  ]
+ },
+ "bernoulli": {
+  "tex": "\\tfrac{1}{2}\\rho v^{2} + \\rho gh + p = \\mathrm{const}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 33
+   }
+  ]
+ },
+ "kelvin": {
+  "tex": "\\frac{d}{dt}\\oint_{C}\\mathbf{v}\\cdot d\\boldsymbol{\\ell} = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 34
+   }
+  ]
+ },
+ "vorticity": {
+  "tex": "\\boldsymbol{\\omega} = \\nabla\\times\\mathbf{v},\\qquad \\frac{\\partial\\boldsymbol{\\omega}}{\\partial t} = \\nabla\\times(\\mathbf{v}\\times\\boldsymbol{\\omega}) + \\nu\\nabla^{2}\\boldsymbol{\\omega}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 34
+   }
+  ]
+ },
+ "reynolds": {
+  "tex": "Re = \\frac{\\rho vL}{\\mu} = \\frac{vL}{\\nu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 34
+   }
+  ]
+ },
+ "kolmogorov": {
+  "tex": "E(k) = C_{K}\\,\\varepsilon^{2/3}k^{-5/3}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 34
+   }
+  ]
+ },
+ "cascade": {
+  "tex": "\\varepsilon \\sim \\frac{u^{3}}{\\ell},\\qquad \\eta_{K} = \\left(\\frac{\\nu^{3}}{\\varepsilon}\\right)^{1/4}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 34
+   }
+  ]
+ },
+ "stokes_drag": {
+  "tex": "F_{d} = 6\\pi\\mu R\\,v",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 34
+   }
+  ]
+ },
+ "sound_speed": {
+  "tex": "c_{s} = \\sqrt{\\left(\\frac{\\partial p}{\\partial\\rho}\\right)_{s}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 34
+   }
+  ]
+ },
+ "mach": {
+  "tex": "Ma = \\frac{v}{c_{s}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 34
+   }
+  ]
+ },
+ "burgers": {
+  "tex": "\\partial_{t}u + u\\,\\partial_{x}u = \\nu\\,\\partial_{x}^{2}u",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 36
+   }
+  ]
+ },
+ "kdv": {
+  "tex": "\\partial_{t}u + 6u\\,\\partial_{x}u + \\partial_{x}^{3}u = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 36
+   }
+  ]
+ },
+ "nls": {
+  "tex": "i\\hbar\\,\\partial_{t}\\psi = -\\frac{\\hbar^{2}}{2m}\\nabla^{2}\\psi + g|\\psi|^{2}\\psi",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 36
+   }
+  ]
+ },
+ "biot_savart": {
+  "tex": "\\mathbf{v}(\\mathbf{x}) = \\frac{\\Gamma}{4\\pi}\\oint_{C}\\frac{d\\boldsymbol{\\ell}'\\times(\\mathbf{x}-\\mathbf{x}')}{|\\mathbf{x}-\\mathbf{x}'|^{3}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 36
+   }
+  ]
+ },
+ "stress_tensor": {
+  "tex": "\\sigma_{ij} = -p\\,\\delta_{ij} + \\mu\\left(\\partial_{i}u_{j} + \\partial_{j}u_{i}\\right) + \\lambda\\left(\\nabla\\cdot\\mathbf{u}\\right)\\delta_{ij}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 35
+   }
+  ]
+ },
+ "rel_fluid": {
+  "tex": "T^{\\mu\\nu} = \\left(\\rho + \\frac{p}{c^{2}}\\right)u^{\\mu}u^{\\nu} + p\\,g^{\\mu\\nu},\\qquad \\nabla_{\\mu}T^{\\mu\\nu} = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 35
+   }
+  ]
+ },
+ "mhd": {
+  "tex": "\\frac{\\partial\\mathbf{B}}{\\partial t} = \\nabla\\times(\\mathbf{v}\\times\\mathbf{B}) + \\eta\\nabla^{2}\\mathbf{B}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 35
+   }
+  ]
+ },
+ "alfven": {
+  "tex": "v_{A} = \\frac{B}{\\sqrt{\\mu_{0}\\rho}},\\qquad \\beta = \\frac{2\\mu_{0}p}{B^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 35
+   }
+  ]
+ },
+ "shallow": {
+  "tex": "\\partial_{t}h + \\nabla\\cdot(h\\mathbf{u}) = 0,\\qquad \\partial_{t}\\mathbf{u} + (\\mathbf{u}\\cdot\\nabla)\\mathbf{u} = -g\\nabla h",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 36
+   }
+  ]
+ },
+ "laplace_pressure": {
+  "tex": "\\Delta p = \\gamma\\left(\\frac{1}{R_{1}} + \\frac{1}{R_{2}}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 37
+   }
+  ]
+ },
+ "rayleigh_plesset": {
+  "tex": "\\rho\\left(R\\ddot{R} + \\tfrac{3}{2}\\dot{R}^{2}\\right) = p_{g}(R) - p_{\\infty} - \\frac{2\\gamma}{R} - \\frac{4\\mu\\dot{R}}{R}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 37
+   }
+  ]
+ },
+ "dimensionless": {
+  "tex": "Nu = \\frac{hL}{k},\\qquad Pr = \\frac{\\nu}{\\alpha},\\qquad Fr = \\frac{v}{\\sqrt{gL}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 37
+   }
+  ]
+ },
+ "viscous_diss": {
+  "tex": "\\Phi = 2\\mu\\left(e_{ij}e_{ij} - \\tfrac{1}{3}\\theta^{2}\\right) \\ge 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 37
+   },
+   {
+    "channel": "R",
+    "row": 39
+   }
+  ]
+ },
+ "enstrophy": {
+  "tex": "\\mathcal{E} = \\tfrac{1}{2}\\int_{V}|\\boldsymbol{\\omega}|^{2}\\,dV,\\qquad \\frac{d\\mathcal{E}}{dt} = -\\nu\\int_{V}|\\nabla\\boldsymbol{\\omega}|^{2}\\,dV",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 37
+   }
+  ]
+ },
+ "kutta_joukowski": {
+  "tex": "L' = \\rho\\,v_{\\infty}\\Gamma",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 35
+   }
+  ]
+ },
+ "momentum_flux": {
+  "tex": "\\frac{\\partial(\\rho\\mathbf{v})}{\\partial t} + \\nabla\\cdot\\left(\\rho\\mathbf{v}\\mathbf{v} + p\\mathbf{I} - \\boldsymbol{\\tau}\\right) = \\rho\\mathbf{g}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 35
+   }
+  ]
+ },
+ "euler_identity": {
+  "tex": "e^{i\\pi} + 1 = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 41
+   }
+  ]
+ },
+ "euler_formula": {
+  "tex": "e^{ix} = \\cos x + i\\sin x",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 41
+   }
+  ]
+ },
+ "zeta_func": {
+  "tex": "\\zeta(s) = 2^{s}\\pi^{s-1}\\sin\\left(\\frac{\\pi s}{2}\\right)\\Gamma(1-s)\\,\\zeta(1-s)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 42
+   }
+  ]
+ },
+ "euler_product": {
+  "tex": "\\zeta(s) = \\prod_{p}\\left(1 - p^{-s}\\right)^{-1},\\qquad \\Re(s) > 1",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 42
+   }
+  ]
+ },
+ "rh": {
+  "tex": "\\zeta(s) = 0,\\quad 0 < \\Re(s) < 1 \\;\\Longrightarrow\\; \\Re(s) = \\tfrac{1}{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 42
+   }
+  ]
+ },
+ "pnt": {
+  "tex": "\\pi(x) \\sim \\frac{x}{\\ln x}\\qquad (x\\to\\infty)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 42
+   }
+  ]
+ },
+ "ramanujan": {
+  "tex": "\\frac{1}{\\pi} = \\frac{2\\sqrt{2}}{9801}\\sum_{k=0}^{\\infty}\\frac{(4k)!\\,(1103 + 26390k)}{(k!)^{4}\\,396^{4k}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 42
+   }
+  ]
+ },
+ "basel": {
+  "tex": "\\sum_{n=1}^{\\infty}\\frac{1}{n^{2}} = \\frac{\\pi^{2}}{6}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 41
+   }
+  ]
+ },
+ "leibniz_pi": {
+  "tex": "\\sum_{n=0}^{\\infty}\\frac{(-1)^{n}}{2n+1} = \\frac{\\pi}{4}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 41
+   }
+  ]
+ },
+ "wallis": {
+  "tex": "\\prod_{n=1}^{\\infty}\\frac{4n^{2}}{4n^{2}-1} = \\frac{\\pi}{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 41
+   }
+  ]
+ },
+ "euler_gamma": {
+  "tex": "\\gamma = \\lim_{n\\to\\infty}\\left(\\sum_{k=1}^{n}\\frac{1}{k} - \\ln n\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 41
+   }
+  ]
+ },
+ "euler_lagrange": {
+  "tex": "\\frac{d}{dt}\\left(\\frac{\\partial L}{\\partial\\dot{q}_{i}}\\right) - \\frac{\\partial L}{\\partial q_{i}} = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 43
+   }
+  ]
+ },
+ "euler_lagrange_field": {
+  "tex": "\\partial_{\\mu}\\left(\\frac{\\partial\\mathcal{L}}{\\partial(\\partial_{\\mu}\\phi)}\\right) - \\frac{\\partial\\mathcal{L}}{\\partial\\phi} = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 43
+   }
+  ]
+ },
+ "navier_stokes_short": {
+  "tex": "\\rho\\left(\\frac{\\partial\\mathbf{v}}{\\partial t} + (\\mathbf{v}\\cdot\\nabla)\\mathbf{v}\\right) = -\\nabla p + \\mu\\nabla^{2}\\mathbf{v} + \\mathbf{f}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 33
+   }
+  ]
+ },
+ "action": {
+  "tex": "S = \\int_{t_{1}}^{t_{2}}L(q,\\dot{q},t)\\,dt,\\qquad \\delta S = 0",
+  "uses": []
+ },
+ "hamilton": {
+  "tex": "\\dot{q}_{i} = \\frac{\\partial H}{\\partial p_{i}},\\qquad \\dot{p}_{i} = -\\frac{\\partial H}{\\partial q_{i}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 43
+   }
+  ]
+ },
+ "poisson_bracket": {
+  "tex": "\\{f,g\\} = \\sum_{i}\\left(\\frac{\\partial f}{\\partial q_{i}}\\frac{\\partial g}{\\partial p_{i}} - \\frac{\\partial f}{\\partial p_{i}}\\frac{\\partial g}{\\partial q_{i}}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 43
+   }
+  ]
+ },
+ "hamilton_jacobi": {
+  "tex": "H\\left(q,\\frac{\\partial S}{\\partial q},t\\right) + \\frac{\\partial S}{\\partial t} = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 43
+   }
+  ]
+ },
+ "noether": {
+  "tex": "\\partial_{\\mu}j^{\\mu} = 0,\\qquad j^{\\mu} = \\frac{\\partial\\mathcal{L}}{\\partial(\\partial_{\\mu}\\phi)}\\,\\delta\\phi - K^{\\mu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 43
+   }
+  ]
+ },
+ "stokes": {
+  "tex": "\\oint_{\\partial\\Sigma}\\mathbf{F}\\cdot d\\mathbf{r} = \\iint_{\\Sigma}\\left(\\nabla\\times\\mathbf{F}\\right)\\cdot d\\mathbf{S}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 44
+   }
+  ]
+ },
+ "gauss_theorem": {
+  "tex": "\\iiint_{V}\\left(\\nabla\\cdot\\mathbf{F}\\right)dV = \\iint_{\\partial V}\\mathbf{F}\\cdot d\\mathbf{S}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 44
+   }
+  ]
+ },
+ "ftc": {
+  "tex": "\\int_{a}^{b}f'(x)\\,dx = f(b) - f(a)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 44
+   }
+  ]
+ },
+ "cauchy_riemann": {
+  "tex": "\\frac{\\partial u}{\\partial x} = \\frac{\\partial v}{\\partial y},\\qquad \\frac{\\partial u}{\\partial y} = -\\frac{\\partial v}{\\partial x}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 44
+   }
+  ]
+ },
+ "cauchy_integral": {
+  "tex": "f(z_{0}) = \\frac{1}{2\\pi i}\\oint_{\\gamma}\\frac{f(z)}{z - z_{0}}\\,dz",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 44
+   }
+  ]
+ },
+ "residue": {
+  "tex": "\\oint_{\\gamma}f(z)\\,dz = 2\\pi i\\sum_{k}\\operatorname{Res}_{z=z_{k}}f(z)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 44
+   }
+  ]
+ },
+ "fourier": {
+  "tex": "\\hat{f}(\\xi) = \\int_{-\\infty}^{\\infty}f(x)\\,e^{-2\\pi i x\\xi}\\,dx",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 45
+   }
+  ]
+ },
+ "fourier_inv": {
+  "tex": "f(x) = \\int_{-\\infty}^{\\infty}\\hat{f}(\\xi)\\,e^{2\\pi i x\\xi}\\,d\\xi",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 45
+   }
+  ]
+ },
+ "parseval": {
+  "tex": "\\int_{-\\infty}^{\\infty}|f(x)|^{2}\\,dx = \\int_{-\\infty}^{\\infty}|\\hat{f}(\\xi)|^{2}\\,d\\xi",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 45
+   }
+  ]
+ },
+ "fourier_series": {
+  "tex": "f(x) = \\frac{a_{0}}{2} + \\sum_{n=1}^{\\infty}\\left(a_{n}\\cos\\frac{n\\pi x}{L} + b_{n}\\sin\\frac{n\\pi x}{L}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 45
+   }
+  ]
+ },
+ "convolution": {
+  "tex": "(f*g)(t) = \\int_{-\\infty}^{\\infty}f(\\tau)\\,g(t-\\tau)\\,d\\tau",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 45
+   }
+  ]
+ },
+ "laplace": {
+  "tex": "F(s) = \\int_{0}^{\\infty}e^{-st}f(t)\\,dt",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 45
+   }
+  ]
+ },
+ "taylor": {
+  "tex": "f(x) = \\sum_{n=0}^{\\infty}\\frac{f^{(n)}(a)}{n!}(x-a)^{n}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 46
+   }
+  ]
+ },
+ "stirling": {
+  "tex": "n! \\sim \\sqrt{2\\pi n}\\left(\\frac{n}{e}\\right)^{n}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 46
+   }
+  ]
+ },
+ "atiyah_singer": {
+  "tex": "\\operatorname{ind}(D) = \\int_{M}\\hat{A}(TM)\\wedge\\operatorname{ch}(E)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 46
+   }
+  ]
+ },
+ "gauss_bonnet": {
+  "tex": "\\int_{M}K\\,dA + \\oint_{\\partial M}k_{g}\\,ds = 2\\pi\\chi(M)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 46
+   }
+  ]
+ },
+ "euler_char": {
+  "tex": "\\chi = V - E + F = 2",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 46
+   }
+  ]
+ },
+ "cauchy_schwarz": {
+  "tex": "\\left|\\langle x,y\\rangle\\right|^{2} \\le \\langle x,x\\rangle\\langle y,y\\rangle",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 46
+   }
+  ]
+ },
+ "bayes": {
+  "tex": "P(A\\mid B) = \\frac{P(B\\mid A)\\,P(A)}{P(B)}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 47
+   }
+  ]
+ },
+ "normal": {
+  "tex": "f(x) = \\frac{1}{\\sigma\\sqrt{2\\pi}}\\exp\\left(-\\frac{(x-\\mu)^{2}}{2\\sigma^{2}}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 47
+   }
+  ]
+ },
+ "clt": {
+  "tex": "\\frac{\\bar{X}_{n} - \\mu}{\\sigma/\\sqrt{n}} \\xrightarrow{d} \\mathcal{N}(0,1)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 47
+   }
+  ]
+ },
+ "fermat": {
+  "tex": "a^{p-1} \\equiv 1 \\pmod{p}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 47
+   }
+  ]
+ },
+ "totient": {
+  "tex": "\\varphi(n) = n\\prod_{p\\mid n}\\left(1 - \\frac{1}{p}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 47
+   }
+  ]
+ },
+ "quad_recip": {
+  "tex": "\\left(\\frac{p}{q}\\right)\\left(\\frac{q}{p}\\right) = (-1)^{\\frac{p-1}{2}\\frac{q-1}{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 47
+   }
+  ]
+ },
+ "flt": {
+  "tex": "x^{n} + y^{n} = z^{n},\\quad n>2 \\;\\Longrightarrow\\; xyz = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 47
+   }
+  ]
+ },
+ "mobius": {
+  "tex": "\\sum_{d\\mid n}\\mu(d) = \\delta_{n,1}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 42
+   }
+  ]
+ },
+ "bessel": {
+  "tex": "x^{2}y'' + xy' + (x^{2}-n^{2})y = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 47
+   }
+  ]
+ },
+ "sphere_vol": {
+  "tex": "V_{n} = \\frac{\\pi^{n/2}}{\\Gamma\\!\\left(\\tfrac{n}{2}+1\\right)}\\,R^{n}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 46
+   }
+  ]
+ },
+ "minkowski_ineq": {
+  "tex": "\\left(\\sum_{k}|x_{k}+y_{k}|^{p}\\right)^{1/p} \\le \\left(\\sum_{k}|x_{k}|^{p}\\right)^{1/p} + \\left(\\sum_{k}|y_{k}|^{p}\\right)^{1/p}",
+  "uses": []
+ },
+ "am_gm": {
+  "tex": "\\frac{1}{n}\\sum_{k=1}^{n}a_{k} \\ge \\left(\\prod_{k=1}^{n}a_{k}\\right)^{1/n}",
+  "uses": []
+ },
+ "sm_lag": {
+  "tex": "\\begin{aligned}\\mathcal{L}_{\\mathrm{SM}} = &-\\tfrac{1}{4}G^{a}_{\\mu\\nu}G^{a\\mu\\nu} - \\tfrac{1}{4}W^{i}_{\\mu\\nu}W^{i\\mu\\nu} - \\tfrac{1}{4}B_{\\mu\\nu}B^{\\mu\\nu} + \\sum_{\\psi}\\bar{\\psi}\\,i\\gamma^{\\mu}D_{\\mu}\\psi + |D_{\\mu}\\phi|^{2} - V(\\phi)\\\\ &-\\left(Y_{u}\\bar{Q}_{L}\\tilde{\\phi}\\,u_{R} + Y_{d}\\bar{Q}_{L}\\phi\\,d_{R} + Y_{e}\\bar{L}_{L}\\phi\\,e_{R} + \\mathrm{h.c.}\\right)\\end{aligned}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 49
+   }
+  ]
+ },
+ "sm_lag_short": {
+  "tex": "\\mathcal{L}_{\\mathrm{SM}} = -\\tfrac{1}{4}F^{a}_{\\mu\\nu}F^{a\\mu\\nu} + \\bar{\\psi}\\,i\\gamma^{\\mu}D_{\\mu}\\psi + |D_{\\mu}\\phi|^{2} - V(\\phi) - \\left(Y\\bar{\\psi}_{L}\\phi\\psi_{R} + \\mathrm{h.c.}\\right)",
+  "uses": []
+ },
+ "ym_lag": {
+  "tex": "\\mathcal{L}_{\\mathrm{YM}} = -\\tfrac{1}{4}F^{a}_{\\mu\\nu}F^{a\\mu\\nu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 50
+   }
+  ]
+ },
+ "ym_fs": {
+  "tex": "F^{a}_{\\mu\\nu} = \\partial_{\\mu}A^{a}_{\\nu} - \\partial_{\\nu}A^{a}_{\\mu} + g\\,f^{abc}A^{b}_{\\mu}A^{c}_{\\nu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 50
+   }
+  ]
+ },
+ "qcd_lag": {
+  "tex": "\\mathcal{L}_{\\mathrm{QCD}} = \\sum_{q}\\bar{q}\\left(i\\gamma^{\\mu}D_{\\mu} - m_{q}\\right)q - \\tfrac{1}{4}G^{a}_{\\mu\\nu}G^{a\\mu\\nu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 50
+   }
+  ]
+ },
+ "gluon_fs": {
+  "tex": "G^{a}_{\\mu\\nu} = \\partial_{\\mu}G^{a}_{\\nu} - \\partial_{\\nu}G^{a}_{\\mu} + g_{s}f^{abc}G^{b}_{\\mu}G^{c}_{\\nu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 50
+   }
+  ]
+ },
+ "higgs_pot": {
+  "tex": "V(\\phi) = -\\mu^{2}\\phi^{\\dagger}\\phi + \\lambda\\left(\\phi^{\\dagger}\\phi\\right)^{2},\\qquad \\langle\\phi^{\\dagger}\\phi\\rangle = \\frac{v^{2}}{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 49
+   }
+  ]
+ },
+ "higgs_vev": {
+  "tex": "v = \\left(\\sqrt{2}\\,G_{F}\\right)^{-1/2} \\approx 246.22\\,\\mathrm{GeV}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 49
+   }
+  ]
+ },
+ "ew_masses": {
+  "tex": "m_{W} = \\tfrac{1}{2}gv,\\qquad m_{Z} = \\tfrac{1}{2}\\sqrt{g^{2}+g'^{2}}\\,v,\\qquad m_{H} = \\sqrt{2\\lambda}\\,v",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 49
+   }
+  ]
+ },
+ "gf": {
+  "tex": "\\frac{G_{F}}{\\sqrt{2}} = \\frac{g^{2}}{8M_{W}^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 51
+   }
+  ]
+ },
+ "ckm": {
+  "tex": "\\sum_{k}V_{ik}V_{jk}^{*} = \\delta_{ij}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 51
+   }
+  ]
+ },
+ "beta_qcd": {
+  "tex": "\\beta(g) = \\mu\\frac{dg}{d\\mu} = -\\frac{g^{3}}{16\\pi^{2}}\\left(11 - \\frac{2}{3}n_{f}\\right) + \\mathcal{O}(g^{5})",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 51
+   }
+  ]
+ },
+ "beta_qed": {
+  "tex": "\\beta(\\alpha) = \\mu\\frac{d\\alpha}{d\\mu} = \\frac{2\\alpha^{2}}{3\\pi} + \\mathcal{O}(\\alpha^{3})",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 51
+   }
+  ]
+ },
+ "theta_qcd": {
+  "tex": "\\mathcal{L}_{\\theta} = \\theta\\,\\frac{g_{s}^{2}}{32\\pi^{2}}\\,G^{a}_{\\mu\\nu}\\tilde{G}^{a\\mu\\nu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 51
+   }
+  ]
+ },
+ "dirac_lag": {
+  "tex": "\\mathcal{L}_{D} = \\bar{\\psi}\\left(i\\gamma^{\\mu}\\partial_{\\mu} - m\\right)\\psi",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 52
+   }
+  ]
+ },
+ "einstein_maxwell": {
+  "tex": "S = \\int d^{4}x\\,\\sqrt{-g}\\left(\\frac{R}{16\\pi G} - \\tfrac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 52
+   }
+  ]
+ },
+ "qed_beta_alpha": {
+  "tex": "\\alpha(q^{2}) = \\frac{\\alpha(0)}{1 - \\frac{\\alpha(0)}{3\\pi}\\ln\\!\\left(\\frac{q^{2}}{m_{e}^{2}}\\right)}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 21
+   },
+   {
+    "channel": "R",
+    "row": 51
+   }
+  ]
+ },
+ "friedmann_1": {
+  "tex": "\\left(\\frac{\\dot{a}}{a}\\right)^{2} = \\frac{8\\pi G}{3}\\rho - \\frac{kc^{2}}{a^{2}} + \\frac{\\Lambda c^{2}}{3}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 57
+   }
+  ]
+ },
+ "friedmann_2": {
+  "tex": "\\frac{\\ddot{a}}{a} = -\\frac{4\\pi G}{3}\\left(\\rho + \\frac{3p}{c^{2}}\\right) + \\frac{\\Lambda c^{2}}{3}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 57
+   }
+  ]
+ },
+ "cosmo_continuity": {
+  "tex": "\\dot{\\rho} + 3\\frac{\\dot{a}}{a}\\left(\\rho + \\frac{p}{c^{2}}\\right) = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 57
+   }
+  ]
+ },
+ "hubble": {
+  "tex": "v = H_{0}d,\\qquad H(t) = \\frac{\\dot{a}}{a}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 57
+   }
+  ]
+ },
+ "lambda_cdm": {
+  "tex": "E(z) = \\frac{H(z)}{H_{0}} = \\sqrt{\\Omega_{m}(1+z)^{3} + \\Omega_{r}(1+z)^{4} + \\Omega_{\\Lambda}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 58
+   }
+  ]
+ },
+ "omega": {
+  "tex": "\\Omega_{i} = \\frac{8\\pi G\\rho_{i}}{3H^{2}},\\qquad \\sum_{i}\\Omega_{i} = 1",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 58
+   }
+  ]
+ },
+ "rho_crit": {
+  "tex": "\\rho_{c} = \\frac{3H_{0}^{2}}{8\\pi G}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 58
+   }
+  ]
+ },
+ "redshift_cosmo": {
+  "tex": "1 + z = \\frac{a(t_{0})}{a(t_{e})}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 58
+   }
+  ]
+ },
+ "comoving": {
+  "tex": "D_{C}(z) = \\frac{c}{H_{0}}\\int_{0}^{z}\\frac{dz'}{E(z')}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 58
+   }
+  ]
+ },
+ "lum_dist": {
+  "tex": "D_{L}(z) = (1+z)\\,D_{M}(z),\\qquad D_{A} = \\frac{D_{M}}{1+z}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 58
+   }
+  ]
+ },
+ "cosmic_age": {
+  "tex": "t_{0} = \\int_{0}^{\\infty}\\frac{dz}{(1+z)\\,H(z)}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 58
+   }
+  ]
+ },
+ "slow_roll": {
+  "tex": "\\epsilon = \\frac{M_{\\mathrm{Pl}}^{2}}{2}\\left(\\frac{V'}{V}\\right)^{2},\\qquad \\eta = M_{\\mathrm{Pl}}^{2}\\,\\frac{V''}{V}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 59
+   }
+  ]
+ },
+ "ns_as": {
+  "tex": "n_{s} \\approx 1 - 6\\epsilon + 2\\eta,\\qquad A_{s} = \\frac{V}{24\\pi^{2}M_{\\mathrm{Pl}}^{4}\\epsilon}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 59
+   }
+  ]
+ },
+ "inflaton": {
+  "tex": "\\ddot{\\phi} + 3H\\dot{\\phi} + V'(\\phi) = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 59
+   }
+  ]
+ },
+ "planck_units": {
+  "tex": "\\ell_{P} = \\sqrt{\\frac{\\hbar G}{c^{3}}} \\approx 1.616255\\times10^{-35}\\,\\mathrm{m}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 59
+   }
+  ]
+ },
+ "planck_time": {
+  "tex": "t_{P} = \\sqrt{\\frac{\\hbar G}{c^{5}}} \\approx 5.391247\\times10^{-44}\\,\\mathrm{s}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 59
+   }
+  ]
+ },
+ "planck_energy": {
+  "tex": "E_{P} = \\sqrt{\\frac{\\hbar c^{5}}{G}} \\approx 1.9561\\times10^{9}\\,\\mathrm{J}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 59
+   }
+  ]
+ },
+ "planck_temp": {
+  "tex": "T_{P} = \\sqrt{\\frac{\\hbar c^{5}}{Gk_{B}^{2}}} \\approx 1.416784\\times10^{32}\\,\\mathrm{K}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 59
+   }
+  ]
+ },
+ "planck_mass": {
+  "tex": "m_{P} = \\sqrt{\\frac{\\hbar c}{G}} \\approx 2.176434\\times10^{-8}\\,\\mathrm{kg}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 59
+   }
+  ]
+ },
+ "jean_mass": {
+  "tex": "M_{J} \\sim \\frac{c_{s}^{3}}{\\sqrt{G^{3}\\rho}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 57
+   }
+  ]
+ },
+ "cmb_T": {
+  "tex": "T_{\\mathrm{CMB}} = T_{0}(1+z),\\qquad T_{0} = 2.72548\\,\\mathrm{K}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 58
+   }
+  ]
+ },
+ "matter_rad": {
+  "tex": "1 + z_{\\mathrm{eq}} = \\frac{\\Omega_{m}}{\\Omega_{r}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 58
+   }
+  ]
+ },
+ "omega_k": {
+  "tex": "\\Omega_{K} = \\sqrt{\\frac{GM}{r^{3}}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 57
+   },
+   {
+    "channel": "R",
+    "row": 61
+   }
+  ]
+ },
+ "bh_entropy": {
+  "tex": "S_{\\mathrm{BH}} = \\frac{k_{B}c^{3}A}{4G\\hbar} = \\frac{k_{B}A}{4\\ell_{P}^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 60
+   }
+  ]
+ },
+ "hawking_T": {
+  "tex": "T_{H} = \\frac{\\hbar c^{3}}{8\\pi G M k_{B}} \\approx 6.169\\times10^{-8}\\,\\mathrm{K}\\left(\\frac{M_{\\odot}}{M}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 60
+   }
+  ]
+ },
+ "bh_area": {
+  "tex": "A = 4\\pi r_{s}^{2} = \\frac{16\\pi G^{2}M^{2}}{c^{4}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 60
+   }
+  ]
+ },
+ "hawking_power": {
+  "tex": "P = \\frac{\\hbar c^{6}}{15360\\pi G^{2}M^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 60
+   }
+  ]
+ },
+ "area_theorem": {
+  "tex": "\\frac{dA}{dt} \\ge 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 60
+   }
+  ]
+ },
+ "bh_first_law": {
+  "tex": "d(Mc^{2}) = \\frac{\\kappa c^{2}}{8\\pi G}\\,dA + \\Omega_{H}\\,dJ + \\Phi_{H}\\,dQ",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 60
+   }
+  ]
+ },
+ "eddington": {
+  "tex": "L_{\\mathrm{Edd}} = \\frac{4\\pi GMc}{\\kappa},\\qquad \\dot{M}_{\\mathrm{Edd}} = \\frac{L_{\\mathrm{Edd}}}{\\eta c^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 61
+   }
+  ]
+ },
+ "disk_flux": {
+  "tex": "F(r) = \\frac{3GM\\dot{M}}{8\\pi r^{3}}\\left(1 - \\sqrt{\\frac{r_{\\mathrm{in}}}{r}}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 61
+   }
+  ]
+ },
+ "isco_eff": {
+  "tex": "\\eta_{\\mathrm{ISCO}} = 1 - \\frac{2\\sqrt{2}}{3} \\approx 0.0572",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 61
+   }
+  ]
+ },
+ "doppler": {
+  "tex": "\\delta = \\frac{1}{\\gamma\\left(1 - \\beta\\cos\\theta\\right)},\\qquad I_{\\nu} = \\delta^{3}\\,I'_{\\nu'}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 61
+   }
+  ]
+ },
+ "accretion_lum": {
+  "tex": "L = \\eta\\,\\dot{M}c^{2},\\qquad \\eta \\le 0.42",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 61
+   }
+  ]
+ },
+ "bekenstein_law": {
+  "tex": "S_{\\mathrm{BH}} \\le \\frac{2\\pi k_{B}RE}{\\hbar c}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 60
+   }
+  ]
+ },
+ "wald_entropy": {
+  "tex": "S = -2\\pi\\oint_{\\Sigma}\\frac{\\partial\\mathcal{L}}{\\partial R_{\\mu\\nu\\rho\\sigma}}\\,\\epsilon_{\\mu\\nu}\\epsilon_{\\rho\\sigma}\\,dA",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 60
+   }
+  ]
+ },
+ "const_c": {
+  "tex": "c = 2.99792458\\times10^{8}\\,\\mathrm{m\\,s^{-1}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 62
+   }
+  ]
+ },
+ "const_G": {
+  "tex": "G = 6.67430\\times10^{-11}\\,\\mathrm{m^{3}\\,kg^{-1}\\,s^{-2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 62
+   }
+  ]
+ },
+ "const_hbar": {
+  "tex": "\\hbar = 1.054571817\\times10^{-34}\\,\\mathrm{J\\,s}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 62
+   }
+  ]
+ },
+ "const_kB": {
+  "tex": "k_{B} = 1.380649\\times10^{-23}\\,\\mathrm{J\\,K^{-1}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 62
+   }
+  ]
+ },
+ "const_e": {
+  "tex": "e = 1.602176634\\times10^{-19}\\,\\mathrm{C}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 62
+   }
+  ]
+ },
+ "const_NA": {
+  "tex": "N_{A} = 6.02214076\\times10^{23}\\,\\mathrm{mol^{-1}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 62
+   }
+  ]
+ },
+ "const_me": {
+  "tex": "m_{e} = 9.1093837015\\times10^{-31}\\,\\mathrm{kg}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 62
+   }
+  ]
+ },
+ "const_mp": {
+  "tex": "m_{p} = 1.67262192369\\times10^{-27}\\,\\mathrm{kg}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 62
+   }
+  ]
+ },
+ "const_sigma": {
+  "tex": "\\sigma = 5.670374419\\times10^{-8}\\,\\mathrm{W\\,m^{-2}\\,K^{-4}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 62
+   }
+  ]
+ },
+ "const_Rinf": {
+  "tex": "R_{\\infty} = 10973731.568160\\,\\mathrm{m^{-1}}",
+  "uses": []
+ },
+ "const_alpha": {
+  "tex": "\\alpha^{-1} = 137.035999084",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 63
+   }
+  ]
+ },
+ "const_mu0": {
+  "tex": "\\mu_{0} = 1.25663706212\\times10^{-6}\\,\\mathrm{N\\,A^{-2}}",
+  "uses": []
+ },
+ "const_eps0": {
+  "tex": "\\varepsilon_{0} = 8.8541878128\\times10^{-12}\\,\\mathrm{F\\,m^{-1}}",
+  "uses": []
+ },
+ "const_GF": {
+  "tex": "G_{F}/(\\hbar c)^{3} = 1.1663788\\times10^{-5}\\,\\mathrm{GeV^{-2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 63
+   }
+  ]
+ },
+ "const_Msun": {
+  "tex": "M_{\\odot} = 1.98847\\times10^{30}\\,\\mathrm{kg}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 63
+   }
+  ]
+ },
+ "const_pc": {
+  "tex": "\\mathrm{pc} = 3.085677581\\times10^{16}\\,\\mathrm{m}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 63
+   }
+  ]
+ },
+ "const_H0": {
+  "tex": "H_{0} = 67.4\\,\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 61
+   }
+  ]
+ },
+ "const_CMB": {
+  "tex": "T_{\\mathrm{CMB}} = 2.72548\\,\\mathrm{K}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 61
+   }
+  ]
+ },
+ "const_lP": {
+  "tex": "\\ell_{P} = 1.616255\\times10^{-35}\\,\\mathrm{m}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 61
+   }
+  ]
+ },
+ "const_g": {
+  "tex": "g = 9.80665\\,\\mathrm{m\\,s^{-2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 63
+   }
+  ]
+ },
+ "const_MeV": {
+  "tex": "1\\,\\mathrm{eV} = 1.602176634\\times10^{-19}\\,\\mathrm{J}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 63
+   }
+  ]
+ },
+ "newton_second": {
+  "tex": "\\mathbf{F} = m\\mathbf{a} = \\frac{d\\mathbf{p}}{dt}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 22
+   }
+  ]
+ },
+ "momentum": {
+  "tex": "\\mathbf{p} = m\\mathbf{v},\\qquad \\mathbf{J} = \\int_{t_{1}}^{t_{2}}\\mathbf{F}\\,dt = \\Delta\\mathbf{p}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 22
+   }
+  ]
+ },
+ "angular_momentum": {
+  "tex": "\\mathbf{L} = \\mathbf{r}\\times\\mathbf{p},\\qquad \\boldsymbol{\\tau} = \\frac{d\\mathbf{L}}{dt}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 23
+   }
+  ]
+ },
+ "work_energy": {
+  "tex": "W = \\int_{A}^{B}\\mathbf{F}\\cdot d\\mathbf{r} = \\Delta K",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 22
+   }
+  ]
+ },
+ "mass_energy": {
+  "tex": "E = mc^{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 22
+   }
+  ]
+ },
+ "hooke": {
+  "tex": "F = -kx,\\qquad T = 2\\pi\\sqrt{\\frac{m}{k}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 23
+   }
+  ]
+ },
+ "pendulum": {
+  "tex": "T = 2\\pi\\sqrt{\\frac{\\ell}{g}},\\qquad \\ddot{\\theta} + \\frac{g}{\\ell}\\sin\\theta = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 23
+   }
+  ]
+ },
+ "grav_pot": {
+  "tex": "U = -\\frac{GMm}{r},\\qquad g = \\frac{GM}{r^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 22
+   }
+  ]
+ },
+ "inertia": {
+  "tex": "I = \\sum_{i}m_{i}r_{i}^{2},\\qquad L = I\\omega",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 23
+   }
+  ]
+ },
+ "lagrangian": {
+  "tex": "L = T - V,\\qquad \\mathcal{H} = \\sum_{i}p_{i}\\dot{q}_{i} - L",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 23
+   }
+  ]
+ },
+ "kinetic": {
+  "tex": "T = \\tfrac{1}{2}m\\dot{x}^{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 22
+   }
+  ]
+ },
+ "wave_string": {
+  "tex": "v = \\sqrt{\\frac{T}{\\mu}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 22
+   }
+  ]
+ },
+ "doppler_sound": {
+  "tex": "f' = f\\,\\frac{v \\pm v_{o}}{v \\mp v_{s}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 23
+   }
+  ]
+ },
+ "torricelli": {
+  "tex": "v = \\sqrt{2gh}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 23
+   },
+   {
+    "channel": "R",
+    "row": 39
+   }
+  ]
+ },
+ "metric_compat": {
+  "tex": "\\nabla_{\\lambda}g_{\\mu\\nu} = 0,\\qquad \\Gamma^{\\lambda}_{\\mu\\nu} = \\Gamma^{\\lambda}_{\\nu\\mu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 7
+   }
+  ]
+ },
+ "proper_time": {
+  "tex": "d\\tau^{2} = -\\frac{1}{c^{2}}\\,g_{\\mu\\nu}\\,dx^{\\mu}dx^{\\nu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 7
+   }
+  ]
+ },
+ "geodesic_action": {
+  "tex": "S = -mc\\int ds = -mc\\int\\sqrt{-g_{\\mu\\nu}\\,dx^{\\mu}dx^{\\nu}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 7
+   }
+  ]
+ },
+ "vacuum_ricci": {
+  "tex": "R_{\\mu\\nu} = 0,\\qquad R = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 7
+   }
+  ]
+ },
+ "kretschmann": {
+  "tex": "K = R_{\\mu\\nu\\rho\\sigma}R^{\\mu\\nu\\rho\\sigma} = \\frac{48G^{2}M^{2}}{c^{4}r^{6}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 7
+   }
+  ]
+ },
+ "bell_state": {
+  "tex": "|\\Phi^{+}\\rangle = \\frac{1}{\\sqrt{2}}\\left(|00\\rangle + |11\\rangle\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 14
+   }
+  ]
+ },
+ "wkb": {
+  "tex": "\\psi(x) \\approx \\frac{C}{\\sqrt{p(x)}}\\exp\\!\\left(\\frac{i}{\\hbar}\\int^{x}p(x')\\,dx'\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 15
+   }
+  ]
+ },
+ "rabi_osc": {
+  "tex": "P_{e}(t) = \\frac{\\Omega^{2}}{\\Omega^{2}+\\Delta^{2}}\\sin^{2}\\!\\left(\\frac{\\sqrt{\\Omega^{2}+\\Delta^{2}}\\,t}{2}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 14
+   }
+  ]
+ },
+ "landau_zener": {
+  "tex": "P_{\\mathrm{LZ}} = \\exp\\!\\left(-\\frac{2\\pi\\Gamma^{2}}{\\hbar v}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 15
+   }
+  ]
+ },
+ "exchange": {
+  "tex": "\\Psi(\\dots,x_{i},\\dots,x_{j},\\dots) = -\\Psi(\\dots,x_{j},\\dots,x_{i},\\dots)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 15
+   }
+  ]
+ },
+ "many_body": {
+  "tex": "\\hat{H} = \\sum_{ij}h_{ij}\\hat{a}_{i}^{\\dagger}\\hat{a}_{j} + \\tfrac{1}{2}\\sum_{ijkl}V_{ijkl}\\,\\hat{a}_{i}^{\\dagger}\\hat{a}_{j}^{\\dagger}\\hat{a}_{l}\\hat{a}_{k}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 15
+   }
+  ]
+ },
+ "kt_pressure": {
+  "tex": "p = \\tfrac{1}{3}\\,n m\\,\\langle v^{2}\\rangle",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 30
+   }
+  ]
+ },
+ "thermal_wavelength": {
+  "tex": "\\lambda_{\\mathrm{th}} = \\frac{h}{\\sqrt{2\\pi m k_{B}T}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 30
+   }
+  ]
+ },
+ "Z1": {
+  "tex": "Z_{1} = \\frac{V}{\\lambda_{\\mathrm{th}}^{3}},\\qquad \\mu = -k_{B}T\\ln\\frac{Z_{1}}{N}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 30
+   }
+  ]
+ },
+ "diffusion": {
+  "tex": "D = \\tfrac{1}{3}\\,\\bar{v}\\,\\ell,\\qquad \\langle r^{2}(t)\\rangle = 6Dt",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 30
+   }
+  ]
+ },
+ "number_fluct": {
+  "tex": "\\left\\langle(\\Delta N)^{2}\\right\\rangle = N,\\qquad \\frac{\\langle(\\Delta N)^{2}\\rangle}{\\langle N\\rangle^{2}} = \\frac{k_{B}T\\kappa_{T}}{V}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 30
+   }
+  ]
+ },
+ "boltzmann_transport": {
+  "tex": "\\frac{\\partial f}{\\partial t} + \\mathbf{v}\\cdot\\nabla f + \\frac{\\mathbf{F}}{m}\\cdot\\nabla_{\\mathbf{v}}f = \\left(\\frac{\\partial f}{\\partial t}\\right)_{\\mathrm{coll}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 31
+   }
+  ]
+ },
+ "clausius_ineq": {
+  "tex": "\\oint\\frac{\\delta Q}{T_{\\mathrm{res}}} \\le 0,\\qquad dS = \\frac{\\delta Q_{\\mathrm{rev}}}{T}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 31
+   }
+  ]
+ },
+ "phase_eq": {
+  "tex": "\\mu_{\\alpha}(T,p) = \\mu_{\\beta}(T,p),\\qquad f_{\\alpha} = f_{\\beta}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 31
+   }
+  ]
+ },
+ "onsager": {
+  "tex": "J_{i} = \\sum_{j}L_{ij}X_{j},\\qquad L_{ij} = L_{ji}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 31
+   }
+  ]
+ },
+ "gibbs_phase_rule": {
+  "tex": "F = C - P + 2",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 31
+   }
+  ]
+ },
+ "euler_1d": {
+  "tex": "\\begin{aligned}\\partial_{t}\\rho + \\partial_{x}(\\rho u) &= 0\\\\ \\partial_{t}(\\rho u) + \\partial_{x}(\\rho u^{2}+p) &= 0\\\\ \\partial_{t}E + \\partial_{x}\\!\\left[(E+p)u\\right] &= 0\\end{aligned}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 38
+   }
+  ]
+ },
+ "shock_ratio": {
+  "tex": "\\frac{\\rho_{2}}{\\rho_{1}} = \\frac{(\\gamma+1)M_{1}^{2}}{(\\gamma-1)M_{1}^{2}+2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 36
+   }
+  ]
+ },
+ "reynolds_decomp": {
+  "tex": "u_{i} = \\bar{u}_{i} + u'_{i},\\qquad \\langle u'_{i}\\rangle = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 38
+   }
+  ]
+ },
+ "reynolds_stress": {
+  "tex": "\\tau_{ij} = -\\rho\\,\\overline{u'_{i}u'_{j}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 38
+   }
+  ]
+ },
+ "tke": {
+  "tex": "k = \\tfrac{1}{2}\\,\\overline{u'_{i}u'_{i}},\\qquad \\varepsilon = \\nu\\,\\overline{\\partial_{j}u'_{i}\\,\\partial_{j}u'_{i}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 38
+   }
+  ]
+ },
+ "turb_visc": {
+  "tex": "\\nu_{t} = C_{\\mu}\\frac{k^{2}}{\\varepsilon},\\qquad P_{k} = -\\overline{u'_{i}u'_{j}}\\,\\partial_{j}\\bar{u}_{i}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 38
+   }
+  ]
+ },
+ "strain_rate": {
+  "tex": "S_{ij} = \\tfrac{1}{2}\\left(\\partial_{i}u_{j} + \\partial_{j}u_{i}\\right),\\qquad \\theta = \\partial_{i}u_{i}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 38
+   }
+  ]
+ },
+ "drag": {
+  "tex": "F_{D} = \\tfrac{1}{2}\\rho v^{2}C_{D}A,\\qquad L = \\tfrac{1}{2}\\rho v^{2}C_{L}A",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 39
+   }
+  ]
+ },
+ "fick": {
+  "tex": "\\mathbf{J} = -D\\nabla c,\\qquad \\frac{\\partial c}{\\partial t} = D\\nabla^{2}c",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 39
+   }
+  ]
+ },
+ "stokes_einstein": {
+  "tex": "D = \\frac{k_{B}T}{6\\pi\\mu R}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 39
+   }
+  ]
+ },
+ "capillary_length": {
+  "tex": "\\ell_{c} = \\sqrt{\\frac{\\gamma}{\\rho g}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 39
+   }
+  ]
+ },
+ "gauge_group": {
+  "tex": "\\mathrm{SU}(3)_{C}\\times\\mathrm{SU}(2)_{L}\\times\\mathrm{U}(1)_{Y}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 55
+   }
+  ]
+ },
+ "cov_deriv": {
+  "tex": "D_{\\mu} = \\partial_{\\mu} - ig_{s}G^{a}_{\\mu}T^{a} - igW^{i}_{\\mu}\\frac{\\tau^{i}}{2} - ig'YB_{\\mu}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 55
+   }
+  ]
+ },
+ "alpha_s": {
+  "tex": "\\alpha_{s}(M_{Z}) = 0.1179 \\pm 0.0010",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 55
+   }
+  ]
+ },
+ "weinberg": {
+  "tex": "\\sin^{2}\\theta_{W} = 0.23122 \\pm 0.00004",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 55
+   }
+  ]
+ },
+ "higgs_mass": {
+  "tex": "m_{H} = 125.20 \\pm 0.11\\,\\mathrm{GeV}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 55
+   }
+  ]
+ },
+ "ee_sigma": {
+  "tex": "\\sigma(e^{+}e^{-}\\to\\mu^{+}\\mu^{-}) = \\frac{4\\pi\\alpha^{2}}{3s}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 55
+   }
+  ]
+ },
+ "muon_width": {
+  "tex": "\\Gamma(\\mu\\to e\\nu\\bar{\\nu}) = \\frac{G_{F}^{2}m_{\\mu}^{5}}{192\\pi^{3}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 55
+   }
+  ]
+ },
+ "neutrino_osc": {
+  "tex": "P(\\nu_{\\alpha}\\to\\nu_{\\beta}) = \\sin^{2}(2\\theta)\\,\\sin^{2}\\!\\left(\\frac{\\Delta m^{2}L}{4E}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 55
+   }
+  ]
+ },
+ "areal_velocity": {
+  "tex": "\\frac{dA}{dt} = \\frac{L}{2m}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 1
+   }
+  ]
+ },
+ "kepler_orbit": {
+  "tex": "r(\\theta) = \\frac{p}{1 + e\\cos\\theta},\\qquad p = \\frac{L^{2}}{GMm^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 1
+   }
+  ]
+ },
+ "virial": {
+  "tex": "2\\langle T\\rangle + \\langle U\\rangle = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 1
+   }
+  ]
+ },
+ "reduced_mass": {
+  "tex": "\\mu = \\frac{m_{1}m_{2}}{m_{1}+m_{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 1
+   }
+  ]
+ },
+ "newton_limit": {
+  "tex": "g_{\\mu\\nu} \\approx \\eta_{\\mu\\nu} + h_{\\mu\\nu},\\qquad |h_{\\mu\\nu}| \\ll 1",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 2
+   }
+  ]
+ },
+ "harmonic_gauge": {
+  "tex": "\\partial^{\\mu}\\bar{h}_{\\mu\\nu} = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 2
+   }
+  ]
+ },
+ "weak_redshift": {
+  "tex": "\\frac{\\Delta\\nu}{\\nu} = \\frac{\\Delta\\Phi}{c^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 2
+   }
+  ]
+ },
+ "rho_lambda": {
+  "tex": "\\rho_{\\Lambda} = \\frac{\\Lambda c^{2}}{8\\pi G},\\qquad p_{\\Lambda} = -\\rho_{\\Lambda}c^{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 3
+   }
+  ]
+ },
+ "grav_wave_strain": {
+  "tex": "h \\sim \\frac{2G}{c^{4}}\\,\\frac{\\ddot{Q}}{r}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 3
+   }
+  ]
+ },
+ "geodesic_deviation": {
+  "tex": "\\frac{D^{2}\\xi^{\\mu}}{D\\tau^{2}} = -R^{\\mu}{}_{\\nu\\rho\\sigma}\\,u^{\\nu}\\xi^{\\rho}u^{\\sigma}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 7
+   }
+  ]
+ },
+ "effective_potential": {
+  "tex": "V_{\\mathrm{eff}}(r) = -\\frac{GM}{r} + \\frac{L^{2}}{2mr^{2}} - \\frac{GML^{2}}{mc^{2}r^{3}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 7
+   }
+  ]
+ },
+ "compton": {
+  "tex": "\\lambda_{C} = \\frac{h}{m_{e}c}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 10
+   }
+  ]
+ },
+ "bohr_magneton": {
+  "tex": "\\mu_{B} = \\frac{e\\hbar}{2m_{e}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 10
+   }
+  ]
+ },
+ "em_plane_wave": {
+  "tex": "\\mathbf{E} = \\mathbf{E}_{0}\\,e^{i(\\mathbf{k}\\cdot\\mathbf{r}-\\omega t)},\\qquad B_{0} = \\frac{E_{0}}{c}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 17
+   }
+  ]
+ },
+ "displacement_current": {
+  "tex": "\\mathbf{J}_{d} = \\varepsilon_{0}\\frac{\\partial\\mathbf{E}}{\\partial t}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 17
+   }
+  ]
+ },
+ "cyclotron_radius": {
+  "tex": "r_{L} = \\frac{mv_{\\perp}}{|q|B}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 20
+   }
+  ]
+ },
+ "radiation_pressure": {
+  "tex": "p_{\\mathrm{rad}} = \\frac{I}{c}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 20
+   }
+  ]
+ },
+ "rel_momentum": {
+  "tex": "\\mathbf{p} = \\gamma m\\mathbf{v}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 22
+   }
+  ]
+ },
+ "rel_energy": {
+  "tex": "E = \\gamma mc^{2},\\qquad K = (\\gamma-1)mc^{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 22
+   }
+  ]
+ },
+ "parallel_axis": {
+  "tex": "I = I_{\\mathrm{cm}} + Md^{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 23
+   }
+  ]
+ },
+ "centripetal": {
+  "tex": "a_{c} = \\frac{v^{2}}{r} = \\omega^{2}r",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 23
+   }
+  ]
+ },
+ "fermi_energy": {
+  "tex": "E_{F} = \\frac{\\hbar^{2}}{2m}\\left(3\\pi^{2}n\\right)^{2/3}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 30
+   }
+  ]
+ },
+ "fermi_temp": {
+  "tex": "T_{F} = \\frac{E_{F}}{k_{B}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 30
+   }
+  ]
+ },
+ "langevin": {
+  "tex": "m\\ddot{x} = -\\gamma\\dot{x} + \\xi(t),\\qquad \\langle\\xi(t)\\xi(t')\\rangle = 2\\gamma k_{B}T\\,\\delta(t-t')",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 31
+   }
+  ]
+ },
+ "poiseuille": {
+  "tex": "Q = \\frac{\\pi R^{4}\\Delta p}{8\\mu L}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 33
+   }
+  ]
+ },
+ "stokes_flow": {
+  "tex": "\\mu\\nabla^{2}\\mathbf{v} = \\nabla p,\\qquad \\nabla\\cdot\\mathbf{v} = 0",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 33
+   }
+  ]
+ },
+ "grashof": {
+  "tex": "Gr = \\frac{g\\beta\\Delta T L^{3}}{\\nu^{2}},\\qquad Ra = Gr\\,Pr",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 39
+   }
+  ]
+ },
+ "golden_ratio": {
+  "tex": "\\varphi = \\frac{1+\\sqrt{5}}{2} = 1.6180339887\\ldots",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 41
+   }
+  ]
+ },
+ "fibonacci": {
+  "tex": "F_{n} = \\frac{\\varphi^{n} - \\psi^{n}}{\\sqrt{5}},\\qquad \\psi = \\frac{1-\\sqrt{5}}{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 41
+   }
+  ]
+ },
+ "legendre_transform": {
+  "tex": "f^{*}(p) = \\sup_{x}\\left(px - f(x)\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 43
+   }
+  ]
+ },
+ "canonical_action": {
+  "tex": "J = \\oint p\\,dq,\\qquad \\omega = \\frac{\\partial H}{\\partial J}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 43
+   }
+  ]
+ },
+ "green": {
+  "tex": "\\iint_{D}\\left(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\right)dx\\,dy = \\oint_{\\partial D}\\left(P\\,dx + Q\\,dy\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 44
+   }
+  ]
+ },
+ "laplacian": {
+  "tex": "\\Delta = \\nabla\\cdot\\nabla = \\sum_{i}\\frac{\\partial^{2}}{\\partial x_{i}^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 44
+   }
+  ]
+ },
+ "hilbert_transform": {
+  "tex": "\\mathcal{H}f(t) = \\frac{1}{\\pi}\\,\\mathrm{p.v.}\\int_{-\\infty}^{\\infty}\\frac{f(\\tau)}{t-\\tau}\\,d\\tau",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 45
+   }
+  ]
+ },
+ "fourier_uncertainty": {
+  "tex": "\\Delta x\\,\\Delta\\xi \\ge \\frac{1}{4\\pi}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 45
+   }
+  ]
+ },
+ "fermion_mass": {
+  "tex": "m_{f} = \\frac{y_{f}v}{\\sqrt{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 49
+   }
+  ]
+ },
+ "higgs_quartic": {
+  "tex": "\\lambda = \\frac{m_{H}^{2}}{2v^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 49
+   }
+  ]
+ },
+ "yukawa_top": {
+  "tex": "y_{t} = \\frac{\\sqrt{2}\\,m_{t}}{v} \\approx 0.995",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 49
+   }
+  ]
+ },
+ "lie_algebra": {
+  "tex": "[T^{a},T^{b}] = i f^{abc}T^{c},\\qquad \\operatorname{tr}(T^{a}T^{b}) = \\tfrac{1}{2}\\delta^{ab}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 50
+   }
+  ]
+ },
+ "gauge_cov": {
+  "tex": "\\partial_{\\mu} \\;\\to\\; D_{\\mu} = \\partial_{\\mu} - ig\\,A^{a}_{\\mu}T^{a}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 50
+   }
+  ]
+ },
+ "color_identity": {
+  "tex": "\\sum_{a}T^{a}_{ij}T^{a}_{kl} = \\tfrac{1}{2}\\left(\\delta_{il}\\delta_{jk} - \\frac{1}{N_{c}}\\delta_{ij}\\delta_{kl}\\right)",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 50
+   }
+  ]
+ },
+ "alpha_em_z": {
+  "tex": "\\alpha_{\\mathrm{em}}^{-1}(M_{Z}) = 127.95",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 51
+   }
+  ]
+ },
+ "gamma_z": {
+  "tex": "\\Gamma_{Z} = 2.4952\\,\\mathrm{GeV},\\qquad M_{Z} = 91.1876\\,\\mathrm{GeV}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 51
+   }
+  ]
+ },
+ "proton_mass": {
+  "tex": "m_{p} = 938.27208816\\,\\mathrm{MeV}/c^{2}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 51
+   }
+  ]
+ },
+ "planck_density": {
+  "tex": "\\rho_{P} = \\frac{c^{5}}{\\hbar G^{2}} \\approx 5.155\\times10^{96}\\,\\mathrm{kg\\,m^{-3}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 54
+   }
+  ]
+ },
+ "holographic_bound": {
+  "tex": "S_{\\max} = \\frac{k_{B}A}{4\\ell_{P}^{2}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 54
+   }
+  ]
+ },
+ "qg_uncertainty": {
+  "tex": "\\Delta x \\gtrsim \\ell_{P},\\qquad \\Delta t \\gtrsim t_{P}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 54
+   }
+  ]
+ },
+ "deceleration": {
+  "tex": "q = -\\frac{\\ddot{a}a}{\\dot{a}^{2}},\\qquad j = \\frac{\\dddot{a}a^{2}}{\\dot{a}^{3}}",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 57
+   }
+  ]
+ },
+ "green_kubo": {
+  "tex": "\\sigma = \\frac{1}{k_{B}T}\\int_{0}^{\\infty}\\left\\langle J(0)J(t)\\right\\rangle dt",
+  "uses": [
+   {
+    "channel": "R",
+    "row": 31
+   }
+  ]
+ }
+}

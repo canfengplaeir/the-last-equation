@@ -1,0 +1,9 @@
+
+# repo hygiene (added before publish)
+node_modules/
+out/
+labs/
+tools/__pycache__/
+assets/atlas/*.raw
+audio/stems/
+*.log

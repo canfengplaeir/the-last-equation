@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE LAST EQUATION — a 15-second cosmic spectacle</title>
+<style>
+  @font-face { font-family: 'Cinzel'; src: url('../assets/atlas/fonts/Cinzel-Variable.ttf') format('truetype'); font-display: swap; }
+  @font-face { font-family: 'Cormorant'; src: url('../assets/atlas/fonts/CormorantGaramond-Variable.ttf') format('truetype'); font-display: swap; }
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; overflow: hidden; color: #efe3cd; }
+  #film { position: fixed; inset: 0; margin: auto; display: block; background: #000;
+          width: 100vw; height: 100vh; object-fit: contain; }
+  #err { display: none; position: fixed; left: 20px; top: 20px; right: 20px; z-index: 30; padding: 18px 22px;
+         background: rgba(20,5,4,.94); border: 1px solid #7a3020; color: #ffb9a4; white-space: pre-wrap;
+         font: 13px/1.55 ui-monospace, Consolas, monospace; border-radius: 6px; max-height: 80vh; overflow: auto; }
+  #hud { display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 0 4.2vw 3.2vh;
+         align-items: flex-end; justify-content: space-between; gap: 28px;
+         background: linear-gradient(to top, rgba(2,3,5,.92) 0%, rgba(2,3,5,.66) 42%, rgba(2,3,5,0) 100%);
+         font-family: 'Cinzel', 'Times New Roman', serif; user-select: none; }
+  body.with-ui #film { width: min(100vw, 177.7778vh); height: min(100vh, 56.25vw); }
+  .brand { display: flex; flex-direction: column; gap: 7px; min-width: 240px; }
+  .brand .kicker { font-family: 'Cormorant', Georgia, serif; font-size: 11px; letter-spacing: .44em; color: #ad9d82; }
+  .brand .name { font-size: clamp(14px, 1.45vw, 21px); letter-spacing: .44em; color: #f0dfc2; font-weight: 500; }
+  .brand .sub { font-family: 'Cormorant', Georgia, serif; font-style: italic; font-size: 12px; letter-spacing: .12em; color: #8f826f; }
+  .transport { display: flex; flex-direction: column; gap: 13px; flex: 1; max-width: 760px; }
+  .row { display: flex; align-items: center; gap: 14px; }
+  button { appearance: none; background: transparent; border: 1px solid rgba(225,194,143,.38); color: #eddbbd;
+           font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: .24em; padding: 9px 13px 8px;
+           cursor: pointer; transition: background .2s, border-color .2s; white-space: nowrap; }
+  button:hover { background: rgba(237,203,150,.10); border-color: rgba(237,203,150,.7); }
+  #play { min-width: 78px; }
+  #scrub { --p: 28%; flex: 1; appearance: none; height: 2px; background: linear-gradient(to right, #e3bd82 var(--p), rgba(255,255,255,.17) var(--p)); outline: none; cursor: pointer; }
+  #scrub::-webkit-slider-thumb { appearance: none; width: 11px; height: 11px; border-radius: 50%; background: #f7e7c9; border: 1px solid #9b7b4e; box-shadow: 0 0 14px rgba(255,200,130,.55); cursor: pointer; }
+  #timecode { font-size: 10px; letter-spacing: .18em; color: #b8a889; min-width: 112px; text-align: right; font-variant-numeric: tabular-nums; }
+  .hint { font-family: 'Cormorant', Georgia, serif; font-size: 11px; letter-spacing: .13em; color: #7c7162; }
+  #sound { font-size: 9px; }
+  @media (max-width: 760px) { .brand .sub, .hint, .brand .kicker { display: none; } #hud { flex-direction: column; align-items: stretch; } .transport { max-width: none; } }
+</style>
+</head>
+<body>
+  <canvas id="film" width="3840" height="2160" aria-label="THE LAST EQUATION — black hole and codex animation"></canvas>
+  <div id="err"></div>
+  <div id="hud">
+    <div class="brand">
+      <div class="kicker">A STUDY IN GRAVITY &amp; GOLD</div>
+      <div class="name">THE LAST EQUATION</div>
+      <div class="sub">Where every law falls silent</div>
+    </div>
+    <div class="transport">
+      <div class="row">
+        <button id="play" type="button">PLAY</button>
+        <input id="scrub" type="range" min="0" max="1000" value="280" aria-label="Timeline">
+        <span id="timecode">4.20 / 15.00 s</span>
+        <button id="sound" type="button">SOUND OFF</button>
+      </div>
+      <div class="hint">Drag the timeline to scrub. Space toggles playback. Pure WebGL2 + GLSL, no engine. 4K master: 3840 × 2160 · 30 fps · 15 s.</div>
+    </div>
+  </div>
+  <audio id="score" src="../audio/soundtrack_master.wav" preload="auto"></audio>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

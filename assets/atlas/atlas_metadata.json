@@ -1,0 +1,9545 @@
+{
+ "title": "THE LAST EQUATION — Formula Codex Atlas",
+ "version": "1.0",
+ "generatedAt": "2026-12-15T18:12:01+0800",
+ "project": "singularity / THE LAST EQUATION (15 s 4K film)",
+ "generator": "tools/generate-atlas.mjs -> MathJax 3.2.2 tex-svg-full (offline) -> Edge SVG raster -> labs/codex/src/compose_atlas.py",
+ "offline": true,
+ "atlas": {
+  "file": "formula_atlas_rg8.png",
+  "rawFile": "formula_atlas_rg8.raw",
+  "width": 8192,
+  "height": 8192,
+  "pngEncoding": "RGBA8 opaque PNG (A=255, B=0) carrying two coverage channels; R = fine dense equation rows, G = large hero equation plates. Equivalent to RG8: read .r / .g. Uploading the PNG to WebGL as RGBA8 and sampling .rg is the intended path.",
+  "rawEncoding": "formula_atlas_rg8.raw: interleaved uint8 RG, little-endian byte layout [row][col][R,G], 8192*8192*2 = 134,217,728 bytes, row-major from top-left. Upload directly with texImage2D(RG8, ..., RG, UNSIGNED_BYTE, data).",
+  "inkConvention": "0 = no ink, 255 = full ink coverage (anti-aliased edge coverage); additive/glow tint is the shader's job.",
+  "origin": "image top-left = (0,0); U increases right, V increases down. If uploading with flipY=true remember V is mirrored.",
+  "uTiling": {
+   "period": 1.0,
+   "note": "Each channel is horizontally tileable by repeating U with period 1.0. All ink is inside x in [170, 8022]; columns 0..129 and 8063..8191 are exactly 0 (zero-alpha margins), so tiling in U never slices a glyph. A 130 px smoothstep fade is applied to both edges as insurance.",
+   "zeroMarginLeftPx": 130,
+   "zeroMarginRightPx": 130,
+   "contentMinX": 170,
+   "contentMaxX": 8022,
+   "suggestedHSafeUV": [
+    0.01587,
+    0.98413
+   ],
+   "zeroInkGutterPct": 3.17
+  },
+  "vMargins": {
+   "top": 128,
+   "bottom": 128
+  },
+  "coverage": {
+   "fineR": {
+    "meanCoverage": 0.02572,
+    "meanCoverage255": 6.56,
+    "inkFrac_gt8": 0.0359,
+    "inkFrac_gt32": 0.033,
+    "inkFrac_gt64": 0.0305,
+    "inkFrac_gt128": 0.0253,
+    "peak": 255,
+    "nonzeroBBox": [
+     220,
+     169,
+     7972,
+     8048
+    ]
+   },
+   "heroG": {
+    "meanCoverage": 0.01558,
+    "meanCoverage255": 3.97,
+    "inkFrac_gt8": 0.0171,
+    "inkFrac_gt32": 0.0166,
+    "inkFrac_gt64": 0.0163,
+    "inkFrac_gt128": 0.0156,
+    "peak": 255,
+    "nonzeroBBox": [
+     522,
+     324,
+     7669,
+     7873
+    ]
+   },
+   "combined": {
+    "inkFrac_gt8_union": 0.0522,
+    "meanCoverage255_sum": 10.53
+   },
+   "checksFine": {
+    "leftEdgeZeroCols": 0,
+    "rightEdgeZeroCols": 0,
+    "leftEdgeFirst64Zero": 0,
+    "rightEdgeLast64Zero": 0,
+    "topMarginZero": 0,
+    "bottomMarginZero": 0,
+    "seamMaxFirst32": 0,
+    "seamMaxLast32": 0,
+    "inkBBox": [
+     220,
+     169,
+     7972,
+     8048
+    ],
+    "gutterLeftPx": 220,
+    "gutterRightPx": 220
+   },
+   "checksHero": {
+    "leftEdgeZeroCols": 0,
+    "rightEdgeZeroCols": 0,
+    "leftEdgeFirst64Zero": 0,
+    "rightEdgeLast64Zero": 0,
+    "topMarginZero": 0,
+    "bottomMarginZero": 0,
+    "seamMaxFirst32": 0,
+    "seamMaxLast32": 0,
+    "inkBBox": [
+     522,
+     324,
+     7669,
+     7873
+    ],
+    "gutterLeftPx": 522,
+    "gutterRightPx": 523
+   }
+  }
+ },
+ "fine": {
+  "channel": "R",
+  "rows": [
+   {
+    "i": 0,
+    "y0": 128,
+    "y1": 252,
+    "align": "center",
+    "margin": 240,
+    "section": "I  ·  THE GEOMETRY OF SPACETIME",
+    "fill": 0.4985,
+    "scale": 1.0,
+    "inkLeft": 2054,
+    "inkRight": 6138,
+    "items": [
+     {
+      "kind": "rule",
+      "x": 2054,
+      "y": 172,
+      "w": 1280,
+      "h": 36
+     },
+     {
+      "kind": "text",
+      "x": 3380,
+      "y": 168,
+      "w": 1433,
+      "h": 43,
+      "text": "I  ·  THE GEOMETRY OF SPACETIME"
+     },
+     {
+      "kind": "rule",
+      "x": 4858,
+      "y": 172,
+      "w": 1280,
+      "h": 36
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "y0": 252,
+    "y1": 376,
+    "align": "justify",
+    "margin": 230,
+    "section": "I  ·  THE GEOMETRY OF SPACETIME",
+    "fill": 0.9438,
+    "scale": 1.0,
+    "inkLeft": 230,
+    "inkRight": 7962,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 230,
+      "y": 266,
+      "w": 342,
+      "h": 95,
+      "id": "newton_grav"
+     },
+     {
+      "kind": "sep",
+      "x": 774,
+      "y": 295,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1015,
+      "y": 270,
+      "w": 447,
+      "h": 87,
+      "id": "grav_poisson"
+     },
+     {
+      "kind": "sep",
+      "x": 1664,
+      "y": 295,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1905,
+      "y": 270,
+      "w": 208,
+      "h": 87,
+      "id": "kepler3"
+     },
+     {
+      "kind": "sep",
+      "x": 2316,
+      "y": 295,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2556,
+      "y": 276,
+      "w": 350,
+      "h": 77,
+      "id": "gauss_grav"
+     },
+     {
+      "kind": "sep",
+      "x": 3108,
+      "y": 295,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3349,
+      "y": 277,
+      "w": 203,
+      "h": 74,
+      "id": "escape_velocity"
+     },
+     {
+      "kind": "sep",
+      "x": 3754,
+      "y": 295,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3995,
+      "y": 277,
+      "w": 191,
+      "h": 74,
+      "id": "orbital_velocity"
+     },
+     {
+      "kind": "sep",
+      "x": 4388,
+      "y": 295,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4629,
+      "y": 278,
+      "w": 201,
+      "h": 72,
+      "id": "tidal_accel"
+     },
+     {
+      "kind": "sep",
+      "x": 5032,
+      "y": 295,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5273,
+      "y": 277,
+      "w": 164,
+      "h": 74,
+      "id": "areal_velocity"
+     },
+     {
+      "kind": "sep",
+      "x": 5640,
+      "y": 295,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5880,
+      "y": 277,
+      "w": 504,
+      "h": 74,
+      "id": "kepler_orbit"
+     },
+     {
+      "kind": "sep",
+      "x": 6586,
+      "y": 295,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6827,
+      "y": 278,
+      "w": 468,
+      "h": 72,
+      "id": "virial"
+     },
+     {
+      "kind": "sep",
+      "x": 7498,
+      "y": 295,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7738,
+      "y": 278,
+      "w": 224,
+      "h": 72,
+      "id": "reduced_mass"
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "y0": 376,
+    "y1": 500,
+    "align": "justify",
+    "margin": 260,
+    "section": "I  ·  THE GEOMETRY OF SPACETIME",
+    "fill": 0.9365,
+    "scale": 1.0,
+    "inkLeft": 260,
+    "inkRight": 7932,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 260,
+      "y": 388,
+      "w": 448,
+      "h": 100,
+      "id": "efe_brace"
+     },
+     {
+      "kind": "sep",
+      "x": 921,
+      "y": 419,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1172,
+      "y": 394,
+      "w": 634,
+      "h": 87,
+      "id": "einstein_tensor"
+     },
+     {
+      "kind": "sep",
+      "x": 2019,
+      "y": 419,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2270,
+      "y": 397,
+      "w": 341,
+      "h": 82,
+      "id": "tmunu"
+     },
+     {
+      "kind": "sep",
+      "x": 2824,
+      "y": 419,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3075,
+      "y": 400,
+      "w": 354,
+      "h": 77,
+      "id": "conservation"
+     },
+     {
+      "kind": "sep",
+      "x": 3642,
+      "y": 419,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3892,
+      "y": 398,
+      "w": 365,
+      "h": 79,
+      "id": "bianchi"
+     },
+     {
+      "kind": "sep",
+      "x": 4470,
+      "y": 419,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4721,
+      "y": 401,
+      "w": 418,
+      "h": 74,
+      "id": "bianchi_diff"
+     },
+     {
+      "kind": "sep",
+      "x": 5352,
+      "y": 419,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5603,
+      "y": 400,
+      "w": 963,
+      "h": 77,
+      "id": "newton_limit"
+     },
+     {
+      "kind": "sep",
+      "x": 6779,
+      "y": 419,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7030,
+      "y": 402,
+      "w": 272,
+      "h": 72,
+      "id": "harmonic_gauge"
+     },
+     {
+      "kind": "sep",
+      "x": 7515,
+      "y": 419,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7766,
+      "y": 402,
+      "w": 166,
+      "h": 72,
+      "id": "weak_redshift"
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "y0": 500,
+    "y1": 624,
+    "align": "justify",
+    "margin": 220,
+    "section": "I  ·  THE GEOMETRY OF SPACETIME",
+    "fill": 0.8242,
+    "scale": 1.0,
+    "inkLeft": 720,
+    "inkRight": 7472,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 720,
+      "y": 512,
+      "w": 640,
+      "h": 100,
+      "id": "eh_action"
+     },
+     {
+      "kind": "sep",
+      "x": 1594,
+      "y": 543,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1868,
+      "y": 522,
+      "w": 296,
+      "h": 79,
+      "id": "quadrupole"
+     },
+     {
+      "kind": "sep",
+      "x": 2398,
+      "y": 543,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2672,
+      "y": 521,
+      "w": 342,
+      "h": 82,
+      "id": "wave_eq"
+     },
+     {
+      "kind": "sep",
+      "x": 3248,
+      "y": 543,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3522,
+      "y": 525,
+      "w": 498,
+      "h": 74,
+      "id": "htrace"
+     },
+     {
+      "kind": "sep",
+      "x": 4254,
+      "y": 543,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4528,
+      "y": 526,
+      "w": 453,
+      "h": 72,
+      "id": "adm_constraint"
+     },
+     {
+      "kind": "sep",
+      "x": 5216,
+      "y": 543,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5488,
+      "y": 526,
+      "w": 394,
+      "h": 72,
+      "id": "adm_momentum"
+     },
+     {
+      "kind": "sep",
+      "x": 6118,
+      "y": 543,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6390,
+      "y": 524,
+      "w": 424,
+      "h": 77,
+      "id": "rho_lambda"
+     },
+     {
+      "kind": "sep",
+      "x": 7050,
+      "y": 543,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7322,
+      "y": 526,
+      "w": 150,
+      "h": 72,
+      "id": "grav_wave_strain"
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "y0": 624,
+    "y1": 748,
+    "align": "justify",
+    "margin": 200,
+    "section": "I  ·  THE GEOMETRY OF SPACETIME",
+    "fill": 0.736,
+    "scale": 1.0,
+    "inkLeft": 1082,
+    "inkRight": 7111,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 1082,
+      "y": 634,
+      "w": 1110,
+      "h": 105,
+      "id": "schwarzschild"
+     },
+     {
+      "kind": "sep",
+      "x": 2426,
+      "y": 667,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2700,
+      "y": 641,
+      "w": 206,
+      "h": 90,
+      "id": "rs"
+     },
+     {
+      "kind": "sep",
+      "x": 3140,
+      "y": 667,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3414,
+      "y": 645,
+      "w": 441,
+      "h": 82,
+      "id": "kerr_horizon"
+     },
+     {
+      "kind": "sep",
+      "x": 4090,
+      "y": 667,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4362,
+      "y": 648,
+      "w": 227,
+      "h": 77,
+      "id": "isco"
+     },
+     {
+      "kind": "sep",
+      "x": 4824,
+      "y": 667,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5098,
+      "y": 649,
+      "w": 183,
+      "h": 74,
+      "id": "frame_drag"
+     },
+     {
+      "kind": "sep",
+      "x": 5516,
+      "y": 667,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5788,
+      "y": 648,
+      "w": 339,
+      "h": 77,
+      "id": "redshift_static"
+     },
+     {
+      "kind": "sep",
+      "x": 6362,
+      "y": 667,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6636,
+      "y": 648,
+      "w": 475,
+      "h": 77,
+      "id": "photon_sphere"
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "y0": 748,
+    "y1": 872,
+    "align": "justify",
+    "margin": 280,
+    "section": "I  ·  THE GEOMETRY OF SPACETIME",
+    "fill": 0.7032,
+    "scale": 1.0,
+    "inkLeft": 1216,
+    "inkRight": 6977,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 1216,
+      "y": 758,
+      "w": 509,
+      "h": 105,
+      "id": "geodesic"
+     },
+     {
+      "kind": "sep",
+      "x": 1960,
+      "y": 791,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2232,
+      "y": 768,
+      "w": 983,
+      "h": 84,
+      "id": "christoffel"
+     },
+     {
+      "kind": "sep",
+      "x": 3450,
+      "y": 791,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3724,
+      "y": 770,
+      "w": 557,
+      "h": 79,
+      "id": "flrw_metric"
+     },
+     {
+      "kind": "sep",
+      "x": 4516,
+      "y": 791,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4788,
+      "y": 774,
+      "w": 127,
+      "h": 72,
+      "id": "kerr_a"
+     },
+     {
+      "kind": "sep",
+      "x": 5150,
+      "y": 791,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5424,
+      "y": 774,
+      "w": 518,
+      "h": 72,
+      "id": "kerr_sigma"
+     },
+     {
+      "kind": "sep",
+      "x": 6176,
+      "y": 791,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6450,
+      "y": 774,
+      "w": 527,
+      "h": 72,
+      "id": "kerr_delta"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "y0": 872,
+    "y1": 996,
+    "align": "justify",
+    "margin": 220,
+    "section": "I  ·  THE GEOMETRY OF SPACETIME",
+    "fill": 0.8674,
+    "scale": 1.0,
+    "inkLeft": 543,
+    "inkRight": 7649,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 543,
+      "y": 882,
+      "w": 1414,
+      "h": 105,
+      "id": "riemann"
+     },
+     {
+      "kind": "sep",
+      "x": 2192,
+      "y": 915,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2465,
+      "y": 892,
+      "w": 1050,
+      "h": 84,
+      "id": "ricci"
+     },
+     {
+      "kind": "sep",
+      "x": 3750,
+      "y": 915,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4023,
+      "y": 897,
+      "w": 1006,
+      "h": 74,
+      "id": "ray_chor"
+     },
+     {
+      "kind": "sep",
+      "x": 5264,
+      "y": 915,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5537,
+      "y": 897,
+      "w": 993,
+      "h": 74,
+      "id": "weyl"
+     },
+     {
+      "kind": "sep",
+      "x": 6765,
+      "y": 915,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7038,
+      "y": 889,
+      "w": 611,
+      "h": 90,
+      "id": "efe_expanded"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "y0": 996,
+    "y1": 1120,
+    "align": "justify",
+    "margin": 250,
+    "section": "I  ·  THE GEOMETRY OF SPACETIME",
+    "fill": 0.8247,
+    "scale": 1.0,
+    "inkLeft": 718,
+    "inkRight": 7474,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 718,
+      "y": 1014,
+      "w": 684,
+      "h": 87,
+      "id": "geodesic_action"
+     },
+     {
+      "kind": "sep",
+      "x": 1638,
+      "y": 1039,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1910,
+      "y": 1018,
+      "w": 369,
+      "h": 79,
+      "id": "proper_time"
+     },
+     {
+      "kind": "sep",
+      "x": 2514,
+      "y": 1039,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2788,
+      "y": 1018,
+      "w": 679,
+      "h": 79,
+      "id": "metric_compat"
+     },
+     {
+      "kind": "sep",
+      "x": 3702,
+      "y": 1039,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3974,
+      "y": 1018,
+      "w": 677,
+      "h": 79,
+      "id": "vacuum_ricci"
+     },
+     {
+      "kind": "sep",
+      "x": 4886,
+      "y": 1039,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5160,
+      "y": 1018,
+      "w": 437,
+      "h": 79,
+      "id": "kretschmann"
+     },
+     {
+      "kind": "sep",
+      "x": 5832,
+      "y": 1039,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6104,
+      "y": 1020,
+      "w": 351,
+      "h": 77,
+      "id": "geodesic_deviation"
+     },
+     {
+      "kind": "sep",
+      "x": 6690,
+      "y": 1039,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6964,
+      "y": 1021,
+      "w": 510,
+      "h": 74,
+      "id": "effective_potential"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "y0": 1120,
+    "y1": 1244,
+    "align": "center",
+    "margin": 240,
+    "section": "II  ·  THE QUANTUM WORLD",
+    "fill": 0.4717,
+    "scale": 1.0,
+    "inkLeft": 2164,
+    "inkRight": 6028,
+    "items": [
+     {
+      "kind": "rule",
+      "x": 2164,
+      "y": 1164,
+      "w": 1320,
+      "h": 36
+     },
+     {
+      "kind": "text",
+      "x": 3530,
+      "y": 1154,
+      "w": 1131,
+      "h": 57,
+      "text": "II  ·  THE QUANTUM WORLD"
+     },
+     {
+      "kind": "rule",
+      "x": 4708,
+      "y": 1164,
+      "w": 1320,
+      "h": 36
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "y0": 1244,
+    "y1": 1368,
+    "align": "justify",
+    "margin": 220,
+    "section": "II  ·  THE QUANTUM WORLD",
+    "fill": 0.8247,
+    "scale": 1.0,
+    "inkLeft": 718,
+    "inkRight": 7474,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 718,
+      "y": 1252,
+      "w": 795,
+      "h": 108,
+      "id": "schrodinger"
+     },
+     {
+      "kind": "sep",
+      "x": 1748,
+      "y": 1287,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2022,
+      "y": 1264,
+      "w": 606,
+      "h": 84,
+      "id": "tise"
+     },
+     {
+      "kind": "sep",
+      "x": 2862,
+      "y": 1287,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3136,
+      "y": 1266,
+      "w": 384,
+      "h": 79,
+      "id": "planck"
+     },
+     {
+      "kind": "sep",
+      "x": 3754,
+      "y": 1287,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4028,
+      "y": 1266,
+      "w": 561,
+      "h": 79,
+      "id": "energy_momentum"
+     },
+     {
+      "kind": "sep",
+      "x": 4824,
+      "y": 1287,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5096,
+      "y": 1270,
+      "w": 315,
+      "h": 72,
+      "id": "gamma_rel"
+     },
+     {
+      "kind": "sep",
+      "x": 5646,
+      "y": 1287,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5920,
+      "y": 1269,
+      "w": 462,
+      "h": 74,
+      "id": "four_momentum"
+     },
+     {
+      "kind": "sep",
+      "x": 6616,
+      "y": 1287,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6890,
+      "y": 1270,
+      "w": 584,
+      "h": 72,
+      "id": "photoelectric"
+     }
+    ]
+   },
+   {
+    "i": 10,
+    "y0": 1368,
+    "y1": 1492,
+    "align": "justify",
+    "margin": 270,
+    "section": "II  ·  THE QUANTUM WORLD",
+    "fill": 0.7842,
+    "scale": 1.0,
+    "inkLeft": 884,
+    "inkRight": 7308,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 884,
+      "y": 1382,
+      "w": 604,
+      "h": 97,
+      "id": "heisenberg"
+     },
+     {
+      "kind": "sep",
+      "x": 1723,
+      "y": 1411,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1996,
+      "y": 1389,
+      "w": 398,
+      "h": 82,
+      "id": "heisenberg_ro"
+     },
+     {
+      "kind": "sep",
+      "x": 2629,
+      "y": 1411,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2902,
+      "y": 1388,
+      "w": 488,
+      "h": 84,
+      "id": "commutator"
+     },
+     {
+      "kind": "sep",
+      "x": 3625,
+      "y": 1411,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3898,
+      "y": 1390,
+      "w": 328,
+      "h": 79,
+      "id": "heisenberg_eq"
+     },
+     {
+      "kind": "sep",
+      "x": 4461,
+      "y": 1411,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4734,
+      "y": 1392,
+      "w": 507,
+      "h": 77,
+      "id": "ehrenfest"
+     },
+     {
+      "kind": "sep",
+      "x": 5476,
+      "y": 1411,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5749,
+      "y": 1388,
+      "w": 237,
+      "h": 84,
+      "id": "schrodinger_short"
+     },
+     {
+      "kind": "sep",
+      "x": 6221,
+      "y": 1411,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6494,
+      "y": 1393,
+      "w": 151,
+      "h": 74,
+      "id": "compton"
+     },
+     {
+      "kind": "sep",
+      "x": 6880,
+      "y": 1411,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7153,
+      "y": 1393,
+      "w": 155,
+      "h": 74,
+      "id": "bohr_magneton"
+     }
+    ]
+   },
+   {
+    "i": 11,
+    "y0": 1492,
+    "y1": 1616,
+    "align": "justify",
+    "margin": 210,
+    "section": "II  ·  THE QUANTUM WORLD",
+    "fill": 0.7777,
+    "scale": 1.0,
+    "inkLeft": 910,
+    "inkRight": 7281,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 910,
+      "y": 1500,
+      "w": 1118,
+      "h": 108,
+      "id": "dirac"
+     },
+     {
+      "kind": "sep",
+      "x": 2264,
+      "y": 1535,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2536,
+      "y": 1512,
+      "w": 646,
+      "h": 84,
+      "id": "gamma"
+     },
+     {
+      "kind": "sep",
+      "x": 3418,
+      "y": 1535,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3690,
+      "y": 1514,
+      "w": 336,
+      "h": 79,
+      "id": "kg"
+     },
+     {
+      "kind": "sep",
+      "x": 4262,
+      "y": 1535,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4534,
+      "y": 1517,
+      "w": 662,
+      "h": 74,
+      "id": "dirac_adjoint"
+     },
+     {
+      "kind": "sep",
+      "x": 5432,
+      "y": 1535,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5704,
+      "y": 1516,
+      "w": 446,
+      "h": 77,
+      "id": "spinor"
+     },
+     {
+      "kind": "sep",
+      "x": 6386,
+      "y": 1535,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6658,
+      "y": 1517,
+      "w": 623,
+      "h": 74,
+      "id": "spin"
+     }
+    ]
+   },
+   {
+    "i": 12,
+    "y0": 1616,
+    "y1": 1740,
+    "align": "justify",
+    "margin": 240,
+    "section": "II  ·  THE QUANTUM WORLD",
+    "fill": 0.7632,
+    "scale": 1.0,
+    "inkLeft": 970,
+    "inkRight": 7222,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 970,
+      "y": 1637,
+      "w": 568,
+      "h": 82,
+      "id": "born"
+     },
+     {
+      "kind": "sep",
+      "x": 1772,
+      "y": 1659,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2046,
+      "y": 1638,
+      "w": 395,
+      "h": 79,
+      "id": "expect"
+     },
+     {
+      "kind": "sep",
+      "x": 2676,
+      "y": 1659,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2948,
+      "y": 1641,
+      "w": 695,
+      "h": 74,
+      "id": "qm_continuity"
+     },
+     {
+      "kind": "sep",
+      "x": 3878,
+      "y": 1659,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4152,
+      "y": 1636,
+      "w": 459,
+      "h": 84,
+      "id": "hydrogen"
+     },
+     {
+      "kind": "sep",
+      "x": 4846,
+      "y": 1659,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5118,
+      "y": 1641,
+      "w": 461,
+      "h": 74,
+      "id": "bohr"
+     },
+     {
+      "kind": "sep",
+      "x": 5814,
+      "y": 1659,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6088,
+      "y": 1640,
+      "w": 243,
+      "h": 77,
+      "id": "rydberg"
+     },
+     {
+      "kind": "sep",
+      "x": 6566,
+      "y": 1659,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6838,
+      "y": 1640,
+      "w": 384,
+      "h": 77,
+      "id": "fine_structure"
+     }
+    ]
+   },
+   {
+    "i": 13,
+    "y0": 1740,
+    "y1": 1864,
+    "align": "justify",
+    "margin": 230,
+    "section": "II  ·  THE QUANTUM WORLD",
+    "fill": 0.8463,
+    "scale": 1.0,
+    "inkLeft": 630,
+    "inkRight": 7563,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 630,
+      "y": 1754,
+      "w": 870,
+      "h": 97,
+      "id": "pauli"
+     },
+     {
+      "kind": "sep",
+      "x": 1734,
+      "y": 1783,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2008,
+      "y": 1764,
+      "w": 1005,
+      "h": 77,
+      "id": "orbital"
+     },
+     {
+      "kind": "sep",
+      "x": 3248,
+      "y": 1783,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3520,
+      "y": 1761,
+      "w": 1060,
+      "h": 82,
+      "id": "qho"
+     },
+     {
+      "kind": "sep",
+      "x": 4816,
+      "y": 1783,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5088,
+      "y": 1764,
+      "w": 695,
+      "h": 77,
+      "id": "ladder"
+     },
+     {
+      "kind": "sep",
+      "x": 6018,
+      "y": 1783,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6292,
+      "y": 1764,
+      "w": 1271,
+      "h": 77,
+      "id": "angular"
+     }
+    ]
+   },
+   {
+    "i": 14,
+    "y0": 1864,
+    "y1": 1988,
+    "align": "justify",
+    "margin": 300,
+    "section": "II  ·  THE QUANTUM WORLD",
+    "fill": 0.8496,
+    "scale": 1.0,
+    "inkLeft": 616,
+    "inkRight": 7576,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 616,
+      "y": 1885,
+      "w": 625,
+      "h": 82,
+      "id": "density"
+     },
+     {
+      "kind": "sep",
+      "x": 1476,
+      "y": 1907,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1748,
+      "y": 1886,
+      "w": 544,
+      "h": 79,
+      "id": "vn_entropy"
+     },
+     {
+      "kind": "sep",
+      "x": 2528,
+      "y": 1907,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2800,
+      "y": 1889,
+      "w": 1248,
+      "h": 74,
+      "id": "chsh"
+     },
+     {
+      "kind": "sep",
+      "x": 4284,
+      "y": 1907,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4556,
+      "y": 1889,
+      "w": 321,
+      "h": 74,
+      "id": "qhall"
+     },
+     {
+      "kind": "sep",
+      "x": 5112,
+      "y": 1907,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5386,
+      "y": 1886,
+      "w": 457,
+      "h": 79,
+      "id": "fermi_golden"
+     },
+     {
+      "kind": "sep",
+      "x": 6078,
+      "y": 1907,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6350,
+      "y": 1889,
+      "w": 322,
+      "h": 74,
+      "id": "bell_state"
+     },
+     {
+      "kind": "sep",
+      "x": 6908,
+      "y": 1907,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7180,
+      "y": 1889,
+      "w": 396,
+      "h": 74,
+      "id": "rabi_osc"
+     }
+    ]
+   },
+   {
+    "i": 15,
+    "y0": 1988,
+    "y1": 2112,
+    "align": "justify",
+    "margin": 230,
+    "section": "II  ·  THE QUANTUM WORLD",
+    "fill": 0.899,
+    "scale": 1.0,
+    "inkLeft": 414,
+    "inkRight": 7779,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 414,
+      "y": 2010,
+      "w": 471,
+      "h": 79,
+      "id": "wkb"
+     },
+     {
+      "kind": "sep",
+      "x": 1120,
+      "y": 2031,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1392,
+      "y": 2013,
+      "w": 272,
+      "h": 74,
+      "id": "landau_zener"
+     },
+     {
+      "kind": "sep",
+      "x": 1900,
+      "y": 2031,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2172,
+      "y": 2009,
+      "w": 356,
+      "h": 82,
+      "id": "occ"
+     },
+     {
+      "kind": "sep",
+      "x": 2764,
+      "y": 2031,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3036,
+      "y": 2012,
+      "w": 638,
+      "h": 77,
+      "id": "second_quant"
+     },
+     {
+      "kind": "sep",
+      "x": 3910,
+      "y": 2031,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4182,
+      "y": 2012,
+      "w": 611,
+      "h": 77,
+      "id": "bose_stat"
+     },
+     {
+      "kind": "sep",
+      "x": 5028,
+      "y": 2031,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5302,
+      "y": 2013,
+      "w": 1418,
+      "h": 74,
+      "id": "exchange"
+     },
+     {
+      "kind": "sep",
+      "x": 6954,
+      "y": 2031,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7228,
+      "y": 2012,
+      "w": 551,
+      "h": 77,
+      "id": "many_body"
+     }
+    ]
+   },
+   {
+    "i": 16,
+    "y0": 2112,
+    "y1": 2236,
+    "align": "center",
+    "margin": 240,
+    "section": "III  ·  LIGHT, FIELD AND MOTION",
+    "fill": 0.5054,
+    "scale": 1.0,
+    "inkLeft": 2026,
+    "inkRight": 6166,
+    "items": [
+     {
+      "kind": "rule",
+      "x": 2026,
+      "y": 2156,
+      "w": 1340,
+      "h": 36
+     },
+     {
+      "kind": "text",
+      "x": 3412,
+      "y": 2150,
+      "w": 1369,
+      "h": 47,
+      "text": "III  ·  LIGHT, FIELD AND MOTION"
+     },
+     {
+      "kind": "rule",
+      "x": 4826,
+      "y": 2156,
+      "w": 1340,
+      "h": 36
+     }
+    ]
+   },
+   {
+    "i": 17,
+    "y0": 2236,
+    "y1": 2360,
+    "align": "justify",
+    "margin": 230,
+    "section": "III  ·  LIGHT, FIELD AND MOTION",
+    "fill": 0.8129,
+    "scale": 1.0,
+    "inkLeft": 766,
+    "inkRight": 7425,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 766,
+      "y": 2252,
+      "w": 225,
+      "h": 92,
+      "id": "gauss_e"
+     },
+     {
+      "kind": "sep",
+      "x": 1226,
+      "y": 2279,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1500,
+      "y": 2254,
+      "w": 497,
+      "h": 87,
+      "id": "gauss_b"
+     },
+     {
+      "kind": "sep",
+      "x": 2232,
+      "y": 2279,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2504,
+      "y": 2252,
+      "w": 289,
+      "h": 92,
+      "id": "faraday"
+     },
+     {
+      "kind": "sep",
+      "x": 3028,
+      "y": 2279,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3302,
+      "y": 2250,
+      "w": 446,
+      "h": 95,
+      "id": "ampere"
+     },
+     {
+      "kind": "sep",
+      "x": 3982,
+      "y": 2279,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4256,
+      "y": 2254,
+      "w": 692,
+      "h": 87,
+      "id": "lorentz"
+     },
+     {
+      "kind": "sep",
+      "x": 5182,
+      "y": 2279,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5456,
+      "y": 2257,
+      "w": 277,
+      "h": 82,
+      "id": "coulomb"
+     },
+     {
+      "kind": "sep",
+      "x": 5968,
+      "y": 2279,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6240,
+      "y": 2260,
+      "w": 504,
+      "h": 77,
+      "id": "em_plane_wave"
+     },
+     {
+      "kind": "sep",
+      "x": 6980,
+      "y": 2279,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7252,
+      "y": 2261,
+      "w": 173,
+      "h": 74,
+      "id": "displacement_current"
+     }
+    ]
+   },
+   {
+    "i": 18,
+    "y0": 2360,
+    "y1": 2484,
+    "align": "justify",
+    "margin": 250,
+    "section": "III  ·  LIGHT, FIELD AND MOTION",
+    "fill": 0.895,
+    "scale": 1.0,
+    "inkLeft": 430,
+    "inkRight": 7762,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 430,
+      "y": 2374,
+      "w": 1176,
+      "h": 95,
+      "id": "maxwell_cov"
+     },
+     {
+      "kind": "sep",
+      "x": 1842,
+      "y": 2403,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2114,
+      "y": 2381,
+      "w": 681,
+      "h": 82,
+      "id": "field_tensor"
+     },
+     {
+      "kind": "sep",
+      "x": 3030,
+      "y": 2403,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3304,
+      "y": 2378,
+      "w": 832,
+      "h": 87,
+      "id": "em_lag"
+     },
+     {
+      "kind": "sep",
+      "x": 4370,
+      "y": 2403,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4644,
+      "y": 2381,
+      "w": 1024,
+      "h": 82,
+      "id": "em_lag_vec"
+     },
+     {
+      "kind": "sep",
+      "x": 5902,
+      "y": 2403,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6176,
+      "y": 2384,
+      "w": 520,
+      "h": 77,
+      "id": "gauge"
+     },
+     {
+      "kind": "sep",
+      "x": 6930,
+      "y": 2403,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7204,
+      "y": 2382,
+      "w": 558,
+      "h": 79,
+      "id": "potentials"
+     }
+    ]
+   },
+   {
+    "i": 19,
+    "y0": 2484,
+    "y1": 2608,
+    "align": "justify",
+    "margin": 210,
+    "section": "III  ·  LIGHT, FIELD AND MOTION",
+    "fill": 0.8643,
+    "scale": 1.0,
+    "inkLeft": 556,
+    "inkRight": 7636,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 556,
+      "y": 2504,
+      "w": 1002,
+      "h": 84,
+      "id": "em_stress"
+     },
+     {
+      "kind": "sep",
+      "x": 1794,
+      "y": 2527,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2066,
+      "y": 2505,
+      "w": 548,
+      "h": 82,
+      "id": "poynting"
+     },
+     {
+      "kind": "sep",
+      "x": 2850,
+      "y": 2527,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3122,
+      "y": 2505,
+      "w": 353,
+      "h": 82,
+      "id": "poynting_thm"
+     },
+     {
+      "kind": "sep",
+      "x": 3710,
+      "y": 2527,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3984,
+      "y": 2504,
+      "w": 378,
+      "h": 84,
+      "id": "maxwell_wave"
+     },
+     {
+      "kind": "sep",
+      "x": 4596,
+      "y": 2527,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4870,
+      "y": 2506,
+      "w": 209,
+      "h": 79,
+      "id": "wave_eq_scalar"
+     },
+     {
+      "kind": "sep",
+      "x": 5314,
+      "y": 2527,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5586,
+      "y": 2509,
+      "w": 709,
+      "h": 74,
+      "id": "snell"
+     },
+     {
+      "kind": "sep",
+      "x": 6530,
+      "y": 2527,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6804,
+      "y": 2509,
+      "w": 832,
+      "h": 74,
+      "id": "dipole"
+     }
+    ]
+   },
+   {
+    "i": 20,
+    "y0": 2608,
+    "y1": 2732,
+    "align": "justify",
+    "margin": 300,
+    "section": "III  ·  LIGHT, FIELD AND MOTION",
+    "fill": 0.7123,
+    "scale": 1.0,
+    "inkLeft": 1178,
+    "inkRight": 7013,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 1178,
+      "y": 2628,
+      "w": 183,
+      "h": 84,
+      "id": "larmor"
+     },
+     {
+      "kind": "sep",
+      "x": 1596,
+      "y": 2651,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1870,
+      "y": 2629,
+      "w": 422,
+      "h": 82,
+      "id": "larmor_rel"
+     },
+     {
+      "kind": "sep",
+      "x": 2526,
+      "y": 2651,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2800,
+      "y": 2629,
+      "w": 282,
+      "h": 82,
+      "id": "ab_phase"
+     },
+     {
+      "kind": "sep",
+      "x": 3316,
+      "y": 2651,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3590,
+      "y": 2633,
+      "w": 563,
+      "h": 74,
+      "id": "flux_quantum"
+     },
+     {
+      "kind": "sep",
+      "x": 4388,
+      "y": 2651,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4660,
+      "y": 2633,
+      "w": 196,
+      "h": 74,
+      "id": "radiated_power"
+     },
+     {
+      "kind": "sep",
+      "x": 5092,
+      "y": 2651,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5364,
+      "y": 2634,
+      "w": 331,
+      "h": 72,
+      "id": "ohm"
+     },
+     {
+      "kind": "sep",
+      "x": 5930,
+      "y": 2651,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6204,
+      "y": 2633,
+      "w": 165,
+      "h": 74,
+      "id": "cyclotron_radius"
+     },
+     {
+      "kind": "sep",
+      "x": 6604,
+      "y": 2651,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6876,
+      "y": 2633,
+      "w": 137,
+      "h": 74,
+      "id": "radiation_pressure"
+     }
+    ]
+   },
+   {
+    "i": 21,
+    "y0": 2732,
+    "y1": 2856,
+    "align": "justify",
+    "margin": 240,
+    "section": "III  ·  LIGHT, FIELD AND MOTION",
+    "fill": 0.781,
+    "scale": 1.0,
+    "inkLeft": 897,
+    "inkRight": 7295,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 897,
+      "y": 2744,
+      "w": 2093,
+      "h": 100,
+      "id": "qed_lag"
+     },
+     {
+      "kind": "sep",
+      "x": 3225,
+      "y": 2775,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3498,
+      "y": 2754,
+      "w": 580,
+      "h": 79,
+      "id": "anomalous"
+     },
+     {
+      "kind": "sep",
+      "x": 4313,
+      "y": 2775,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4586,
+      "y": 2756,
+      "w": 261,
+      "h": 77,
+      "id": "qed_beta_alpha"
+     },
+     {
+      "kind": "sep",
+      "x": 5082,
+      "y": 2775,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5355,
+      "y": 2754,
+      "w": 327,
+      "h": 79,
+      "id": "plasma"
+     },
+     {
+      "kind": "sep",
+      "x": 5917,
+      "y": 2775,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6190,
+      "y": 2756,
+      "w": 318,
+      "h": 77,
+      "id": "skin_depth"
+     },
+     {
+      "kind": "sep",
+      "x": 6743,
+      "y": 2775,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7016,
+      "y": 2757,
+      "w": 279,
+      "h": 74,
+      "id": "drude"
+     }
+    ]
+   },
+   {
+    "i": 22,
+    "y0": 2856,
+    "y1": 2980,
+    "align": "justify",
+    "margin": 210,
+    "section": "III  ·  LIGHT, FIELD AND MOTION",
+    "fill": 0.9349,
+    "scale": 1.0,
+    "inkLeft": 266,
+    "inkRight": 7925,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 266,
+      "y": 2870,
+      "w": 403,
+      "h": 97,
+      "id": "mass_energy"
+     },
+     {
+      "kind": "sep",
+      "x": 904,
+      "y": 2899,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1178,
+      "y": 2877,
+      "w": 249,
+      "h": 82,
+      "id": "newton_second"
+     },
+     {
+      "kind": "sep",
+      "x": 1662,
+      "y": 2899,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1934,
+      "y": 2880,
+      "w": 430,
+      "h": 77,
+      "id": "momentum"
+     },
+     {
+      "kind": "sep",
+      "x": 2600,
+      "y": 2899,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2872,
+      "y": 2880,
+      "w": 300,
+      "h": 77,
+      "id": "work_energy"
+     },
+     {
+      "kind": "sep",
+      "x": 3408,
+      "y": 2899,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3680,
+      "y": 2880,
+      "w": 451,
+      "h": 77,
+      "id": "grav_pot"
+     },
+     {
+      "kind": "sep",
+      "x": 4366,
+      "y": 2899,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4640,
+      "y": 2881,
+      "w": 277,
+      "h": 74,
+      "id": "kinetic"
+     },
+     {
+      "kind": "sep",
+      "x": 5152,
+      "y": 2899,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5424,
+      "y": 2881,
+      "w": 98,
+      "h": 74,
+      "id": "wave_string"
+     },
+     {
+      "kind": "sep",
+      "x": 5758,
+      "y": 2899,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6030,
+      "y": 2880,
+      "w": 456,
+      "h": 77,
+      "id": "rel_momentum"
+     },
+     {
+      "kind": "sep",
+      "x": 6722,
+      "y": 2899,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6994,
+      "y": 2880,
+      "w": 931,
+      "h": 77,
+      "id": "rel_energy"
+     }
+    ]
+   },
+   {
+    "i": 23,
+    "y0": 2980,
+    "y1": 3104,
+    "align": "justify",
+    "margin": 260,
+    "section": "III  ·  LIGHT, FIELD AND MOTION",
+    "fill": 0.8893,
+    "scale": 1.0,
+    "inkLeft": 454,
+    "inkRight": 7739,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 454,
+      "y": 3002,
+      "w": 392,
+      "h": 79,
+      "id": "angular_momentum"
+     },
+     {
+      "kind": "sep",
+      "x": 1080,
+      "y": 3023,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1354,
+      "y": 3004,
+      "w": 417,
+      "h": 77,
+      "id": "inertia"
+     },
+     {
+      "kind": "sep",
+      "x": 2006,
+      "y": 3023,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2278,
+      "y": 3002,
+      "w": 556,
+      "h": 79,
+      "id": "lagrangian"
+     },
+     {
+      "kind": "sep",
+      "x": 3070,
+      "y": 3023,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3342,
+      "y": 3004,
+      "w": 378,
+      "h": 77,
+      "id": "hooke"
+     },
+     {
+      "kind": "sep",
+      "x": 3956,
+      "y": 3023,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4228,
+      "y": 3004,
+      "w": 352,
+      "h": 77,
+      "id": "pendulum"
+     },
+     {
+      "kind": "sep",
+      "x": 4816,
+      "y": 3023,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5088,
+      "y": 3005,
+      "w": 196,
+      "h": 74,
+      "id": "doppler_sound"
+     },
+     {
+      "kind": "sep",
+      "x": 5520,
+      "y": 3023,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5792,
+      "y": 3005,
+      "w": 269,
+      "h": 74,
+      "id": "torricelli"
+     },
+     {
+      "kind": "sep",
+      "x": 6296,
+      "y": 3023,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6570,
+      "y": 3005,
+      "w": 452,
+      "h": 74,
+      "id": "parallel_axis"
+     },
+     {
+      "kind": "sep",
+      "x": 7256,
+      "y": 3023,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7530,
+      "y": 3006,
+      "w": 209,
+      "h": 72,
+      "id": "centripetal"
+     }
+    ]
+   },
+   {
+    "i": 24,
+    "y0": 3104,
+    "y1": 3228,
+    "align": "center",
+    "margin": 240,
+    "section": "IV  ·  HEAT AND CHANCE",
+    "fill": 0.458,
+    "scale": 1.0,
+    "inkLeft": 2220,
+    "inkRight": 5972,
+    "items": [
+     {
+      "kind": "rule",
+      "x": 2220,
+      "y": 3148,
+      "w": 1320,
+      "h": 36
+     },
+     {
+      "kind": "text",
+      "x": 3586,
+      "y": 3144,
+      "w": 1019,
+      "h": 43,
+      "text": "IV  ·  HEAT AND CHANCE"
+     },
+     {
+      "kind": "rule",
+      "x": 4652,
+      "y": 3148,
+      "w": 1320,
+      "h": 36
+     }
+    ]
+   },
+   {
+    "i": 25,
+    "y0": 3228,
+    "y1": 3352,
+    "align": "justify",
+    "margin": 220,
+    "section": "IV  ·  HEAT AND CHANCE",
+    "fill": 0.8342,
+    "scale": 1.0,
+    "inkLeft": 679,
+    "inkRight": 7513,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 679,
+      "y": 3242,
+      "w": 1154,
+      "h": 95,
+      "id": "first_law"
+     },
+     {
+      "kind": "sep",
+      "x": 2068,
+      "y": 3271,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2341,
+      "y": 3246,
+      "w": 471,
+      "h": 87,
+      "id": "second_law"
+     },
+     {
+      "kind": "sep",
+      "x": 3047,
+      "y": 3271,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3320,
+      "y": 3242,
+      "w": 544,
+      "h": 95,
+      "id": "boltzmann_S"
+     },
+     {
+      "kind": "sep",
+      "x": 4099,
+      "y": 3271,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4372,
+      "y": 3246,
+      "w": 356,
+      "h": 87,
+      "id": "gibbs_entropy"
+     },
+     {
+      "kind": "sep",
+      "x": 4963,
+      "y": 3271,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5236,
+      "y": 3249,
+      "w": 336,
+      "h": 82,
+      "id": "shannon"
+     },
+     {
+      "kind": "sep",
+      "x": 5807,
+      "y": 3271,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6080,
+      "y": 3252,
+      "w": 427,
+      "h": 77,
+      "id": "entropy_units"
+     },
+     {
+      "kind": "sep",
+      "x": 6742,
+      "y": 3271,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7015,
+      "y": 3253,
+      "w": 498,
+      "h": 74,
+      "id": "entropy_prod"
+     }
+    ]
+   },
+   {
+    "i": 26,
+    "y0": 3352,
+    "y1": 3476,
+    "align": "justify",
+    "margin": 280,
+    "section": "IV  ·  HEAT AND CHANCE",
+    "fill": 0.9316,
+    "scale": 1.0,
+    "inkLeft": 280,
+    "inkRight": 7912,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 280,
+      "y": 3368,
+      "w": 628,
+      "h": 92,
+      "id": "boltzmann_dist"
+     },
+     {
+      "kind": "sep",
+      "x": 1082,
+      "y": 3395,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1294,
+      "y": 3372,
+      "w": 1992,
+      "h": 84,
+      "id": "free_energy"
+     },
+     {
+      "kind": "sep",
+      "x": 3460,
+      "y": 3395,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3672,
+      "y": 3373,
+      "w": 637,
+      "h": 82,
+      "id": "helmholtz"
+     },
+     {
+      "kind": "sep",
+      "x": 4483,
+      "y": 3395,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4694,
+      "y": 3376,
+      "w": 865,
+      "h": 77,
+      "id": "gibbs_duhem"
+     },
+     {
+      "kind": "sep",
+      "x": 5733,
+      "y": 3395,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5945,
+      "y": 3374,
+      "w": 201,
+      "h": 79,
+      "id": "chemical_potential"
+     },
+     {
+      "kind": "sep",
+      "x": 6320,
+      "y": 3395,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6532,
+      "y": 3373,
+      "w": 356,
+      "h": 82,
+      "id": "occ"
+     },
+     {
+      "kind": "sep",
+      "x": 7062,
+      "y": 3395,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7274,
+      "y": 3376,
+      "w": 638,
+      "h": 77,
+      "id": "second_quant"
+     }
+    ]
+   },
+   {
+    "i": 27,
+    "y0": 3476,
+    "y1": 3600,
+    "align": "justify",
+    "margin": 210,
+    "section": "IV  ·  HEAT AND CHANCE",
+    "fill": 0.7207,
+    "scale": 1.0,
+    "inkLeft": 1144,
+    "inkRight": 7048,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 1144,
+      "y": 3493,
+      "w": 887,
+      "h": 90,
+      "id": "ideal_gas"
+     },
+     {
+      "kind": "sep",
+      "x": 2266,
+      "y": 3519,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2540,
+      "y": 3494,
+      "w": 436,
+      "h": 87,
+      "id": "vdw"
+     },
+     {
+      "kind": "sep",
+      "x": 3210,
+      "y": 3519,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3484,
+      "y": 3498,
+      "w": 215,
+      "h": 79,
+      "id": "clausius_clapeyron"
+     },
+     {
+      "kind": "sep",
+      "x": 3934,
+      "y": 3519,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4206,
+      "y": 3498,
+      "w": 186,
+      "h": 79,
+      "id": "carnot"
+     },
+     {
+      "kind": "sep",
+      "x": 4628,
+      "y": 3519,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4900,
+      "y": 3501,
+      "w": 414,
+      "h": 74,
+      "id": "otto"
+     },
+     {
+      "kind": "sep",
+      "x": 5550,
+      "y": 3519,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5822,
+      "y": 3500,
+      "w": 209,
+      "h": 77,
+      "id": "equipartition"
+     },
+     {
+      "kind": "sep",
+      "x": 6266,
+      "y": 3519,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6540,
+      "y": 3500,
+      "w": 508,
+      "h": 77,
+      "id": "kinetic_energy"
+     }
+    ]
+   },
+   {
+    "i": 28,
+    "y0": 3600,
+    "y1": 3724,
+    "align": "justify",
+    "margin": 240,
+    "section": "IV  ·  HEAT AND CHANCE",
+    "fill": 0.7457,
+    "scale": 1.0,
+    "inkLeft": 1042,
+    "inkRight": 7151,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 1042,
+      "y": 3618,
+      "w": 427,
+      "h": 87,
+      "id": "stefan"
+     },
+     {
+      "kind": "sep",
+      "x": 1704,
+      "y": 3643,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1976,
+      "y": 3614,
+      "w": 484,
+      "h": 95,
+      "id": "planck_law"
+     },
+     {
+      "kind": "sep",
+      "x": 2696,
+      "y": 3643,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2968,
+      "y": 3624,
+      "w": 622,
+      "h": 77,
+      "id": "wien"
+     },
+     {
+      "kind": "sep",
+      "x": 3826,
+      "y": 3643,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4098,
+      "y": 3622,
+      "w": 238,
+      "h": 79,
+      "id": "planck_u"
+     },
+     {
+      "kind": "sep",
+      "x": 4572,
+      "y": 3643,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4844,
+      "y": 3625,
+      "w": 308,
+      "h": 74,
+      "id": "debye"
+     },
+     {
+      "kind": "sep",
+      "x": 5388,
+      "y": 3643,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5660,
+      "y": 3624,
+      "w": 517,
+      "h": 77,
+      "id": "heat_capacity"
+     },
+     {
+      "kind": "sep",
+      "x": 6412,
+      "y": 3643,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6686,
+      "y": 3626,
+      "w": 465,
+      "h": 72,
+      "id": "curie"
+     }
+    ]
+   },
+   {
+    "i": 29,
+    "y0": 3724,
+    "y1": 3848,
+    "align": "justify",
+    "margin": 300,
+    "section": "IV  ·  HEAT AND CHANCE",
+    "fill": 0.7386,
+    "scale": 1.0,
+    "inkLeft": 1070,
+    "inkRight": 7121,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 1070,
+      "y": 3744,
+      "w": 299,
+      "h": 84,
+      "id": "maxwell_relations"
+     },
+     {
+      "kind": "sep",
+      "x": 1604,
+      "y": 3767,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1878,
+      "y": 3745,
+      "w": 450,
+      "h": 82,
+      "id": "jarzynski"
+     },
+     {
+      "kind": "sep",
+      "x": 2562,
+      "y": 3767,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2836,
+      "y": 3746,
+      "w": 517,
+      "h": 79,
+      "id": "landauer"
+     },
+     {
+      "kind": "sep",
+      "x": 3588,
+      "y": 3767,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3860,
+      "y": 3748,
+      "w": 537,
+      "h": 77,
+      "id": "fluctuation"
+     },
+     {
+      "kind": "sep",
+      "x": 4632,
+      "y": 3767,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4906,
+      "y": 3744,
+      "w": 409,
+      "h": 84,
+      "id": "ising"
+     },
+     {
+      "kind": "sep",
+      "x": 5550,
+      "y": 3767,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5822,
+      "y": 3749,
+      "w": 180,
+      "h": 74,
+      "id": "mean_free_path"
+     },
+     {
+      "kind": "sep",
+      "x": 6238,
+      "y": 3767,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6510,
+      "y": 3748,
+      "w": 611,
+      "h": 77,
+      "id": "bose_stat"
+     }
+    ]
+   },
+   {
+    "i": 30,
+    "y0": 3848,
+    "y1": 3972,
+    "align": "justify",
+    "margin": 230,
+    "section": "IV  ·  HEAT AND CHANCE",
+    "fill": 0.8071,
+    "scale": 1.0,
+    "inkLeft": 790,
+    "inkRight": 7402,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 790,
+      "y": 3868,
+      "w": 333,
+      "h": 84,
+      "id": "bose_Tc"
+     },
+     {
+      "kind": "sep",
+      "x": 1358,
+      "y": 3891,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1631,
+      "y": 3870,
+      "w": 385,
+      "h": 79,
+      "id": "kt_pressure"
+     },
+     {
+      "kind": "sep",
+      "x": 2251,
+      "y": 3891,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2524,
+      "y": 3872,
+      "w": 244,
+      "h": 77,
+      "id": "thermal_wavelength"
+     },
+     {
+      "kind": "sep",
+      "x": 3003,
+      "y": 3891,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3276,
+      "y": 3873,
+      "w": 410,
+      "h": 74,
+      "id": "Z1"
+     },
+     {
+      "kind": "sep",
+      "x": 3921,
+      "y": 3891,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4194,
+      "y": 3873,
+      "w": 737,
+      "h": 74,
+      "id": "diffusion"
+     },
+     {
+      "kind": "sep",
+      "x": 5166,
+      "y": 3891,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5439,
+      "y": 3873,
+      "w": 507,
+      "h": 74,
+      "id": "number_fluct"
+     },
+     {
+      "kind": "sep",
+      "x": 6181,
+      "y": 3891,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6454,
+      "y": 3872,
+      "w": 299,
+      "h": 77,
+      "id": "fermi_energy"
+     },
+     {
+      "kind": "sep",
+      "x": 6988,
+      "y": 3891,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7261,
+      "y": 3873,
+      "w": 141,
+      "h": 74,
+      "id": "fermi_temp"
+     }
+    ]
+   },
+   {
+    "i": 31,
+    "y0": 3972,
+    "y1": 4096,
+    "align": "justify",
+    "margin": 250,
+    "section": "IV  ·  HEAT AND CHANCE",
+    "fill": 0.939,
+    "scale": 1.0,
+    "inkLeft": 250,
+    "inkRight": 7942,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 250,
+      "y": 3993,
+      "w": 536,
+      "h": 82,
+      "id": "boltzmann_transport"
+     },
+     {
+      "kind": "sep",
+      "x": 995,
+      "y": 4015,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1242,
+      "y": 3997,
+      "w": 408,
+      "h": 74,
+      "id": "clausius_ineq"
+     },
+     {
+      "kind": "sep",
+      "x": 1860,
+      "y": 4015,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2107,
+      "y": 3998,
+      "w": 977,
+      "h": 72,
+      "id": "phase_eq"
+     },
+     {
+      "kind": "sep",
+      "x": 3293,
+      "y": 4015,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3540,
+      "y": 3997,
+      "w": 427,
+      "h": 74,
+      "id": "onsager"
+     },
+     {
+      "kind": "sep",
+      "x": 4176,
+      "y": 4015,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4423,
+      "y": 3997,
+      "w": 605,
+      "h": 74,
+      "id": "gibbs_phase_rule"
+     },
+     {
+      "kind": "sep",
+      "x": 5238,
+      "y": 4015,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5485,
+      "y": 3994,
+      "w": 1630,
+      "h": 79,
+      "id": "langevin"
+     },
+     {
+      "kind": "sep",
+      "x": 7324,
+      "y": 4015,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7571,
+      "y": 3997,
+      "w": 371,
+      "h": 74,
+      "id": "green_kubo"
+     }
+    ]
+   },
+   {
+    "i": 32,
+    "y0": 4096,
+    "y1": 4220,
+    "align": "center",
+    "margin": 240,
+    "section": "V  ·  FLUIDS AND FLUX",
+    "fill": 0.4424,
+    "scale": 1.0,
+    "inkLeft": 2284,
+    "inkRight": 5908,
+    "items": [
+     {
+      "kind": "rule",
+      "x": 2284,
+      "y": 4140,
+      "w": 1300,
+      "h": 36
+     },
+     {
+      "kind": "text",
+      "x": 3630,
+      "y": 4137,
+      "w": 933,
+      "h": 42,
+      "text": "V  ·  FLUIDS AND FLUX"
+     },
+     {
+      "kind": "rule",
+      "x": 4608,
+      "y": 4140,
+      "w": 1300,
+      "h": 36
+     }
+    ]
+   },
+   {
+    "i": 33,
+    "y0": 4220,
+    "y1": 4344,
+    "align": "justify",
+    "margin": 220,
+    "section": "V  ·  FLUIDS AND FLUX",
+    "fill": 0.8593,
+    "scale": 1.0,
+    "inkLeft": 576,
+    "inkRight": 7615,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 576,
+      "y": 4240,
+      "w": 458,
+      "h": 84,
+      "id": "incompressible"
+     },
+     {
+      "kind": "sep",
+      "x": 1270,
+      "y": 4263,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1542,
+      "y": 4240,
+      "w": 315,
+      "h": 84,
+      "id": "continuity"
+     },
+     {
+      "kind": "sep",
+      "x": 2092,
+      "y": 4263,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2366,
+      "y": 4230,
+      "w": 759,
+      "h": 105,
+      "id": "navier_stokes_short"
+     },
+     {
+      "kind": "sep",
+      "x": 3360,
+      "y": 4263,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3632,
+      "y": 4237,
+      "w": 782,
+      "h": 90,
+      "id": "euler"
+     },
+     {
+      "kind": "sep",
+      "x": 4650,
+      "y": 4263,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4922,
+      "y": 4240,
+      "w": 695,
+      "h": 84,
+      "id": "bernoulli"
+     },
+     {
+      "kind": "sep",
+      "x": 5852,
+      "y": 4263,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6126,
+      "y": 4244,
+      "w": 175,
+      "h": 77,
+      "id": "poiseuille"
+     },
+     {
+      "kind": "sep",
+      "x": 6536,
+      "y": 4263,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6808,
+      "y": 4244,
+      "w": 807,
+      "h": 77,
+      "id": "stokes_flow"
+     }
+    ]
+   },
+   {
+    "i": 34,
+    "y0": 4344,
+    "y1": 4468,
+    "align": "justify",
+    "margin": 270,
+    "section": "V  ·  FLUIDS AND FLUX",
+    "fill": 0.8113,
+    "scale": 1.0,
+    "inkLeft": 773,
+    "inkRight": 7419,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 773,
+      "y": 4366,
+      "w": 236,
+      "h": 79,
+      "id": "kelvin"
+     },
+     {
+      "kind": "sep",
+      "x": 1244,
+      "y": 4387,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1517,
+      "y": 4362,
+      "w": 799,
+      "h": 87,
+      "id": "vorticity"
+     },
+     {
+      "kind": "sep",
+      "x": 2551,
+      "y": 4387,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2824,
+      "y": 4364,
+      "w": 277,
+      "h": 84,
+      "id": "reynolds"
+     },
+     {
+      "kind": "sep",
+      "x": 3336,
+      "y": 4387,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3609,
+      "y": 4362,
+      "w": 634,
+      "h": 87,
+      "id": "kolmogorov"
+     },
+     {
+      "kind": "sep",
+      "x": 4478,
+      "y": 4387,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4751,
+      "y": 4368,
+      "w": 346,
+      "h": 77,
+      "id": "cascade"
+     },
+     {
+      "kind": "sep",
+      "x": 5332,
+      "y": 4387,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5605,
+      "y": 4366,
+      "w": 480,
+      "h": 79,
+      "id": "stokes_drag"
+     },
+     {
+      "kind": "sep",
+      "x": 6320,
+      "y": 4387,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6593,
+      "y": 4368,
+      "w": 169,
+      "h": 77,
+      "id": "sound_speed"
+     },
+     {
+      "kind": "sep",
+      "x": 6997,
+      "y": 4387,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7270,
+      "y": 4370,
+      "w": 149,
+      "h": 72,
+      "id": "mach"
+     }
+    ]
+   },
+   {
+    "i": 35,
+    "y0": 4468,
+    "y1": 4592,
+    "align": "justify",
+    "margin": 210,
+    "section": "V  ·  FLUIDS AND FLUX",
+    "fill": 0.8101,
+    "scale": 1.0,
+    "inkLeft": 778,
+    "inkRight": 7414,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 778,
+      "y": 4488,
+      "w": 1492,
+      "h": 84,
+      "id": "stress_tensor"
+     },
+     {
+      "kind": "sep",
+      "x": 2505,
+      "y": 4511,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2778,
+      "y": 4488,
+      "w": 884,
+      "h": 84,
+      "id": "rel_fluid"
+     },
+     {
+      "kind": "sep",
+      "x": 3897,
+      "y": 4511,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4170,
+      "y": 4489,
+      "w": 479,
+      "h": 82,
+      "id": "mhd"
+     },
+     {
+      "kind": "sep",
+      "x": 4884,
+      "y": 4511,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5157,
+      "y": 4492,
+      "w": 387,
+      "h": 77,
+      "id": "alfven"
+     },
+     {
+      "kind": "sep",
+      "x": 5779,
+      "y": 4511,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6052,
+      "y": 4492,
+      "w": 360,
+      "h": 77,
+      "id": "kutta_joukowski"
+     },
+     {
+      "kind": "sep",
+      "x": 6647,
+      "y": 4511,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6920,
+      "y": 4493,
+      "w": 494,
+      "h": 74,
+      "id": "momentum_flux"
+     }
+    ]
+   },
+   {
+    "i": 36,
+    "y0": 4592,
+    "y1": 4716,
+    "align": "justify",
+    "margin": 250,
+    "section": "V  ·  FLUIDS AND FLUX",
+    "fill": 0.8135,
+    "scale": 1.0,
+    "inkLeft": 764,
+    "inkRight": 7428,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 764,
+      "y": 4613,
+      "w": 617,
+      "h": 82,
+      "id": "burgers"
+     },
+     {
+      "kind": "sep",
+      "x": 1616,
+      "y": 4635,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1888,
+      "y": 4613,
+      "w": 726,
+      "h": 82,
+      "id": "kdv"
+     },
+     {
+      "kind": "sep",
+      "x": 2850,
+      "y": 4635,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3122,
+      "y": 4613,
+      "w": 461,
+      "h": 82,
+      "id": "nls"
+     },
+     {
+      "kind": "sep",
+      "x": 3818,
+      "y": 4635,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4092,
+      "y": 4614,
+      "w": 1641,
+      "h": 79,
+      "id": "shallow"
+     },
+     {
+      "kind": "sep",
+      "x": 5968,
+      "y": 4635,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6240,
+      "y": 4613,
+      "w": 424,
+      "h": 82,
+      "id": "biot_savart"
+     },
+     {
+      "kind": "sep",
+      "x": 6900,
+      "y": 4635,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7172,
+      "y": 4617,
+      "w": 256,
+      "h": 74,
+      "id": "shock_ratio"
+     }
+    ]
+   },
+   {
+    "i": 37,
+    "y0": 4716,
+    "y1": 4840,
+    "align": "justify",
+    "margin": 200,
+    "section": "V  ·  FLUIDS AND FLUX",
+    "fill": 0.7046,
+    "scale": 1.0,
+    "inkLeft": 1210,
+    "inkRight": 6982,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 1210,
+      "y": 4738,
+      "w": 299,
+      "h": 79,
+      "id": "laplace_pressure"
+     },
+     {
+      "kind": "sep",
+      "x": 1744,
+      "y": 4759,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2017,
+      "y": 4740,
+      "w": 638,
+      "h": 77,
+      "id": "rayleigh_plesset"
+     },
+     {
+      "kind": "sep",
+      "x": 2890,
+      "y": 4759,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3163,
+      "y": 4741,
+      "w": 514,
+      "h": 74,
+      "id": "dimensionless"
+     },
+     {
+      "kind": "sep",
+      "x": 3912,
+      "y": 4759,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4185,
+      "y": 4741,
+      "w": 658,
+      "h": 74,
+      "id": "viscous_diss"
+     },
+     {
+      "kind": "sep",
+      "x": 5078,
+      "y": 4759,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5351,
+      "y": 4740,
+      "w": 653,
+      "h": 77,
+      "id": "enstrophy"
+     },
+     {
+      "kind": "sep",
+      "x": 6239,
+      "y": 4759,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6512,
+      "y": 4738,
+      "w": 470,
+      "h": 79,
+      "id": "euler_fluid"
+     }
+    ]
+   },
+   {
+    "i": 38,
+    "y0": 4840,
+    "y1": 4964,
+    "align": "justify",
+    "margin": 240,
+    "section": "V  ·  FLUIDS AND FLUX",
+    "fill": 0.7434,
+    "scale": 1.0,
+    "inkLeft": 1051,
+    "inkRight": 7141,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 1051,
+      "y": 4856,
+      "w": 265,
+      "h": 92,
+      "id": "euler_1d"
+     },
+     {
+      "kind": "sep",
+      "x": 1551,
+      "y": 4883,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1824,
+      "y": 4864,
+      "w": 804,
+      "h": 77,
+      "id": "reynolds_decomp"
+     },
+     {
+      "kind": "sep",
+      "x": 2863,
+      "y": 4883,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3136,
+      "y": 4864,
+      "w": 318,
+      "h": 77,
+      "id": "reynolds_stress"
+     },
+     {
+      "kind": "sep",
+      "x": 3689,
+      "y": 4883,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3962,
+      "y": 4865,
+      "w": 767,
+      "h": 74,
+      "id": "tke"
+     },
+     {
+      "kind": "sep",
+      "x": 4964,
+      "y": 4883,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5237,
+      "y": 4864,
+      "w": 491,
+      "h": 77,
+      "id": "turb_visc"
+     },
+     {
+      "kind": "sep",
+      "x": 5963,
+      "y": 4883,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6236,
+      "y": 4865,
+      "w": 905,
+      "h": 74,
+      "id": "strain_rate"
+     }
+    ]
+   },
+   {
+    "i": 39,
+    "y0": 4964,
+    "y1": 5088,
+    "align": "justify",
+    "margin": 280,
+    "section": "V  ·  FLUIDS AND FLUX",
+    "fill": 0.7587,
+    "scale": 1.0,
+    "inkLeft": 988,
+    "inkRight": 7203,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 988,
+      "y": 4988,
+      "w": 980,
+      "h": 77,
+      "id": "drag"
+     },
+     {
+      "kind": "sep",
+      "x": 2204,
+      "y": 5007,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2476,
+      "y": 4988,
+      "w": 460,
+      "h": 77,
+      "id": "fick"
+     },
+     {
+      "kind": "sep",
+      "x": 3172,
+      "y": 5007,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3444,
+      "y": 4988,
+      "w": 166,
+      "h": 77,
+      "id": "stokes_einstein"
+     },
+     {
+      "kind": "sep",
+      "x": 3846,
+      "y": 5007,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4118,
+      "y": 4989,
+      "w": 141,
+      "h": 74,
+      "id": "capillary_length"
+     },
+     {
+      "kind": "sep",
+      "x": 4494,
+      "y": 5007,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4768,
+      "y": 4989,
+      "w": 269,
+      "h": 74,
+      "id": "torricelli"
+     },
+     {
+      "kind": "sep",
+      "x": 5272,
+      "y": 5007,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5544,
+      "y": 4989,
+      "w": 658,
+      "h": 74,
+      "id": "viscous_diss"
+     },
+     {
+      "kind": "sep",
+      "x": 6438,
+      "y": 5007,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6710,
+      "y": 4988,
+      "w": 493,
+      "h": 77,
+      "id": "grashof"
+     }
+    ]
+   },
+   {
+    "i": 40,
+    "y0": 5088,
+    "y1": 5212,
+    "align": "center",
+    "margin": 240,
+    "section": "VI  ·  NUMBER AND FORM",
+    "fill": 0.4597,
+    "scale": 1.0,
+    "inkLeft": 2213,
+    "inkRight": 5979,
+    "items": [
+     {
+      "kind": "rule",
+      "x": 2213,
+      "y": 5132,
+      "w": 1320,
+      "h": 36
+     },
+     {
+      "kind": "text",
+      "x": 3579,
+      "y": 5129,
+      "w": 1034,
+      "h": 42,
+      "text": "VI  ·  NUMBER AND FORM"
+     },
+     {
+      "kind": "rule",
+      "x": 4659,
+      "y": 5132,
+      "w": 1320,
+      "h": 36
+     }
+    ]
+   },
+   {
+    "i": 41,
+    "y0": 5212,
+    "y1": 5336,
+    "align": "justify",
+    "margin": 240,
+    "section": "VI  ·  NUMBER AND FORM",
+    "fill": 0.8062,
+    "scale": 1.0,
+    "inkLeft": 794,
+    "inkRight": 7398,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 794,
+      "y": 5219,
+      "w": 534,
+      "h": 110,
+      "id": "euler_identity"
+     },
+     {
+      "kind": "sep",
+      "x": 1563,
+      "y": 5255,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1836,
+      "y": 5230,
+      "w": 742,
+      "h": 87,
+      "id": "euler_formula"
+     },
+     {
+      "kind": "sep",
+      "x": 2813,
+      "y": 5255,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3086,
+      "y": 5233,
+      "w": 179,
+      "h": 82,
+      "id": "basel"
+     },
+     {
+      "kind": "sep",
+      "x": 3500,
+      "y": 5255,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3773,
+      "y": 5236,
+      "w": 211,
+      "h": 77,
+      "id": "leibniz_pi"
+     },
+     {
+      "kind": "sep",
+      "x": 4219,
+      "y": 5255,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4492,
+      "y": 5234,
+      "w": 224,
+      "h": 79,
+      "id": "wallis"
+     },
+     {
+      "kind": "sep",
+      "x": 4951,
+      "y": 5255,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5224,
+      "y": 5237,
+      "w": 262,
+      "h": 74,
+      "id": "euler_gamma"
+     },
+     {
+      "kind": "sep",
+      "x": 5721,
+      "y": 5255,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5994,
+      "y": 5236,
+      "w": 472,
+      "h": 77,
+      "id": "golden_ratio"
+     },
+     {
+      "kind": "sep",
+      "x": 6701,
+      "y": 5255,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6974,
+      "y": 5236,
+      "w": 424,
+      "h": 77,
+      "id": "fibonacci"
+     }
+    ]
+   },
+   {
+    "i": 42,
+    "y0": 5336,
+    "y1": 5460,
+    "align": "justify",
+    "margin": 220,
+    "section": "VI  ·  NUMBER AND FORM",
+    "fill": 0.7959,
+    "scale": 1.0,
+    "inkLeft": 836,
+    "inkRight": 7356,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 836,
+      "y": 5348,
+      "w": 934,
+      "h": 100,
+      "id": "zeta_func"
+     },
+     {
+      "kind": "sep",
+      "x": 2006,
+      "y": 5379,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2278,
+      "y": 5353,
+      "w": 637,
+      "h": 90,
+      "id": "euler_product"
+     },
+     {
+      "kind": "sep",
+      "x": 3150,
+      "y": 5379,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3424,
+      "y": 5354,
+      "w": 1257,
+      "h": 87,
+      "id": "rh"
+     },
+     {
+      "kind": "sep",
+      "x": 4916,
+      "y": 5379,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5188,
+      "y": 5360,
+      "w": 469,
+      "h": 77,
+      "id": "pnt"
+     },
+     {
+      "kind": "sep",
+      "x": 5892,
+      "y": 5379,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6166,
+      "y": 5357,
+      "w": 486,
+      "h": 82,
+      "id": "ramanujan"
+     },
+     {
+      "kind": "sep",
+      "x": 6886,
+      "y": 5379,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7160,
+      "y": 5362,
+      "w": 196,
+      "h": 72,
+      "id": "mobius"
+     }
+    ]
+   },
+   {
+    "i": 43,
+    "y0": 5460,
+    "y1": 5584,
+    "align": "justify",
+    "margin": 260,
+    "section": "VI  ·  NUMBER AND FORM",
+    "fill": 0.843,
+    "scale": 1.0,
+    "inkLeft": 643,
+    "inkRight": 7549,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 643,
+      "y": 5476,
+      "w": 355,
+      "h": 92,
+      "id": "euler_lagrange"
+     },
+     {
+      "kind": "sep",
+      "x": 1233,
+      "y": 5503,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1506,
+      "y": 5480,
+      "w": 411,
+      "h": 84,
+      "id": "hamilton"
+     },
+     {
+      "kind": "sep",
+      "x": 2152,
+      "y": 5503,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2425,
+      "y": 5478,
+      "w": 515,
+      "h": 87,
+      "id": "poisson_bracket"
+     },
+     {
+      "kind": "sep",
+      "x": 3175,
+      "y": 5503,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3448,
+      "y": 5484,
+      "w": 338,
+      "h": 77,
+      "id": "hamilton_jacobi"
+     },
+     {
+      "kind": "sep",
+      "x": 4021,
+      "y": 5503,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4294,
+      "y": 5481,
+      "w": 535,
+      "h": 82,
+      "id": "noether"
+     },
+     {
+      "kind": "sep",
+      "x": 5064,
+      "y": 5503,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5337,
+      "y": 5484,
+      "w": 337,
+      "h": 77,
+      "id": "euler_lagrange_field"
+     },
+     {
+      "kind": "sep",
+      "x": 5909,
+      "y": 5503,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6182,
+      "y": 5484,
+      "w": 503,
+      "h": 77,
+      "id": "legendre_transform"
+     },
+     {
+      "kind": "sep",
+      "x": 6920,
+      "y": 5503,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7193,
+      "y": 5485,
+      "w": 356,
+      "h": 74,
+      "id": "canonical_action"
+     }
+    ]
+   },
+   {
+    "i": 44,
+    "y0": 5584,
+    "y1": 5708,
+    "align": "justify",
+    "margin": 210,
+    "section": "VI  ·  NUMBER AND FORM",
+    "fill": 0.8459,
+    "scale": 1.0,
+    "inkLeft": 631,
+    "inkRight": 7561,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 631,
+      "y": 5602,
+      "w": 484,
+      "h": 87,
+      "id": "stokes"
+     },
+     {
+      "kind": "sep",
+      "x": 1350,
+      "y": 5627,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1623,
+      "y": 5605,
+      "w": 462,
+      "h": 82,
+      "id": "gauss_theorem"
+     },
+     {
+      "kind": "sep",
+      "x": 2320,
+      "y": 5627,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2593,
+      "y": 5608,
+      "w": 343,
+      "h": 77,
+      "id": "ftc"
+     },
+     {
+      "kind": "sep",
+      "x": 3171,
+      "y": 5627,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3444,
+      "y": 5606,
+      "w": 411,
+      "h": 79,
+      "id": "cauchy_riemann"
+     },
+     {
+      "kind": "sep",
+      "x": 4090,
+      "y": 5627,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4363,
+      "y": 5608,
+      "w": 334,
+      "h": 77,
+      "id": "cauchy_integral"
+     },
+     {
+      "kind": "sep",
+      "x": 4932,
+      "y": 5627,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5205,
+      "y": 5606,
+      "w": 436,
+      "h": 79,
+      "id": "residue"
+     },
+     {
+      "kind": "sep",
+      "x": 5876,
+      "y": 5627,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6149,
+      "y": 5606,
+      "w": 638,
+      "h": 79,
+      "id": "green"
+     },
+     {
+      "kind": "sep",
+      "x": 7022,
+      "y": 5627,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7295,
+      "y": 5609,
+      "w": 266,
+      "h": 74,
+      "id": "laplacian"
+     }
+    ]
+   },
+   {
+    "i": 45,
+    "y0": 5708,
+    "y1": 5832,
+    "align": "justify",
+    "margin": 230,
+    "section": "VI  ·  NUMBER AND FORM",
+    "fill": 0.832,
+    "scale": 1.0,
+    "inkLeft": 688,
+    "inkRight": 7504,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 688,
+      "y": 5724,
+      "w": 446,
+      "h": 92,
+      "id": "fourier"
+     },
+     {
+      "kind": "sep",
+      "x": 1369,
+      "y": 5751,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1642,
+      "y": 5730,
+      "w": 362,
+      "h": 79,
+      "id": "fourier_inv"
+     },
+     {
+      "kind": "sep",
+      "x": 2239,
+      "y": 5751,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2512,
+      "y": 5730,
+      "w": 460,
+      "h": 79,
+      "id": "parseval"
+     },
+     {
+      "kind": "sep",
+      "x": 3207,
+      "y": 5751,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3480,
+      "y": 5729,
+      "w": 616,
+      "h": 82,
+      "id": "fourier_series"
+     },
+     {
+      "kind": "sep",
+      "x": 4331,
+      "y": 5751,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4604,
+      "y": 5732,
+      "w": 459,
+      "h": 77,
+      "id": "convolution"
+     },
+     {
+      "kind": "sep",
+      "x": 5298,
+      "y": 5751,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5571,
+      "y": 5732,
+      "w": 322,
+      "h": 77,
+      "id": "laplace"
+     },
+     {
+      "kind": "sep",
+      "x": 6128,
+      "y": 5751,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6401,
+      "y": 5733,
+      "w": 400,
+      "h": 74,
+      "id": "hilbert_transform"
+     },
+     {
+      "kind": "sep",
+      "x": 7036,
+      "y": 5751,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7309,
+      "y": 5734,
+      "w": 195,
+      "h": 72,
+      "id": "fourier_uncertainty"
+     }
+    ]
+   },
+   {
+    "i": 46,
+    "y0": 5832,
+    "y1": 5956,
+    "align": "justify",
+    "margin": 280,
+    "section": "VI  ·  NUMBER AND FORM",
+    "fill": 0.7539,
+    "scale": 1.0,
+    "inkLeft": 1008,
+    "inkRight": 7184,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 1008,
+      "y": 5853,
+      "w": 356,
+      "h": 82,
+      "id": "taylor"
+     },
+     {
+      "kind": "sep",
+      "x": 1599,
+      "y": 5875,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1872,
+      "y": 5854,
+      "w": 310,
+      "h": 79,
+      "id": "stirling"
+     },
+     {
+      "kind": "sep",
+      "x": 2417,
+      "y": 5875,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2690,
+      "y": 5853,
+      "w": 461,
+      "h": 82,
+      "id": "atiyah_singer"
+     },
+     {
+      "kind": "sep",
+      "x": 3386,
+      "y": 5875,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3659,
+      "y": 5853,
+      "w": 499,
+      "h": 82,
+      "id": "gauss_bonnet"
+     },
+     {
+      "kind": "sep",
+      "x": 4393,
+      "y": 5875,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4666,
+      "y": 5857,
+      "w": 702,
+      "h": 74,
+      "id": "euler_char"
+     },
+     {
+      "kind": "sep",
+      "x": 5603,
+      "y": 5875,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5876,
+      "y": 5856,
+      "w": 575,
+      "h": 77,
+      "id": "cauchy_schwarz"
+     },
+     {
+      "kind": "sep",
+      "x": 6686,
+      "y": 5875,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6959,
+      "y": 5857,
+      "w": 225,
+      "h": 74,
+      "id": "sphere_vol"
+     }
+    ]
+   },
+   {
+    "i": 47,
+    "y0": 5956,
+    "y1": 6080,
+    "align": "justify",
+    "margin": 220,
+    "section": "VI  ·  NUMBER AND FORM",
+    "fill": 0.9463,
+    "scale": 1.0,
+    "inkLeft": 220,
+    "inkRight": 7972,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 220,
+      "y": 5977,
+      "w": 400,
+      "h": 82,
+      "id": "bayes"
+     },
+     {
+      "kind": "sep",
+      "x": 853,
+      "y": 5999,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1124,
+      "y": 5976,
+      "w": 455,
+      "h": 84,
+      "id": "normal"
+     },
+     {
+      "kind": "sep",
+      "x": 1812,
+      "y": 5999,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2082,
+      "y": 5977,
+      "w": 261,
+      "h": 82,
+      "id": "clt"
+     },
+     {
+      "kind": "sep",
+      "x": 2576,
+      "y": 5999,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2847,
+      "y": 5982,
+      "w": 523,
+      "h": 72,
+      "id": "fermat"
+     },
+     {
+      "kind": "sep",
+      "x": 3603,
+      "y": 5999,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3874,
+      "y": 5980,
+      "w": 262,
+      "h": 77,
+      "id": "totient"
+     },
+     {
+      "kind": "sep",
+      "x": 4369,
+      "y": 5999,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4640,
+      "y": 5980,
+      "w": 337,
+      "h": 77,
+      "id": "quad_recip"
+     },
+     {
+      "kind": "sep",
+      "x": 5209,
+      "y": 5999,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5480,
+      "y": 5984,
+      "w": 1150,
+      "h": 69,
+      "id": "flt"
+     },
+     {
+      "kind": "sep",
+      "x": 6863,
+      "y": 5999,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7134,
+      "y": 5978,
+      "w": 838,
+      "h": 79,
+      "id": "bessel"
+     }
+    ]
+   },
+   {
+    "i": 48,
+    "y0": 6080,
+    "y1": 6204,
+    "align": "center",
+    "margin": 240,
+    "section": "VII  ·  MATTER AND SYMMETRY",
+    "fill": 0.4883,
+    "scale": 1.0,
+    "inkLeft": 2096,
+    "inkRight": 6096,
+    "items": [
+     {
+      "kind": "rule",
+      "x": 2096,
+      "y": 6124,
+      "w": 1320,
+      "h": 36
+     },
+     {
+      "kind": "text",
+      "x": 3462,
+      "y": 6120,
+      "w": 1269,
+      "h": 43,
+      "text": "VII  ·  MATTER AND SYMMETRY"
+     },
+     {
+      "kind": "rule",
+      "x": 4776,
+      "y": 6124,
+      "w": 1320,
+      "h": 36
+     }
+    ]
+   },
+   {
+    "i": 49,
+    "y0": 6204,
+    "y1": 6328,
+    "align": "justify",
+    "margin": 220,
+    "section": "VII  ·  MATTER AND SYMMETRY",
+    "fill": 0.8517,
+    "scale": 1.0,
+    "inkLeft": 608,
+    "inkRight": 7585,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 608,
+      "y": 6212,
+      "w": 845,
+      "h": 108,
+      "id": "sm_lag"
+     },
+     {
+      "kind": "sep",
+      "x": 1688,
+      "y": 6247,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1960,
+      "y": 6226,
+      "w": 681,
+      "h": 79,
+      "id": "higgs_pot"
+     },
+     {
+      "kind": "sep",
+      "x": 2876,
+      "y": 6247,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3150,
+      "y": 6229,
+      "w": 498,
+      "h": 74,
+      "id": "higgs_vev"
+     },
+     {
+      "kind": "sep",
+      "x": 3882,
+      "y": 6247,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4156,
+      "y": 6228,
+      "w": 1359,
+      "h": 77,
+      "id": "ew_masses"
+     },
+     {
+      "kind": "sep",
+      "x": 5750,
+      "y": 6247,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6022,
+      "y": 6229,
+      "w": 148,
+      "h": 74,
+      "id": "fermion_mass"
+     },
+     {
+      "kind": "sep",
+      "x": 6406,
+      "y": 6247,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6678,
+      "y": 6230,
+      "w": 117,
+      "h": 72,
+      "id": "higgs_quartic"
+     },
+     {
+      "kind": "sep",
+      "x": 7030,
+      "y": 6247,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7304,
+      "y": 6230,
+      "w": 281,
+      "h": 72,
+      "id": "yukawa_top"
+     }
+    ]
+   },
+   {
+    "i": 50,
+    "y0": 6328,
+    "y1": 6452,
+    "align": "justify",
+    "margin": 260,
+    "section": "VII  ·  MATTER AND SYMMETRY",
+    "fill": 0.9365,
+    "scale": 1.0,
+    "inkLeft": 260,
+    "inkRight": 7932,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 260,
+      "y": 6340,
+      "w": 660,
+      "h": 100,
+      "id": "ym_lag"
+     },
+     {
+      "kind": "sep",
+      "x": 1079,
+      "y": 6371,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1276,
+      "y": 6349,
+      "w": 912,
+      "h": 82,
+      "id": "ym_fs"
+     },
+     {
+      "kind": "sep",
+      "x": 2348,
+      "y": 6371,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2545,
+      "y": 6345,
+      "w": 762,
+      "h": 90,
+      "id": "qcd_lag"
+     },
+     {
+      "kind": "sep",
+      "x": 3466,
+      "y": 6371,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3664,
+      "y": 6349,
+      "w": 944,
+      "h": 82,
+      "id": "gluon_fs"
+     },
+     {
+      "kind": "sep",
+      "x": 4767,
+      "y": 6371,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4964,
+      "y": 6352,
+      "w": 1072,
+      "h": 77,
+      "id": "lie_algebra"
+     },
+     {
+      "kind": "sep",
+      "x": 6195,
+      "y": 6371,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6392,
+      "y": 6353,
+      "w": 752,
+      "h": 74,
+      "id": "gauge_cov"
+     },
+     {
+      "kind": "sep",
+      "x": 7304,
+      "y": 6371,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7501,
+      "y": 6353,
+      "w": 431,
+      "h": 74,
+      "id": "color_identity"
+     }
+    ]
+   },
+   {
+    "i": 51,
+    "y0": 6452,
+    "y1": 6576,
+    "align": "justify",
+    "margin": 230,
+    "section": "VII  ·  MATTER AND SYMMETRY",
+    "fill": 0.9438,
+    "scale": 1.0,
+    "inkLeft": 230,
+    "inkRight": 7962,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 230,
+      "y": 6473,
+      "w": 640,
+      "h": 82,
+      "id": "beta_qcd"
+     },
+     {
+      "kind": "sep",
+      "x": 1035,
+      "y": 6495,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1238,
+      "y": 6476,
+      "w": 403,
+      "h": 77,
+      "id": "beta_qed"
+     },
+     {
+      "kind": "sep",
+      "x": 1806,
+      "y": 6495,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2010,
+      "y": 6476,
+      "w": 167,
+      "h": 77,
+      "id": "gf"
+     },
+     {
+      "kind": "sep",
+      "x": 2342,
+      "y": 6495,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2545,
+      "y": 6476,
+      "w": 242,
+      "h": 77,
+      "id": "ckm"
+     },
+     {
+      "kind": "sep",
+      "x": 2952,
+      "y": 6495,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3155,
+      "y": 6476,
+      "w": 313,
+      "h": 77,
+      "id": "theta_qcd"
+     },
+     {
+      "kind": "sep",
+      "x": 3633,
+      "y": 6495,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3836,
+      "y": 6477,
+      "w": 250,
+      "h": 74,
+      "id": "qed_beta_alpha"
+     },
+     {
+      "kind": "sep",
+      "x": 4251,
+      "y": 6495,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4454,
+      "y": 6477,
+      "w": 519,
+      "h": 74,
+      "id": "alpha_em_z"
+     },
+     {
+      "kind": "sep",
+      "x": 5139,
+      "y": 6495,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5342,
+      "y": 6477,
+      "w": 1497,
+      "h": 74,
+      "id": "gamma_z"
+     },
+     {
+      "kind": "sep",
+      "x": 7004,
+      "y": 6495,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7207,
+      "y": 6477,
+      "w": 755,
+      "h": 74,
+      "id": "proton_mass"
+     }
+    ]
+   },
+   {
+    "i": 52,
+    "y0": 6576,
+    "y1": 6700,
+    "align": "justify",
+    "margin": 260,
+    "section": "VII  ·  MATTER AND SYMMETRY",
+    "fill": 0.7117,
+    "scale": 1.0,
+    "inkLeft": 1181,
+    "inkRight": 7011,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 1181,
+      "y": 6596,
+      "w": 576,
+      "h": 84,
+      "id": "einstein_maxwell"
+     },
+     {
+      "kind": "sep",
+      "x": 1992,
+      "y": 6619,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2265,
+      "y": 6598,
+      "w": 652,
+      "h": 79,
+      "id": "qft_dirac_lag"
+     },
+     {
+      "kind": "sep",
+      "x": 3152,
+      "y": 6619,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3425,
+      "y": 6600,
+      "w": 752,
+      "h": 77,
+      "id": "kg_lag"
+     },
+     {
+      "kind": "sep",
+      "x": 4412,
+      "y": 6619,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4685,
+      "y": 6600,
+      "w": 635,
+      "h": 77,
+      "id": "dirac_lag"
+     },
+     {
+      "kind": "sep",
+      "x": 5555,
+      "y": 6619,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5828,
+      "y": 6600,
+      "w": 321,
+      "h": 77,
+      "id": "tmunu"
+     },
+     {
+      "kind": "sep",
+      "x": 6384,
+      "y": 6619,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6657,
+      "y": 6600,
+      "w": 354,
+      "h": 77,
+      "id": "conservation"
+     }
+    ]
+   },
+   {
+    "i": 53,
+    "y0": 6700,
+    "y1": 6824,
+    "align": "justify",
+    "margin": 230,
+    "section": "VII  ·  MATTER AND SYMMETRY",
+    "fill": 0.7549,
+    "scale": 1.0,
+    "inkLeft": 1004,
+    "inkRight": 7188,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 1004,
+      "y": 6716,
+      "w": 504,
+      "h": 92,
+      "id": "path_integral"
+     },
+     {
+      "kind": "sep",
+      "x": 1743,
+      "y": 6743,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2016,
+      "y": 6724,
+      "w": 286,
+      "h": 77,
+      "id": "partition_path"
+     },
+     {
+      "kind": "sep",
+      "x": 2537,
+      "y": 6743,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2810,
+      "y": 6718,
+      "w": 532,
+      "h": 87,
+      "id": "propagator"
+     },
+     {
+      "kind": "sep",
+      "x": 3577,
+      "y": 6743,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3850,
+      "y": 6724,
+      "w": 893,
+      "h": 77,
+      "id": "virasoro"
+     },
+     {
+      "kind": "sep",
+      "x": 4978,
+      "y": 6743,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5251,
+      "y": 6724,
+      "w": 576,
+      "h": 77,
+      "id": "ng_action"
+     },
+     {
+      "kind": "sep",
+      "x": 6062,
+      "y": 6743,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6335,
+      "y": 6725,
+      "w": 853,
+      "h": 74,
+      "id": "ads_cft"
+     }
+    ]
+   },
+   {
+    "i": 54,
+    "y0": 6824,
+    "y1": 6948,
+    "align": "justify",
+    "margin": 260,
+    "section": "VII  ·  MATTER AND SYMMETRY",
+    "fill": 0.8984,
+    "scale": 1.0,
+    "inkLeft": 416,
+    "inkRight": 7776,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 416,
+      "y": 6849,
+      "w": 673,
+      "h": 74,
+      "id": "wdw_expanded"
+     },
+     {
+      "kind": "sep",
+      "x": 1324,
+      "y": 6867,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1597,
+      "y": 6845,
+      "w": 350,
+      "h": 82,
+      "id": "wdw_short"
+     },
+     {
+      "kind": "sep",
+      "x": 2182,
+      "y": 6867,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2455,
+      "y": 6850,
+      "w": 333,
+      "h": 72,
+      "id": "hamiltonian_constraint"
+     },
+     {
+      "kind": "sep",
+      "x": 3023,
+      "y": 6867,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3296,
+      "y": 6849,
+      "w": 214,
+      "h": 74,
+      "id": "bekenstein_bound"
+     },
+     {
+      "kind": "sep",
+      "x": 3745,
+      "y": 6867,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4018,
+      "y": 6849,
+      "w": 184,
+      "h": 74,
+      "id": "unruh"
+     },
+     {
+      "kind": "sep",
+      "x": 4437,
+      "y": 6867,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4710,
+      "y": 6849,
+      "w": 187,
+      "h": 74,
+      "id": "hawking_kappa"
+     },
+     {
+      "kind": "sep",
+      "x": 5132,
+      "y": 6867,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5405,
+      "y": 6849,
+      "w": 472,
+      "h": 74,
+      "id": "planck_density"
+     },
+     {
+      "kind": "sep",
+      "x": 6112,
+      "y": 6867,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6385,
+      "y": 6849,
+      "w": 164,
+      "h": 74,
+      "id": "holographic_bound"
+     },
+     {
+      "kind": "sep",
+      "x": 6784,
+      "y": 6867,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7057,
+      "y": 6850,
+      "w": 719,
+      "h": 72,
+      "id": "qg_uncertainty"
+     }
+    ]
+   },
+   {
+    "i": 55,
+    "y0": 6948,
+    "y1": 7072,
+    "align": "justify",
+    "margin": 230,
+    "section": "VII  ·  MATTER AND SYMMETRY",
+    "fill": 0.9438,
+    "scale": 1.0,
+    "inkLeft": 230,
+    "inkRight": 7962,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 230,
+      "y": 6969,
+      "w": 930,
+      "h": 82,
+      "id": "gauge_group"
+     },
+     {
+      "kind": "sep",
+      "x": 1305,
+      "y": 6991,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1488,
+      "y": 6969,
+      "w": 664,
+      "h": 82,
+      "id": "cov_deriv"
+     },
+     {
+      "kind": "sep",
+      "x": 2297,
+      "y": 6991,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2480,
+      "y": 6973,
+      "w": 847,
+      "h": 74,
+      "id": "alpha_s"
+     },
+     {
+      "kind": "sep",
+      "x": 3472,
+      "y": 6991,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3655,
+      "y": 6973,
+      "w": 858,
+      "h": 74,
+      "id": "weinberg"
+     },
+     {
+      "kind": "sep",
+      "x": 4658,
+      "y": 6991,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4841,
+      "y": 6973,
+      "w": 931,
+      "h": 74,
+      "id": "higgs_mass"
+     },
+     {
+      "kind": "sep",
+      "x": 5917,
+      "y": 6991,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6100,
+      "y": 6972,
+      "w": 394,
+      "h": 77,
+      "id": "ee_sigma"
+     },
+     {
+      "kind": "sep",
+      "x": 6639,
+      "y": 6991,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6822,
+      "y": 6972,
+      "w": 301,
+      "h": 77,
+      "id": "muon_width"
+     },
+     {
+      "kind": "sep",
+      "x": 7268,
+      "y": 6991,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7451,
+      "y": 6972,
+      "w": 511,
+      "h": 77,
+      "id": "neutrino_osc"
+     }
+    ]
+   },
+   {
+    "i": 56,
+    "y0": 7072,
+    "y1": 7196,
+    "align": "center",
+    "margin": 240,
+    "section": "VIII  ·  THE COSMOS AND THE HORIZON",
+    "fill": 0.5537,
+    "scale": 1.0,
+    "inkLeft": 1828,
+    "inkRight": 6364,
+    "items": [
+     {
+      "kind": "rule",
+      "x": 1828,
+      "y": 7116,
+      "w": 1400,
+      "h": 36
+     },
+     {
+      "kind": "text",
+      "x": 3274,
+      "y": 7112,
+      "w": 1644,
+      "h": 43,
+      "text": "VIII  ·  THE COSMOS AND THE HORIZON"
+     },
+     {
+      "kind": "rule",
+      "x": 4964,
+      "y": 7116,
+      "w": 1400,
+      "h": 36
+     }
+    ]
+   },
+   {
+    "i": 57,
+    "y0": 7196,
+    "y1": 7320,
+    "align": "justify",
+    "margin": 220,
+    "section": "VIII  ·  THE COSMOS AND THE HORIZON",
+    "fill": 0.8037,
+    "scale": 1.0,
+    "inkLeft": 804,
+    "inkRight": 7388,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 804,
+      "y": 7210,
+      "w": 669,
+      "h": 95,
+      "id": "flrw_metric"
+     },
+     {
+      "kind": "sep",
+      "x": 1708,
+      "y": 7239,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1982,
+      "y": 7208,
+      "w": 499,
+      "h": 100,
+      "id": "friedmann_1"
+     },
+     {
+      "kind": "sep",
+      "x": 2716,
+      "y": 7239,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2988,
+      "y": 7214,
+      "w": 460,
+      "h": 87,
+      "id": "friedmann_2"
+     },
+     {
+      "kind": "sep",
+      "x": 3684,
+      "y": 7239,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3956,
+      "y": 7218,
+      "w": 351,
+      "h": 79,
+      "id": "cosmo_continuity"
+     },
+     {
+      "kind": "sep",
+      "x": 4542,
+      "y": 7239,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4816,
+      "y": 7221,
+      "w": 371,
+      "h": 74,
+      "id": "hubble"
+     },
+     {
+      "kind": "sep",
+      "x": 5422,
+      "y": 7239,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5694,
+      "y": 7222,
+      "w": 180,
+      "h": 72,
+      "id": "omega_k"
+     },
+     {
+      "kind": "sep",
+      "x": 6110,
+      "y": 7239,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6382,
+      "y": 7222,
+      "w": 153,
+      "h": 72,
+      "id": "jean_mass"
+     },
+     {
+      "kind": "sep",
+      "x": 6770,
+      "y": 7239,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7044,
+      "y": 7220,
+      "w": 344,
+      "h": 77,
+      "id": "deceleration"
+     }
+    ]
+   },
+   {
+    "i": 58,
+    "y0": 7320,
+    "y1": 7444,
+    "align": "justify",
+    "margin": 250,
+    "section": "VIII  ·  THE COSMOS AND THE HORIZON",
+    "fill": 0.939,
+    "scale": 1.0,
+    "inkLeft": 250,
+    "inkRight": 7942,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 250,
+      "y": 7337,
+      "w": 830,
+      "h": 90,
+      "id": "lambda_cdm"
+     },
+     {
+      "kind": "sep",
+      "x": 1278,
+      "y": 7363,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1515,
+      "y": 7342,
+      "w": 394,
+      "h": 79,
+      "id": "omega"
+     },
+     {
+      "kind": "sep",
+      "x": 2107,
+      "y": 7363,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2344,
+      "y": 7345,
+      "w": 142,
+      "h": 74,
+      "id": "rho_crit"
+     },
+     {
+      "kind": "sep",
+      "x": 2684,
+      "y": 7363,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2921,
+      "y": 7345,
+      "w": 179,
+      "h": 74,
+      "id": "redshift_cosmo"
+     },
+     {
+      "kind": "sep",
+      "x": 3298,
+      "y": 7363,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3534,
+      "y": 7344,
+      "w": 324,
+      "h": 77,
+      "id": "comoving"
+     },
+     {
+      "kind": "sep",
+      "x": 4057,
+      "y": 7363,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4293,
+      "y": 7346,
+      "w": 599,
+      "h": 72,
+      "id": "lum_dist"
+     },
+     {
+      "kind": "sep",
+      "x": 5091,
+      "y": 7363,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5327,
+      "y": 7342,
+      "w": 323,
+      "h": 79,
+      "id": "cosmic_age"
+     },
+     {
+      "kind": "sep",
+      "x": 5849,
+      "y": 7363,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6085,
+      "y": 7345,
+      "w": 1229,
+      "h": 74,
+      "id": "cmb_T"
+     },
+     {
+      "kind": "sep",
+      "x": 7513,
+      "y": 7363,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7749,
+      "y": 7346,
+      "w": 193,
+      "h": 72,
+      "id": "matter_rad"
+     }
+    ]
+   },
+   {
+    "i": 59,
+    "y0": 7444,
+    "y1": 7568,
+    "align": "justify",
+    "margin": 220,
+    "section": "VIII  ·  THE COSMOS AND THE HORIZON",
+    "fill": 0.9028,
+    "scale": 1.0,
+    "inkLeft": 398,
+    "inkRight": 7794,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 398,
+      "y": 7464,
+      "w": 489,
+      "h": 84,
+      "id": "slow_roll"
+     },
+     {
+      "kind": "sep",
+      "x": 1122,
+      "y": 7487,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1396,
+      "y": 7464,
+      "w": 563,
+      "h": 84,
+      "id": "ns_as"
+     },
+     {
+      "kind": "sep",
+      "x": 2194,
+      "y": 7487,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2466,
+      "y": 7468,
+      "w": 608,
+      "h": 77,
+      "id": "inflaton"
+     },
+     {
+      "kind": "sep",
+      "x": 3310,
+      "y": 7487,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3582,
+      "y": 7466,
+      "w": 487,
+      "h": 79,
+      "id": "planck_units"
+     },
+     {
+      "kind": "sep",
+      "x": 4304,
+      "y": 7487,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4578,
+      "y": 7469,
+      "w": 440,
+      "h": 74,
+      "id": "planck_time"
+     },
+     {
+      "kind": "sep",
+      "x": 5252,
+      "y": 7487,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5526,
+      "y": 7468,
+      "w": 415,
+      "h": 77,
+      "id": "planck_energy"
+     },
+     {
+      "kind": "sep",
+      "x": 6176,
+      "y": 7487,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6448,
+      "y": 7468,
+      "w": 383,
+      "h": 77,
+      "id": "planck_temp"
+     },
+     {
+      "kind": "sep",
+      "x": 7066,
+      "y": 7487,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7340,
+      "y": 7469,
+      "w": 454,
+      "h": 74,
+      "id": "planck_mass"
+     }
+    ]
+   },
+   {
+    "i": 60,
+    "y0": 7568,
+    "y1": 7692,
+    "align": "justify",
+    "margin": 220,
+    "section": "VIII  ·  THE COSMOS AND THE HORIZON",
+    "fill": 0.8135,
+    "scale": 1.0,
+    "inkLeft": 764,
+    "inkRight": 7428,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 764,
+      "y": 7580,
+      "w": 375,
+      "h": 100,
+      "id": "bh_entropy"
+     },
+     {
+      "kind": "sep",
+      "x": 1374,
+      "y": 7611,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1648,
+      "y": 7584,
+      "w": 686,
+      "h": 92,
+      "id": "hawking_T"
+     },
+     {
+      "kind": "sep",
+      "x": 2568,
+      "y": 7611,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2842,
+      "y": 7590,
+      "w": 351,
+      "h": 79,
+      "id": "bh_area"
+     },
+     {
+      "kind": "sep",
+      "x": 3428,
+      "y": 7611,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3700,
+      "y": 7590,
+      "w": 288,
+      "h": 79,
+      "id": "hawking_power"
+     },
+     {
+      "kind": "sep",
+      "x": 4224,
+      "y": 7611,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4496,
+      "y": 7590,
+      "w": 128,
+      "h": 79,
+      "id": "area_theorem"
+     },
+     {
+      "kind": "sep",
+      "x": 4860,
+      "y": 7611,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5132,
+      "y": 7586,
+      "w": 640,
+      "h": 87,
+      "id": "bh_first_law"
+     },
+     {
+      "kind": "sep",
+      "x": 6008,
+      "y": 7611,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6280,
+      "y": 7594,
+      "w": 387,
+      "h": 72,
+      "id": "wald_entropy"
+     },
+     {
+      "kind": "sep",
+      "x": 6902,
+      "y": 7611,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7176,
+      "y": 7593,
+      "w": 252,
+      "h": 74,
+      "id": "bekenstein_law"
+     }
+    ]
+   },
+   {
+    "i": 61,
+    "y0": 7692,
+    "y1": 7816,
+    "align": "justify",
+    "margin": 250,
+    "section": "VIII  ·  THE COSMOS AND THE HORIZON",
+    "fill": 0.939,
+    "scale": 1.0,
+    "inkLeft": 250,
+    "inkRight": 7942,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 250,
+      "y": 7713,
+      "w": 551,
+      "h": 82,
+      "id": "eddington"
+     },
+     {
+      "kind": "sep",
+      "x": 961,
+      "y": 7735,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1159,
+      "y": 7710,
+      "w": 370,
+      "h": 87,
+      "id": "disk_flux"
+     },
+     {
+      "kind": "sep",
+      "x": 1689,
+      "y": 7735,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1888,
+      "y": 7716,
+      "w": 193,
+      "h": 77,
+      "id": "omega_k"
+     },
+     {
+      "kind": "sep",
+      "x": 2241,
+      "y": 7735,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2439,
+      "y": 7717,
+      "w": 378,
+      "h": 74,
+      "id": "isco_eff"
+     },
+     {
+      "kind": "sep",
+      "x": 2977,
+      "y": 7735,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3175,
+      "y": 7712,
+      "w": 542,
+      "h": 84,
+      "id": "doppler"
+     },
+     {
+      "kind": "sep",
+      "x": 3877,
+      "y": 7735,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4075,
+      "y": 7717,
+      "w": 694,
+      "h": 74,
+      "id": "accretion_lum"
+     },
+     {
+      "kind": "sep",
+      "x": 4929,
+      "y": 7735,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5128,
+      "y": 7718,
+      "w": 692,
+      "h": 72,
+      "id": "const_H0"
+     },
+     {
+      "kind": "sep",
+      "x": 5980,
+      "y": 7735,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6178,
+      "y": 7718,
+      "w": 663,
+      "h": 72,
+      "id": "const_CMB"
+     },
+     {
+      "kind": "sep",
+      "x": 7001,
+      "y": 7735,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 7199,
+      "y": 7718,
+      "w": 743,
+      "h": 72,
+      "id": "const_lP"
+     }
+    ]
+   },
+   {
+    "i": 62,
+    "y0": 7816,
+    "y1": 7940,
+    "align": "justify",
+    "margin": 220,
+    "section": "VIII  ·  THE COSMOS AND THE HORIZON",
+    "fill": 0.9463,
+    "scale": 0.8985,
+    "inkLeft": 220,
+    "inkRight": 7972,
+    "items": [
+     {
+      "kind": "formula",
+      "x": 220,
+      "y": 7844,
+      "w": 857,
+      "h": 67,
+      "id": "const_c"
+     },
+     {
+      "kind": "sep",
+      "x": 1098,
+      "y": 7859,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1158,
+      "y": 7844,
+      "w": 463,
+      "h": 67,
+      "id": "const_G"
+     },
+     {
+      "kind": "sep",
+      "x": 1642,
+      "y": 7859,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1702,
+      "y": 7846,
+      "w": 830,
+      "h": 64,
+      "id": "const_hbar"
+     },
+     {
+      "kind": "sep",
+      "x": 2554,
+      "y": 7859,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2613,
+      "y": 7846,
+      "w": 759,
+      "h": 64,
+      "id": "const_kB"
+     },
+     {
+      "kind": "sep",
+      "x": 3394,
+      "y": 7859,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3453,
+      "y": 7846,
+      "w": 805,
+      "h": 64,
+      "id": "const_e"
+     },
+     {
+      "kind": "sep",
+      "x": 4280,
+      "y": 7859,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4339,
+      "y": 7846,
+      "w": 807,
+      "h": 64,
+      "id": "const_NA"
+     },
+     {
+      "kind": "sep",
+      "x": 5168,
+      "y": 7859,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5227,
+      "y": 7846,
+      "w": 770,
+      "h": 64,
+      "id": "const_me"
+     },
+     {
+      "kind": "sep",
+      "x": 6018,
+      "y": 7859,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6078,
+      "y": 7846,
+      "w": 739,
+      "h": 64,
+      "id": "const_mp"
+     },
+     {
+      "kind": "sep",
+      "x": 6838,
+      "y": 7859,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6898,
+      "y": 7846,
+      "w": 1074,
+      "h": 64,
+      "id": "const_sigma"
+     }
+    ]
+   },
+   {
+    "i": 63,
+    "y0": 7940,
+    "y1": 8064,
+    "align": "center",
+    "margin": 240,
+    "section": "VIII  ·  THE COSMOS AND THE HORIZON",
+    "fill": 0.9146,
+    "scale": 1.0,
+    "inkLeft": 350,
+    "inkRight": 7842,
+    "items": [
+     {
+      "kind": "rule",
+      "x": 350,
+      "y": 7984,
+      "w": 620,
+      "h": 36
+     },
+     {
+      "kind": "formula",
+      "x": 1020,
+      "y": 7956,
+      "w": 393,
+      "h": 92,
+      "id": "wdw_short"
+     },
+     {
+      "kind": "sep",
+      "x": 1463,
+      "y": 7983,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 1551,
+      "y": 7964,
+      "w": 778,
+      "h": 77,
+      "id": "const_alpha"
+     },
+     {
+      "kind": "sep",
+      "x": 2379,
+      "y": 7983,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 2467,
+      "y": 7964,
+      "w": 1062,
+      "h": 77,
+      "id": "const_GF"
+     },
+     {
+      "kind": "sep",
+      "x": 3579,
+      "y": 7983,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 3667,
+      "y": 7964,
+      "w": 729,
+      "h": 77,
+      "id": "const_Msun"
+     },
+     {
+      "kind": "sep",
+      "x": 4446,
+      "y": 7983,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 4534,
+      "y": 7964,
+      "w": 825,
+      "h": 77,
+      "id": "const_pc"
+     },
+     {
+      "kind": "sep",
+      "x": 5409,
+      "y": 7983,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 5497,
+      "y": 7965,
+      "w": 512,
+      "h": 74,
+      "id": "const_g"
+     },
+     {
+      "kind": "sep",
+      "x": 6059,
+      "y": 7983,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "kind": "formula",
+      "x": 6147,
+      "y": 7965,
+      "w": 1025,
+      "h": 74,
+      "id": "const_MeV"
+     },
+     {
+      "kind": "rule",
+      "x": 7222,
+      "y": 7984,
+      "w": 620,
+      "h": 36
+     }
+    ]
+   }
+  ],
+  "rowPitchPx": 124,
+  "rowBoxHeightPx": 124,
+  "firstRowY": 128,
+  "lastRowY": 8064,
+  "rowBoundariesY": [
+   128,
+   252,
+   376,
+   500,
+   624,
+   748,
+   872,
+   996,
+   1120,
+   1244,
+   1368,
+   1492,
+   1616,
+   1740,
+   1864,
+   1988,
+   2112,
+   2236,
+   2360,
+   2484,
+   2608,
+   2732,
+   2856,
+   2980,
+   3104,
+   3228,
+   3352,
+   3476,
+   3600,
+   3724,
+   3848,
+   3972,
+   4096,
+   4220,
+   4344,
+   4468,
+   4592,
+   4716,
+   4840,
+   4964,
+   5088,
+   5212,
+   5336,
+   5460,
+   5584,
+   5708,
+   5832,
+   5956,
+   6080,
+   6204,
+   6328,
+   6452,
+   6576,
+   6700,
+   6824,
+   6948,
+   7072,
+   7196,
+   7320,
+   7444,
+   7568,
+   7692,
+   7816,
+   7940,
+   8064
+  ],
+  "rubricRows": [
+   0,
+   8,
+   16,
+   24,
+   32,
+   40,
+   48,
+   56
+  ],
+  "finaleRow": 63,
+  "sections": [
+   "I  ·  THE GEOMETRY OF SPACETIME",
+   "II  ·  THE QUANTUM WORLD",
+   "III  ·  LIGHT, FIELD AND MOTION",
+   "IV  ·  HEAT AND CHANCE",
+   "V  ·  FLUIDS AND FLUX",
+   "VI  ·  NUMBER AND FORM",
+   "VII  ·  MATTER AND SYMMETRY",
+   "VIII  ·  THE COSMOS AND THE HORIZON"
+  ],
+  "note": "Dense manuscript rows: formulas vertically centred in each 124 px row (ink 64–110 px tall), x-margins/indents/justification vary per row; ink is white coverage. 8 themed sections (8 rows each): rubrics + diamond hairlines on rows 0,8,…,56; rows 1–7 etc. hold 3–11 formulas; row 63 is a centred closing 'last equation' line (Wheeler–DeWitt + constants). 794 item placements, 412 formula placements on 401 unique equations. Rows do not wrap: each row is one horizontal line, tileable in U."
+ },
+ "hero": {
+  "channel": "G",
+  "equations": 8,
+  "platePitchPx": 992,
+  "firstBandY": 128,
+  "lastBandY": 8064,
+  "bandBoundariesY": [
+   128,
+   1120,
+   2112,
+   3104,
+   4096,
+   5088,
+   6080,
+   7072,
+   8064
+  ],
+  "formulaCenterY": [
+   624,
+   1616,
+   2608,
+   3600,
+   4592,
+   5584,
+   6576,
+   7568
+  ],
+  "note": "G holds ONLY 8 commanding hero equations (no captions/rules): one centred equation per 992 px band, ink centred at y = 624 + 992*j, max 640 px tall, max 7280 px wide. G is designed to be sampled at the same UV as R and added (R+G) as glowing display equations over the dense manuscript rows; each 8-row R section (992 px) aligns with exactly one hero from the same subject (I EFE, II Schrödinger, III Maxwell, IV Thermodynamics, V Navier–Stokes, VI Euler's identity, VII Standard Model, VIII Wheeler–DeWitt 'the last equation'). G alone is a sparse gallery of the film's key equations.",
+  "bands": [
+   {
+    "i": 0,
+    "plate": "I",
+    "label": "THE EINSTEIN FIELD EQUATIONS",
+    "caption": "A. EINSTEIN  ·  1915",
+    "topic": "general relativity",
+    "y0": 128,
+    "y1": 1120,
+    "centerY": 624,
+    "formula": {
+     "x": 2970,
+     "y": 324,
+     "w": 2253,
+     "h": 600,
+     "scale": 0.2653,
+     "sourceW": 8493,
+     "sourceH": 2262
+    }
+   },
+   {
+    "i": 1,
+    "plate": "II",
+    "label": "THE SCHRÖDINGER EQUATION",
+    "caption": "E. SCHRÖDINGER  ·  1926",
+    "topic": "quantum mechanics",
+    "y0": 1120,
+    "y1": 2112,
+    "centerY": 1616,
+    "formula": {
+     "x": 2014,
+     "y": 1336,
+     "w": 4165,
+     "h": 560,
+     "scale": 0.5171,
+     "sourceW": 8054,
+     "sourceH": 1083
+    }
+   },
+   {
+    "i": 2,
+    "plate": "III",
+    "label": "MAXWELL’S EQUATIONS",
+    "caption": "J. C. MAXWELL  ·  1865",
+    "topic": "electromagnetism",
+    "y0": 2112,
+    "y1": 3104,
+    "centerY": 2608,
+    "formula": {
+     "x": 613,
+     "y": 2373,
+     "w": 6966,
+     "h": 470,
+     "scale": 0.4762,
+     "sourceW": 14629,
+     "sourceH": 987
+    }
+   },
+   {
+    "i": 3,
+    "plate": "IV",
+    "label": "THE LAWS OF THERMODYNAMICS",
+    "caption": "S. CARNOT  ·  1824  ·  R. CLAUSIUS  ·  1865",
+    "topic": "thermodynamics",
+    "y0": 3104,
+    "y1": 4096,
+    "centerY": 3600,
+    "formula": {
+     "x": 522,
+     "y": 3375,
+     "w": 7147,
+     "h": 450,
+     "scale": 0.4918,
+     "sourceW": 14532,
+     "sourceH": 915
+    }
+   },
+   {
+    "i": 4,
+    "plate": "V",
+    "label": "THE NAVIER–STOKES EQUATIONS",
+    "caption": "C. NAVIER  ·  1822  ·  G. STOKES  ·  1845",
+    "topic": "fluid dynamics",
+    "y0": 4096,
+    "y1": 5088,
+    "centerY": 4592,
+    "formula": {
+     "x": 1722,
+     "y": 4352,
+     "w": 4749,
+     "h": 480,
+     "scale": 0.4545,
+     "sourceW": 10447,
+     "sourceH": 1056
+    }
+   },
+   {
+    "i": 5,
+    "plate": "VI",
+    "label": "EULER’S IDENTITY",
+    "caption": "L. EULER  ·  1748",
+    "topic": "pure mathematics",
+    "y0": 5088,
+    "y1": 6080,
+    "centerY": 5584,
+    "formula": {
+     "x": 2786,
+     "y": 5314,
+     "w": 2620,
+     "h": 540,
+     "scale": 1.2736,
+     "sourceW": 2057,
+     "sourceH": 424
+    }
+   },
+   {
+    "i": 6,
+    "plate": "VII",
+    "label": "THE STANDARD MODEL LAGRANGIAN",
+    "caption": "GLASHOW  ·  SALAM  ·  WEINBERG  ·  1967",
+    "topic": "particle physics",
+    "y0": 6080,
+    "y1": 7072,
+    "centerY": 6576,
+    "formula": {
+     "x": 1708,
+     "y": 6271,
+     "w": 4775,
+     "h": 610,
+     "scale": 0.3149,
+     "sourceW": 15161,
+     "sourceH": 1937
+    }
+   },
+   {
+    "i": 7,
+    "plate": "VIII",
+    "label": "THE LAST EQUATION — WHEELER–DEWITT",
+    "caption": "B. S. DEWITT  ·  1967",
+    "topic": "quantum gravity",
+    "y0": 7072,
+    "y1": 8064,
+    "centerY": 7568,
+    "formula": {
+     "x": 2429,
+     "y": 7263,
+     "w": 3334,
+     "h": 610,
+     "scale": 0.2788,
+     "sourceW": 11957,
+     "sourceH": 2188
+    }
+   }
+  ]
+ },
+ "glyphs": {
+  "file": "glyph_atlas_8x8_alpha.png",
+  "width": 2048,
+  "height": 2048,
+  "grid": {
+   "cols": 8,
+   "rows": 8,
+   "cellPx": 256
+  },
+  "encoding": "RGBA PNG, white RGB with straight alpha coverage; 64 cells row-major (i = row*8 + col); each glyph ink is centred in its 256 px cell at the target optical class size.",
+  "coverage": {
+   "meanCoverage": 0.06859,
+   "meanCoverage255": 17.49,
+   "inkFrac_gt8": 0.0744,
+   "inkFrac_gt32": 0.0729,
+   "inkFrac_gt64": 0.0714,
+   "inkFrac_gt128": 0.0688,
+   "peak": 255,
+   "nonzeroBBox": null
+  },
+  "glyphs": [
+   {
+    "i": 0,
+    "id": "alpha",
+    "tex": "\\alpha",
+    "class": "greek",
+    "col": 0,
+    "row": 0,
+    "cell": [
+     0,
+     0,
+     256,
+     256
+    ],
+    "ink": [
+     58,
+     72,
+     140,
+     112
+    ],
+    "center": [
+     128,
+     128
+    ],
+    "uv": [
+     0.0625,
+     0.0625
+    ]
+   },
+   {
+    "i": 1,
+    "id": "beta",
+    "tex": "\\beta",
+    "class": "greek",
+    "col": 1,
+    "row": 0,
+    "cell": [
+     256,
+     0,
+     256,
+     256
+    ],
+    "ink": [
+     341,
+     58,
+     85,
+     140
+    ],
+    "center": [
+     384,
+     128
+    ],
+    "uv": [
+     0.1875,
+     0.0625
+    ]
+   },
+   {
+    "i": 2,
+    "id": "gamma",
+    "tex": "\\gamma",
+    "class": "greek",
+    "col": 2,
+    "row": 0,
+    "cell": [
+     512,
+     0,
+     256,
+     256
+    ],
+    "ink": [
+     583,
+     58,
+     114,
+     140
+    ],
+    "center": [
+     640,
+     128
+    ],
+    "uv": [
+     0.3125,
+     0.0625
+    ]
+   },
+   {
+    "i": 3,
+    "id": "delta",
+    "tex": "\\delta",
+    "class": "greek",
+    "col": 3,
+    "row": 0,
+    "cell": [
+     768,
+     0,
+     256,
+     256
+    ],
+    "ink": [
+     856,
+     58,
+     80,
+     140
+    ],
+    "center": [
+     896,
+     128
+    ],
+    "uv": [
+     0.4375,
+     0.0625
+    ]
+   },
+   {
+    "i": 4,
+    "id": "epsilon",
+    "tex": "\\varepsilon",
+    "class": "greek",
+    "col": 4,
+    "row": 0,
+    "cell": [
+     1024,
+     0,
+     256,
+     256
+    ],
+    "ink": [
+     1092,
+     58,
+     119,
+     140
+    ],
+    "center": [
+     1152,
+     128
+    ],
+    "uv": [
+     0.5625,
+     0.0625
+    ]
+   },
+   {
+    "i": 5,
+    "id": "theta",
+    "tex": "\\theta",
+    "class": "greek",
+    "col": 5,
+    "row": 0,
+    "cell": [
+     1280,
+     0,
+     256,
+     256
+    ],
+    "ink": [
+     1366,
+     58,
+     84,
+     140
+    ],
+    "center": [
+     1408,
+     128
+    ],
+    "uv": [
+     0.6875,
+     0.0625
+    ]
+   },
+   {
+    "i": 6,
+    "id": "kappa",
+    "tex": "\\kappa",
+    "class": "greek",
+    "col": 6,
+    "row": 0,
+    "cell": [
+     1536,
+     0,
+     256,
+     256
+    ],
+    "ink": [
+     1594,
+     65,
+     140,
+     126
+    ],
+    "center": [
+     1664,
+     128
+    ],
+    "uv": [
+     0.8125,
+     0.0625
+    ]
+   },
+   {
+    "i": 7,
+    "id": "lambda",
+    "tex": "\\lambda",
+    "class": "greek",
+    "col": 7,
+    "row": 0,
+    "cell": [
+     1792,
+     0,
+     256,
+     256
+    ],
+    "ink": [
+     1869,
+     58,
+     101,
+     140
+    ],
+    "center": [
+     1920,
+     128
+    ],
+    "uv": [
+     0.9375,
+     0.0625
+    ]
+   },
+   {
+    "i": 8,
+    "id": "mu",
+    "tex": "\\mu",
+    "class": "greek",
+    "col": 0,
+    "row": 1,
+    "cell": [
+     0,
+     256,
+     256,
+     256
+    ],
+    "ink": [
+     68,
+     314,
+     119,
+     140
+    ],
+    "center": [
+     128,
+     384
+    ],
+    "uv": [
+     0.0625,
+     0.1875
+    ]
+   },
+   {
+    "i": 9,
+    "id": "nu",
+    "tex": "\\nu",
+    "class": "greek",
+    "col": 1,
+    "row": 1,
+    "cell": [
+     256,
+     256,
+     256,
+     256
+    ],
+    "ink": [
+     314,
+     319,
+     140,
+     129
+    ],
+    "center": [
+     384,
+     384
+    ],
+    "uv": [
+     0.1875,
+     0.1875
+    ]
+   },
+   {
+    "i": 10,
+    "id": "xi",
+    "tex": "\\xi",
+    "class": "greek",
+    "col": 2,
+    "row": 1,
+    "cell": [
+     512,
+     256,
+     256,
+     256
+    ],
+    "ink": [
+     607,
+     314,
+     65,
+     140
+    ],
+    "center": [
+     640,
+     384
+    ],
+    "uv": [
+     0.3125,
+     0.1875
+    ]
+   },
+   {
+    "i": 11,
+    "id": "pi",
+    "tex": "\\pi",
+    "class": "greek",
+    "col": 3,
+    "row": 1,
+    "cell": [
+     768,
+     256,
+     256,
+     256
+    ],
+    "ink": [
+     826,
+     328,
+     140,
+     112
+    ],
+    "center": [
+     896,
+     384
+    ],
+    "uv": [
+     0.4375,
+     0.1875
+    ]
+   },
+   {
+    "i": 12,
+    "id": "rho",
+    "tex": "\\rho",
+    "class": "greek",
+    "col": 4,
+    "row": 1,
+    "cell": [
+     1024,
+     256,
+     256,
+     256
+    ],
+    "ink": [
+     1100,
+     314,
+     104,
+     140
+    ],
+    "center": [
+     1152,
+     384
+    ],
+    "uv": [
+     0.5625,
+     0.1875
+    ]
+   },
+   {
+    "i": 13,
+    "id": "sigma",
+    "tex": "\\sigma",
+    "class": "greek",
+    "col": 5,
+    "row": 1,
+    "cell": [
+     1280,
+     256,
+     256,
+     256
+    ],
+    "ink": [
+     1338,
+     326,
+     140,
+     115
+    ],
+    "center": [
+     1408,
+     384
+    ],
+    "uv": [
+     0.6875,
+     0.1875
+    ]
+   },
+   {
+    "i": 14,
+    "id": "tau",
+    "tex": "\\tau",
+    "class": "greek",
+    "col": 6,
+    "row": 1,
+    "cell": [
+     1536,
+     256,
+     256,
+     256
+    ],
+    "ink": [
+     1594,
+     321,
+     140,
+     125
+    ],
+    "center": [
+     1664,
+     384
+    ],
+    "uv": [
+     0.8125,
+     0.1875
+    ]
+   },
+   {
+    "i": 15,
+    "id": "phi",
+    "tex": "\\phi",
+    "class": "greek",
+    "col": 7,
+    "row": 1,
+    "cell": [
+     1792,
+     256,
+     256,
+     256
+    ],
+    "ink": [
+     1878,
+     314,
+     84,
+     140
+    ],
+    "center": [
+     1920,
+     384
+    ],
+    "uv": [
+     0.9375,
+     0.1875
+    ]
+   },
+   {
+    "i": 16,
+    "id": "chi",
+    "tex": "\\chi",
+    "class": "greek",
+    "col": 0,
+    "row": 2,
+    "cell": [
+     0,
+     512,
+     256,
+     256
+    ],
+    "ink": [
+     65,
+     570,
+     125,
+     140
+    ],
+    "center": [
+     128,
+     640
+    ],
+    "uv": [
+     0.0625,
+     0.3125
+    ]
+   },
+   {
+    "i": 17,
+    "id": "psi",
+    "tex": "\\psi",
+    "class": "greek",
+    "col": 1,
+    "row": 2,
+    "cell": [
+     256,
+     512,
+     256,
+     256
+    ],
+    "ink": [
+     336,
+     570,
+     96,
+     140
+    ],
+    "center": [
+     384,
+     640
+    ],
+    "uv": [
+     0.1875,
+     0.3125
+    ]
+   },
+   {
+    "i": 18,
+    "id": "omega",
+    "tex": "\\omega",
+    "class": "greek",
+    "col": 2,
+    "row": 2,
+    "cell": [
+     512,
+     512,
+     256,
+     256
+    ],
+    "ink": [
+     570,
+     586,
+     140,
+     108
+    ],
+    "center": [
+     640,
+     640
+    ],
+    "uv": [
+     0.3125,
+     0.3125
+    ]
+   },
+   {
+    "i": 19,
+    "id": "Gamma",
+    "tex": "\\Gamma",
+    "class": "greek",
+    "col": 3,
+    "row": 2,
+    "cell": [
+     768,
+     512,
+     256,
+     256
+    ],
+    "ink": [
+     838,
+     570,
+     115,
+     140
+    ],
+    "center": [
+     896,
+     640
+    ],
+    "uv": [
+     0.4375,
+     0.3125
+    ]
+   },
+   {
+    "i": 20,
+    "id": "Delta",
+    "tex": "\\Delta",
+    "class": "greek",
+    "col": 4,
+    "row": 2,
+    "cell": [
+     1024,
+     512,
+     256,
+     256
+    ],
+    "ink": [
+     1082,
+     572,
+     140,
+     135
+    ],
+    "center": [
+     1152,
+     640
+    ],
+    "uv": [
+     0.5625,
+     0.3125
+    ]
+   },
+   {
+    "i": 21,
+    "id": "Lambda",
+    "tex": "\\Lambda",
+    "class": "greek",
+    "col": 5,
+    "row": 2,
+    "cell": [
+     1280,
+     512,
+     256,
+     256
+    ],
+    "ink": [
+     1346,
+     570,
+     123,
+     140
+    ],
+    "center": [
+     1408,
+     640
+    ],
+    "uv": [
+     0.6875,
+     0.3125
+    ]
+   },
+   {
+    "i": 22,
+    "id": "Sigma",
+    "tex": "\\Sigma",
+    "class": "greek",
+    "col": 6,
+    "row": 2,
+    "cell": [
+     1536,
+     512,
+     256,
+     256
+    ],
+    "ink": [
+     1601,
+     570,
+     125,
+     140
+    ],
+    "center": [
+     1664,
+     640
+    ],
+    "uv": [
+     0.8125,
+     0.3125
+    ]
+   },
+   {
+    "i": 23,
+    "id": "Phi",
+    "tex": "\\Phi",
+    "class": "greek",
+    "col": 7,
+    "row": 2,
+    "cell": [
+     1792,
+     512,
+     256,
+     256
+    ],
+    "ink": [
+     1857,
+     570,
+     125,
+     140
+    ],
+    "center": [
+     1920,
+     640
+    ],
+    "uv": [
+     0.9375,
+     0.3125
+    ]
+   },
+   {
+    "i": 24,
+    "id": "Psi",
+    "tex": "\\Psi",
+    "class": "greek",
+    "col": 0,
+    "row": 3,
+    "cell": [
+     0,
+     768,
+     256,
+     256
+    ],
+    "ink": [
+     59,
+     826,
+     137,
+     140
+    ],
+    "center": [
+     128,
+     896
+    ],
+    "uv": [
+     0.0625,
+     0.4375
+    ]
+   },
+   {
+    "i": 25,
+    "id": "Omega",
+    "tex": "\\Omega",
+    "class": "greek",
+    "col": 1,
+    "row": 3,
+    "cell": [
+     256,
+     768,
+     256,
+     256
+    ],
+    "ink": [
+     321,
+     826,
+     126,
+     140
+    ],
+    "center": [
+     384,
+     896
+    ],
+    "uv": [
+     0.1875,
+     0.4375
+    ]
+   },
+   {
+    "i": 26,
+    "id": "partial",
+    "tex": "\\partial",
+    "class": "big",
+    "col": 2,
+    "row": 3,
+    "cell": [
+     512,
+     768,
+     256,
+     256
+    ],
+    "ink": [
+     577,
+     808,
+     126,
+     176
+    ],
+    "center": [
+     640,
+     896
+    ],
+    "uv": [
+     0.3125,
+     0.4375
+    ]
+   },
+   {
+    "i": 27,
+    "id": "nabla",
+    "tex": "\\nabla",
+    "class": "big",
+    "col": 3,
+    "row": 3,
+    "cell": [
+     768,
+     768,
+     256,
+     256
+    ],
+    "ink": [
+     808,
+     811,
+     176,
+     170
+    ],
+    "center": [
+     896,
+     896
+    ],
+    "uv": [
+     0.4375,
+     0.4375
+    ]
+   },
+   {
+    "i": 28,
+    "id": "integral",
+    "tex": "\\int",
+    "class": "big",
+    "col": 4,
+    "row": 3,
+    "cell": [
+     1024,
+     768,
+     256,
+     256
+    ],
+    "ink": [
+     1116,
+     808,
+     71,
+     176
+    ],
+    "center": [
+     1152,
+     896
+    ],
+    "uv": [
+     0.5625,
+     0.4375
+    ]
+   },
+   {
+    "i": 29,
+    "id": "contour",
+    "tex": "\\oint",
+    "class": "big",
+    "col": 5,
+    "row": 3,
+    "cell": [
+     1280,
+     768,
+     256,
+     256
+    ],
+    "ink": [
+     1372,
+     808,
+     71,
+     176
+    ],
+    "center": [
+     1408,
+     896
+    ],
+    "uv": [
+     0.6875,
+     0.4375
+    ]
+   },
+   {
+    "i": 30,
+    "id": "sum",
+    "tex": "\\sum",
+    "class": "big",
+    "col": 6,
+    "row": 3,
+    "cell": [
+     1536,
+     768,
+     256,
+     256
+    ],
+    "ink": [
+     1580,
+     808,
+     168,
+     176
+    ],
+    "center": [
+     1664,
+     896
+    ],
+    "uv": [
+     0.8125,
+     0.4375
+    ]
+   },
+   {
+    "i": 31,
+    "id": "product",
+    "tex": "\\prod",
+    "class": "big",
+    "col": 7,
+    "row": 3,
+    "cell": [
+     1792,
+     768,
+     256,
+     256
+    ],
+    "ink": [
+     1846,
+     808,
+     147,
+     176
+    ],
+    "center": [
+     1920,
+     896
+    ],
+    "uv": [
+     0.9375,
+     0.4375
+    ]
+   },
+   {
+    "i": 32,
+    "id": "infinity",
+    "tex": "\\infty",
+    "class": "big",
+    "col": 0,
+    "row": 4,
+    "cell": [
+     0,
+     1024,
+     256,
+     256
+    ],
+    "ink": [
+     40,
+     1107,
+     176,
+     90
+    ],
+    "center": [
+     128,
+     1152
+    ],
+    "uv": [
+     0.0625,
+     0.5625
+    ]
+   },
+   {
+    "i": 33,
+    "id": "hbar",
+    "tex": "\\hbar",
+    "class": "big",
+    "col": 1,
+    "row": 4,
+    "cell": [
+     256,
+     1024,
+     256,
+     256
+    ],
+    "ink": [
+     319,
+     1064,
+     130,
+     176
+    ],
+    "center": [
+     384,
+     1152
+    ],
+    "uv": [
+     0.1875,
+     0.5625
+    ]
+   },
+   {
+    "i": 34,
+    "id": "equals",
+    "tex": "=",
+    "class": "op",
+    "col": 2,
+    "row": 4,
+    "cell": [
+     512,
+     1024,
+     256,
+     256
+    ],
+    "ink": [
+     578,
+     1130,
+     124,
+     44
+    ],
+    "center": [
+     640,
+     1152
+    ],
+    "uv": [
+     0.3125,
+     0.5625
+    ]
+   },
+   {
+    "i": 35,
+    "id": "plus",
+    "tex": "+",
+    "class": "op",
+    "col": 3,
+    "row": 4,
+    "cell": [
+     768,
+     1024,
+     256,
+     256
+    ],
+    "ink": [
+     834,
+     1090,
+     124,
+     124
+    ],
+    "center": [
+     896,
+     1152
+    ],
+    "uv": [
+     0.4375,
+     0.5625
+    ]
+   },
+   {
+    "i": 36,
+    "id": "minus",
+    "tex": "-",
+    "class": "op",
+    "col": 4,
+    "row": 4,
+    "cell": [
+     1024,
+     1024,
+     256,
+     256
+    ],
+    "ink": [
+     1090,
+     1147,
+     124,
+     9
+    ],
+    "center": [
+     1152,
+     1152
+    ],
+    "uv": [
+     0.5625,
+     0.5625
+    ]
+   },
+   {
+    "i": 37,
+    "id": "times",
+    "tex": "\\times",
+    "class": "op",
+    "col": 5,
+    "row": 4,
+    "cell": [
+     1280,
+     1024,
+     256,
+     256
+    ],
+    "ink": [
+     1346,
+     1090,
+     124,
+     123
+    ],
+    "center": [
+     1408,
+     1152
+    ],
+    "uv": [
+     0.6875,
+     0.5625
+    ]
+   },
+   {
+    "i": 38,
+    "id": "approx",
+    "tex": "\\approx",
+    "class": "op",
+    "col": 6,
+    "row": 4,
+    "cell": [
+     1536,
+     1024,
+     256,
+     256
+    ],
+    "ink": [
+     1602,
+     1112,
+     124,
+     80
+    ],
+    "center": [
+     1664,
+     1152
+    ],
+    "uv": [
+     0.8125,
+     0.5625
+    ]
+   },
+   {
+    "i": 39,
+    "id": "leq",
+    "tex": "\\leq",
+    "class": "op",
+    "col": 7,
+    "row": 4,
+    "cell": [
+     1792,
+     1024,
+     256,
+     256
+    ],
+    "ink": [
+     1871,
+     1090,
+     98,
+     124
+    ],
+    "center": [
+     1920,
+     1152
+    ],
+    "uv": [
+     0.9375,
+     0.5625
+    ]
+   },
+   {
+    "i": 40,
+    "id": "arrow",
+    "tex": "\\rightarrow",
+    "class": "op",
+    "col": 0,
+    "row": 5,
+    "cell": [
+     0,
+     1280,
+     256,
+     256
+    ],
+    "ink": [
+     66,
+     1371,
+     124,
+     73
+    ],
+    "center": [
+     128,
+     1408
+    ],
+    "uv": [
+     0.0625,
+     0.6875
+    ]
+   },
+   {
+    "i": 41,
+    "id": "tensor",
+    "tex": "\\otimes",
+    "class": "op",
+    "col": 1,
+    "row": 5,
+    "cell": [
+     256,
+     1280,
+     256,
+     256
+    ],
+    "ink": [
+     322,
+     1346,
+     124,
+     124
+    ],
+    "center": [
+     384,
+     1408
+    ],
+    "uv": [
+     0.1875,
+     0.6875
+    ]
+   },
+   {
+    "i": 42,
+    "id": "oplus",
+    "tex": "\\oplus",
+    "class": "op",
+    "col": 2,
+    "row": 5,
+    "cell": [
+     512,
+     1280,
+     256,
+     256
+    ],
+    "ink": [
+     578,
+     1346,
+     124,
+     124
+    ],
+    "center": [
+     640,
+     1408
+    ],
+    "uv": [
+     0.3125,
+     0.6875
+    ]
+   },
+   {
+    "i": 43,
+    "id": "in",
+    "tex": "\\in",
+    "class": "op",
+    "col": 3,
+    "row": 5,
+    "cell": [
+     768,
+     1280,
+     256,
+     256
+    ],
+    "ink": [
+     843,
+     1346,
+     106,
+     124
+    ],
+    "center": [
+     896,
+     1408
+    ],
+    "uv": [
+     0.4375,
+     0.6875
+    ]
+   },
+   {
+    "i": 44,
+    "id": "pm",
+    "tex": "\\pm",
+    "class": "op",
+    "col": 4,
+    "row": 5,
+    "cell": [
+     1024,
+     1280,
+     256,
+     256
+    ],
+    "ink": [
+     1090,
+     1346,
+     124,
+     124
+    ],
+    "center": [
+     1152,
+     1408
+    ],
+    "uv": [
+     0.5625,
+     0.6875
+    ]
+   },
+   {
+    "i": 45,
+    "id": "E",
+    "tex": "E",
+    "class": "latin",
+    "col": 5,
+    "row": 5,
+    "cell": [
+     1280,
+     1280,
+     256,
+     256
+    ],
+    "ink": [
+     1341,
+     1346,
+     134,
+     124
+    ],
+    "center": [
+     1408,
+     1408
+    ],
+    "uv": [
+     0.6875,
+     0.6875
+    ]
+   },
+   {
+    "i": 46,
+    "id": "m",
+    "tex": "m",
+    "class": "latin",
+    "col": 6,
+    "row": 5,
+    "cell": [
+     1536,
+     1280,
+     256,
+     256
+    ],
+    "ink": [
+     1597,
+     1372,
+     134,
+     72
+    ],
+    "center": [
+     1664,
+     1408
+    ],
+    "uv": [
+     0.8125,
+     0.6875
+    ]
+   },
+   {
+    "i": 47,
+    "id": "c",
+    "tex": "c",
+    "class": "latin",
+    "col": 7,
+    "row": 5,
+    "cell": [
+     1792,
+     1280,
+     256,
+     256
+    ],
+    "ink": [
+     1861,
+     1341,
+     118,
+     134
+    ],
+    "center": [
+     1920,
+     1408
+    ],
+    "uv": [
+     0.9375,
+     0.6875
+    ]
+   },
+   {
+    "i": 48,
+    "id": "g",
+    "tex": "g",
+    "class": "latin",
+    "col": 0,
+    "row": 6,
+    "cell": [
+     0,
+     1536,
+     256,
+     256
+    ],
+    "ink": [
+     79,
+     1597,
+     98,
+     134
+    ],
+    "center": [
+     128,
+     1664
+    ],
+    "uv": [
+     0.0625,
+     0.8125
+    ]
+   },
+   {
+    "i": 49,
+    "id": "R",
+    "tex": "R",
+    "class": "latin",
+    "col": 1,
+    "row": 6,
+    "cell": [
+     256,
+     1536,
+     256,
+     256
+    ],
+    "ink": [
+     317,
+     1598,
+     134,
+     131
+    ],
+    "center": [
+     384,
+     1664
+    ],
+    "uv": [
+     0.1875,
+     0.8125
+    ]
+   },
+   {
+    "i": 50,
+    "id": "S",
+    "tex": "S",
+    "class": "latin",
+    "col": 2,
+    "row": 6,
+    "cell": [
+     512,
+     1536,
+     256,
+     256
+    ],
+    "ink": [
+     585,
+     1597,
+     109,
+     134
+    ],
+    "center": [
+     640,
+     1664
+    ],
+    "uv": [
+     0.3125,
+     0.8125
+    ]
+   },
+   {
+    "i": 51,
+    "id": "T",
+    "tex": "T",
+    "class": "latin",
+    "col": 3,
+    "row": 6,
+    "cell": [
+     768,
+     1536,
+     256,
+     256
+    ],
+    "ink": [
+     829,
+     1597,
+     134,
+     133
+    ],
+    "center": [
+     896,
+     1664
+    ],
+    "uv": [
+     0.4375,
+     0.8125
+    ]
+   },
+   {
+    "i": 52,
+    "id": "x",
+    "tex": "x",
+    "class": "latin",
+    "col": 4,
+    "row": 6,
+    "cell": [
+     1024,
+     1536,
+     256,
+     256
+    ],
+    "ink": [
+     1085,
+     1601,
+     134,
+     125
+    ],
+    "center": [
+     1152,
+     1664
+    ],
+    "uv": [
+     0.5625,
+     0.8125
+    ]
+   },
+   {
+    "i": 53,
+    "id": "t",
+    "tex": "t",
+    "class": "latin",
+    "col": 5,
+    "row": 6,
+    "cell": [
+     1280,
+     1536,
+     256,
+     256
+    ],
+    "ink": [
+     1375,
+     1597,
+     66,
+     134
+    ],
+    "center": [
+     1408,
+     1664
+    ],
+    "uv": [
+     0.6875,
+     0.8125
+    ]
+   },
+   {
+    "i": 54,
+    "id": "digit0",
+    "tex": "0",
+    "class": "digit",
+    "col": 6,
+    "row": 6,
+    "cell": [
+     1536,
+     1536,
+     256,
+     256
+    ],
+    "ink": [
+     1622,
+     1596,
+     83,
+     136
+    ],
+    "center": [
+     1664,
+     1664
+    ],
+    "uv": [
+     0.8125,
+     0.8125
+    ]
+   },
+   {
+    "i": 55,
+    "id": "digit1",
+    "tex": "1",
+    "class": "digit",
+    "col": 7,
+    "row": 6,
+    "cell": [
+     1792,
+     1536,
+     256,
+     256
+    ],
+    "ink": [
+     1884,
+     1596,
+     71,
+     136
+    ],
+    "center": [
+     1920,
+     1664
+    ],
+    "uv": [
+     0.9375,
+     0.8125
+    ]
+   },
+   {
+    "i": 56,
+    "id": "digit2",
+    "tex": "2",
+    "class": "digit",
+    "col": 0,
+    "row": 7,
+    "cell": [
+     0,
+     1792,
+     256,
+     256
+    ],
+    "ink": [
+     87,
+     1852,
+     82,
+     136
+    ],
+    "center": [
+     128,
+     1920
+    ],
+    "uv": [
+     0.0625,
+     0.9375
+    ]
+   },
+   {
+    "i": 57,
+    "id": "digit3",
+    "tex": "3",
+    "class": "digit",
+    "col": 1,
+    "row": 7,
+    "cell": [
+     256,
+     1792,
+     256,
+     256
+    ],
+    "ink": [
+     343,
+     1852,
+     82,
+     136
+    ],
+    "center": [
+     384,
+     1920
+    ],
+    "uv": [
+     0.1875,
+     0.9375
+    ]
+   },
+   {
+    "i": 58,
+    "id": "digit4",
+    "tex": "4",
+    "class": "digit",
+    "col": 2,
+    "row": 7,
+    "cell": [
+     512,
+     1792,
+     256,
+     256
+    ],
+    "ink": [
+     595,
+     1852,
+     90,
+     136
+    ],
+    "center": [
+     640,
+     1920
+    ],
+    "uv": [
+     0.3125,
+     0.9375
+    ]
+   },
+   {
+    "i": 59,
+    "id": "digit5",
+    "tex": "5",
+    "class": "digit",
+    "col": 3,
+    "row": 7,
+    "cell": [
+     768,
+     1792,
+     256,
+     256
+    ],
+    "ink": [
+     856,
+     1852,
+     79,
+     136
+    ],
+    "center": [
+     896,
+     1920
+    ],
+    "uv": [
+     0.4375,
+     0.9375
+    ]
+   },
+   {
+    "i": 60,
+    "id": "digit6",
+    "tex": "6",
+    "class": "digit",
+    "col": 4,
+    "row": 7,
+    "cell": [
+     1024,
+     1792,
+     256,
+     256
+    ],
+    "ink": [
+     1111,
+     1852,
+     82,
+     136
+    ],
+    "center": [
+     1152,
+     1920
+    ],
+    "uv": [
+     0.5625,
+     0.9375
+    ]
+   },
+   {
+    "i": 61,
+    "id": "digit7",
+    "tex": "7",
+    "class": "digit",
+    "col": 5,
+    "row": 7,
+    "cell": [
+     1280,
+     1792,
+     256,
+     256
+    ],
+    "ink": [
+     1366,
+     1852,
+     84,
+     136
+    ],
+    "center": [
+     1408,
+     1920
+    ],
+    "uv": [
+     0.6875,
+     0.9375
+    ]
+   },
+   {
+    "i": 62,
+    "id": "digit8",
+    "tex": "8",
+    "class": "digit",
+    "col": 6,
+    "row": 7,
+    "cell": [
+     1536,
+     1792,
+     256,
+     256
+    ],
+    "ink": [
+     1623,
+     1852,
+     82,
+     136
+    ],
+    "center": [
+     1664,
+     1920
+    ],
+    "uv": [
+     0.8125,
+     0.9375
+    ]
+   },
+   {
+    "i": 63,
+    "id": "digit9",
+    "tex": "9",
+    "class": "digit",
+    "col": 7,
+    "row": 7,
+    "cell": [
+     1792,
+     1792,
+     256,
+     256
+    ],
+    "ink": [
+     1879,
+     1852,
+     82,
+     136
+    ],
+    "center": [
+     1920,
+     1920
+    ],
+    "uv": [
+     0.9375,
+     0.9375
+    ]
+   }
+  ]
+ },
+ "titles": {
+  "status": "final — approved by art director, refined spacing (v2: rule moved below Q tail)",
+  "encoding": "RGBA PNG, RGB = 255,255,255, straight (non-premultiplied) alpha coverage; tint in shader/comp",
+  "typefaces": {
+   "main": "Cinzel variable (wght 540), OFL — assets/atlas/fonts/Cinzel-Variable.ttf",
+   "tagline_prologue": "Cormorant Garamond variable (wght 540), OFL — assets/atlas/fonts/CormorantGaramond-Variable.ttf"
+  },
+  "final_4k_layout": {
+   "canvas": [
+    3840,
+    2160
+   ],
+   "reference_frame": "THE LAST EQUATION — 15 s film, 4K (3840x2160), 30 fps",
+   "mainTop": {
+    "text": "THE LAST",
+    "font": "Cinzel",
+    "weight": 540,
+    "capHeightPx": 58,
+    "trackingEm": 0.58,
+    "baselineY": 1708,
+    "capTopY": 1650,
+    "centerX": 1920,
+    "targetInkW": 780,
+    "inkBBox": [
+     1554,
+     1649,
+     2286,
+     1711
+    ],
+    "inkW": 732,
+    "inkH": 62,
+    "xCenter": 1920.0,
+    "note": ""
+   },
+   "mainBottom": {
+    "text": "EQUATION",
+    "font": "Cinzel",
+    "weight": 540,
+    "capHeightPx": 162,
+    "trackingEm": 0.2,
+    "baselineY": 1900,
+    "capTopY": 1738,
+    "centerX": 1920,
+    "targetInkW": "1620–1720",
+    "qTailBottomY": 1960,
+    "inkBBox": [
+     1140,
+     1736,
+     2699,
+     1960
+    ],
+    "inkW": 1559,
+    "inkH": 224,
+    "xCenter": 1919.5,
+    "note": "Cinzel Q tail descends below baseline; keep clear below y≈1960"
+   },
+   "rule": {
+    "width": 211,
+    "thicknessPx": 2,
+    "yCenter": 1984,
+    "x": 1814,
+    "alpha": 0.47,
+    "suggestedTint": "#c9a25e",
+    "inkBBox": [
+     1816,
+     1983,
+     2023,
+     1987
+    ]
+   },
+   "tagline": {
+    "text": "WHERE EVERY LAW FALLS SILENT",
+    "font": "Cormorant Garamond",
+    "weight": 540,
+    "capHeightPx": 30,
+    "trackingEm": 0.42,
+    "baselineY": 2048,
+    "capTopY": 2018,
+    "centerX": 1920,
+    "suggestedTint": "#dac9ae",
+    "inkBBox": [
+     1258,
+     2016,
+     2582,
+     2050
+    ],
+    "inkW": 1324,
+    "inkH": 34,
+    "xCenter": 1920.0,
+    "note": ""
+   },
+   "prologue": {
+    "text": "EVERY LAW IS A PROMISE TO THE DARK.",
+    "font": "Cormorant Garamond",
+    "weight": 540,
+    "capHeightPx": 18,
+    "trackingEm": 0.34,
+    "baselineY": 1955,
+    "capTopY": 1937,
+    "leftInkX": 238,
+    "leftInkXFrac": 0.06198,
+    "suggestedTint": "warm ivory ~72%",
+    "timing": "in 0.85→1.25 s · out 2.05→2.45 s (opening micro-line; not on the end card)",
+    "inkBBox": [
+     238,
+     1936,
+     1153,
+     1957
+    ],
+    "inkW": 915,
+    "inkH": 21,
+    "xCenter": 695.5,
+    "note": ""
+   },
+   "endcardBlock": {
+    "capTopY": 1650,
+    "blockBottomY": 2050,
+    "blockYFrac": [
+     0.7639,
+     0.9491
+    ]
+   },
+   "timings": {
+    "prologue": "in 0.85→1.25, hold →2.05, out →2.45",
+    "title": "in 13.14→13.68 (bloom peak 13.30), hold →14.68, out →14.68→14.96",
+    "tagline": "in 13.36→13.82, hold →14.62, out →14.62→14.92",
+    "masterFade": "14.70→15.00"
+   },
+   "composition": "title_endcard_4k_alpha.png = main stacked + hairline + tagline, already placed at the values above (3840×2160; alpha-composite 1:1, no further positioning). Add title_prologue_4k_alpha.png only for the opening (0.85–2.45 s)."
+  },
+  "assets": {
+   "title_main_stacked_4k_alpha.png": {
+    "use": "3840×2160 placed overlay: THE LAST + EQUATION only",
+    "canvas": [
+     3840,
+     2160
+    ]
+   },
+   "title_tagline_4k_alpha.png": {
+    "use": "3840×2160 placed overlay: tagline only",
+    "canvas": [
+     3840,
+     2160
+    ]
+   },
+   "title_rule_4k_alpha.png": {
+    "use": "3840×2160 placed overlay: hairline only",
+    "canvas": [
+     3840,
+     2160
+    ]
+   },
+   "title_prologue_4k_alpha.png": {
+    "use": "3840×2160 placed overlay: opening micro-line, bottom-left at x=238 / baseline 1955",
+    "canvas": [
+     3840,
+     2160
+    ]
+   },
+   "title_endcard_4k_alpha.png": {
+    "use": "3840×2160 placed overlay: main + hairline + tagline (the end card)",
+    "canvas": [
+     3840,
+     2160
+    ]
+   },
+   "title_endcard_gold_4k.png": {
+    "use": "optional pre-gilded 3840×2160 end card (RGB gold gradient + straight alpha; white-ink overlays remain the primary assets)",
+    "canvas": [
+     3840,
+     2160
+    ]
+   },
+   "title_main_alpha.png": {
+    "use": "tight stacked main (THE LAST / EQUATION), transparent padding 30 px",
+    "w": 1619,
+    "h": 372,
+    "inkBBoxInAsset": [
+     30,
+     30,
+     1589,
+     342
+    ],
+    "baselineTopLineFromTop": 90,
+    "baselineBottomLineFromTop": 282
+   },
+   "title_main_single_alpha.png": {
+    "use": "alternate single-line 'THE LAST EQUATION' (Cinzel 540, cap 116 px, tracking 0.195em)",
+    "w": 2239,
+    "h": 162,
+    "capHeightPx": 116,
+    "baselineFromTop": 116
+   },
+   "title_tagline_alpha.png": {
+    "use": "tight tagline line (cap 30 px)",
+    "w": 1324,
+    "h": 34,
+    "capHeightPx": 30,
+    "baselineFromTop": 30
+   },
+   "title_prologue_alpha.png": {
+    "use": "tight prologue line (cap 18 px)",
+    "w": 915,
+    "h": 21,
+    "capHeightPx": 18,
+    "baselineFromTop": 18
+   },
+   "title_prologue_italic_alpha.png": {
+    "use": "optional italic sentence-case variant of the prologue (Cormorant Italic 440)",
+    "w": 354,
+    "h": 28
+   },
+   "title_rule_alpha.png": {
+    "use": "tight hairline 211×9 (core 2 px, alpha 0.47, tapered ends)"
+   },
+   "title_lockup_alpha.png": {
+    "use": "tight end-card lockup (main + hairline + tagline), cropped from the 4K composition, 26 px transparent pad",
+    "w": 1611,
+    "h": 453,
+    "cropFrom4k": [
+     1114,
+     1623,
+     2725,
+     2076
+    ],
+    "baselineTopLineFromTop": 85,
+    "baselineBottomLineFromTop": 277,
+    "taglineBaselineFromTop": 425
+   },
+   "title_lockup_gold_preview.png": {
+    "use": "convenience gold RGB + alpha version of title_lockup_alpha.png (white tint not baked)"
+   }
+  },
+  "checks": {
+   "mainTop": [
+    1554,
+    1649,
+    2286,
+    1711
+   ],
+   "mainBottom": [
+    1140,
+    1736,
+    2699,
+    1960
+   ],
+   "tagline": [
+    1258,
+    2016,
+    2582,
+    2050
+   ],
+   "prologue": [
+    238,
+    1936,
+    1153,
+    1957
+   ],
+   "rule": [
+    1816,
+    1983,
+    2023,
+    1987
+   ],
+   "endcard": [
+    1140,
+    1649,
+    2699,
+    2050
+   ],
+   "mainBottomQDescenderPx": 60,
+   "ruleClearOfQByPx": 24,
+   "taglineCapTopClearOfQTailByPx": 58,
+   "prologueLeftInkX": 238,
+   "prologueLeftInkXTarget": 238
+  },
+  "files": [
+   "title_main_stacked_4k_alpha.png",
+   "title_tagline_4k_alpha.png",
+   "title_rule_4k_alpha.png",
+   "title_prologue_4k_alpha.png",
+   "title_endcard_4k_alpha.png",
+   "title_endcard_gold_4k.png",
+   "title_main_alpha.png",
+   "title_main_single_alpha.png",
+   "title_tagline_alpha.png",
+   "title_prologue_alpha.png",
+   "title_prologue_italic_alpha.png",
+   "title_rule_alpha.png",
+   "title_lockup_alpha.png",
+   "title_lockup_gold_preview.png"
+  ],
+  "assetInfo": {
+   "title_main_stacked_4k_alpha.png": {
+    "w": 3840,
+    "h": 2160
+   },
+   "title_endcard_4k_alpha.png": {
+    "w": 3840,
+    "h": 2160
+   }
+  }
+ },
+ "fonts": [
+  {
+   "family": "Cinzel",
+   "file": "fonts/Cinzel-Variable.ttf",
+   "license": "OFL 1.1",
+   "licenseFile": "fonts/Cinzel-OFL.txt",
+   "use": "title lockup, plate rubrics, section rubrics, visible labels"
+  },
+  {
+   "family": "Cinzel Decorative",
+   "file": "fonts/CinzelDecorative-Regular.ttf",
+   "license": "OFL 1.1",
+   "licenseFile": "fonts/CinzelDecorative-OFL.txt",
+   "use": "downloaded OFL display alternative (not used in final composition)"
+  },
+  {
+   "family": "Cormorant Garamond",
+   "file": "fonts/CormorantGaramond-Variable.ttf",
+   "license": "OFL 1.1",
+   "licenseFile": "fonts/CormorantGaramond-OFL.txt",
+   "use": "tagline, prologue micro-line, caption/preview copy"
+  },
+  {
+   "family": "Cormorant Garamond Italic",
+   "file": "fonts/CormorantGaramond-Italic-Variable.ttf",
+   "license": "OFL 1.1",
+   "licenseFile": "fonts/CormorantGaramond-OFL.txt",
+   "use": "optional italic prologue variant"
+  },
+  {
+   "family": "Italiana",
+   "file": "fonts/Italiana-Regular.ttf",
+   "license": "OFL 1.1",
+   "licenseFile": "fonts/Italiana-OFL.txt",
+   "use": "downloaded OFL display alternative (not used in final composition)"
+  }
+ ],
+ "mathJax": {
+  "version": "3.2.2",
+  "component": "es5/tex-svg-full.js",
+  "license": "Apache-2.0",
+  "localPath": "labs/codex/vendor/tex-svg-full.js",
+  "offline": true
+ },
+ "files": {
+  "formula_atlas_rg8.png": {
+   "bytes": 6188088,
+   "sha256": "c8aca9afc01bfdb9236afb66fc3cfffff02d4d4b2d5b8a46fc590ffd1c402c5c"
+  },
+  "formula_atlas_rg8.raw": {
+   "bytes": 134217728,
+   "sha256": "e45fc0985608f823959d3c00896025bb4dc3f948071e03b5a8a118920de424ef"
+  },
+  "glyph_atlas_8x8_alpha.png": {
+   "bytes": 294053,
+   "sha256": "eb9a3618707ceee5d038c7a82fd40fe350bdff8dbe33511f821223eab96d15d2"
+  },
+  "title_main_stacked_4k_alpha.png": {
+   "bytes": 76196,
+   "sha256": "8eff0829e214511ece908bc1d60a5a6ae1afa40e908be0d51657da58cf565076"
+  },
+  "title_tagline_4k_alpha.png": {
+   "bytes": 54140,
+   "sha256": "d7eacb8213a6424a625d826326ab4a506c8ad6e3259bcbd74a61cac34c5a732b"
+  },
+  "title_rule_4k_alpha.png": {
+   "bytes": 36341,
+   "sha256": "3a0b26268fa1100c45ef8d775ec6b262390ffc42bf28de17f598fb776510d3b3"
+  },
+  "title_prologue_4k_alpha.png": {
+   "bytes": 48601,
+   "sha256": "4baeeecd287f93a95653375d061782940fe8fd837d94207ccce2d28f48e5be0f"
+  },
+  "title_endcard_4k_alpha.png": {
+   "bytes": 93771,
+   "sha256": "c3f79a5976196692bd79719c7428e9ee4e8b1b00d474c7a783e10f7aa125a0fc"
+  },
+  "title_endcard_gold_4k.png": {
+   "bytes": 95616,
+   "sha256": "ad69511840d8e0991530c53cf0caa3b8fcdb8b252cfae768b3d2e4d0f8fa9993"
+  },
+  "title_main_alpha.png": {
+   "bytes": 40577,
+   "sha256": "0ff79ded8b6261bc0b036d787a1bc402703df3420ebd68c25cb4bfe1794f5c17"
+  },
+  "title_main_single_alpha.png": {
+   "bytes": 38703,
+   "sha256": "cd38496be78e7d823984bd84dc62f28e65d051ad07c2111325d3c8c8548d7160"
+  },
+  "title_tagline_alpha.png": {
+   "bytes": 15623,
+   "sha256": "b437964fbb2ef5dd5d48b590ac2af8924a60be12a7f10f428f2bf14eac837909"
+  },
+  "title_prologue_alpha.png": {
+   "bytes": 10615,
+   "sha256": "b5218c697c28c877bb54e8e1f400f2c972019c1fca622e2c53a2f02e8b9c9df1"
+  },
+  "title_prologue_italic_alpha.png": {
+   "bytes": 6393,
+   "sha256": "fb1d996a74c234bc08296aa54e6aa6ddb4c7f238c21f6de9402071fa7f35873c"
+  },
+  "title_rule_alpha.png": {
+   "bytes": 210,
+   "sha256": "cd2d42760bfa790e0796877bb563830d65867fa908eda404fba83f83bee939a7"
+  },
+  "title_lockup_alpha.png": {
+   "bytes": 57804,
+   "sha256": "33f090a7fcdc972c53e290dd799dd5e2c1bad4568d1322be315519fab00e915f"
+  },
+  "title_lockup_gold_preview.png": {
+   "bytes": 57804,
+   "sha256": "33f090a7fcdc972c53e290dd799dd5e2c1bad4568d1322be315519fab00e915f"
+  }
+ },
+ "previews": [
+  {
+   "file": "01_atlas_contact_sheet.jpg",
+   "title": "Atlas contact sheet",
+   "description": "Gilded full atlas + R/G channel thumbnails, coverage and seam metrics",
+   "width": 2000,
+   "height": 1400
+  },
+  {
+   "file": "02_atlas_detail_1to1.png",
+   "title": "1:1 atlas detail",
+   "description": "R-only fine rows and R+G hero composite at native atlas pixels",
+   "width": 1920,
+   "height": 1806
+  },
+  {
+   "file": "03_channel_split.png",
+   "title": "Channel split",
+   "description": "R fine rows and G hero equations shown independently with layout facts",
+   "width": 2000,
+   "height": 1280
+  },
+  {
+   "file": "04_title_lockup_preview.png",
+   "title": "Title lockup preview",
+   "description": "The 4K end-card alpha overlay gilded on a cinematic starfield, shown at 1920×1080 (exact film positions)",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "05_glyph_atlas_preview.png",
+   "title": "Glyph atlas preview",
+   "description": "8×8 glyph sheet gilded with cell coordinates, names and usage notes",
+   "width": 1600,
+   "height": 1790
+  },
+  {
+   "file": "06_codex_mock_preview.jpg",
+   "title": "Codex mock preview",
+   "description": "The real R+G atlas warped as a gilded scroll beside a procedural black sun — art-direction impression",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "07_title_specimen.png",
+   "title": "Title typography specimen",
+   "description": "Annotated 4K stacked title layout, opening micro-line and alpha asset index",
+   "width": 1920,
+   "height": 1100
+  }
+ ]
+}

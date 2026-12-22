@@ -1,0 +1,533 @@
+#version 300 es
+precision highp float;
+precision highp int;
+precision highp sampler2D;
+out vec4 outColor;
+
+// =============================================================================
+// THE LAST EQUATION — HDR scene pass
+// Raw WebGL2 / GLSL ES 3.00. No engine.
+//
+// Units: rs = 1. Black hole at origin. Accretion disk in y = 0. +Y up.
+// Null geodesics in Schwarzschild exterior:  x'' = -1.5 h^2 x / r^5, h = |x × v|.
+// Photon sphere r = 1.5; critical impact parameter b_c = 3*sqrt(3)/2 = 2.598076.
+// The codex membrane (a live heightfield z = H(x,y,t)) and the equatorial law
+// vortex are traced along the same lensed photon path as the disk and stars.
+// =============================================================================
+
+uniform vec2  uRes;
+uniform float uTime;
+uniform vec3  uCamPos;
+uniform vec3  uCamRight;
+uniform vec3  uCamUp;
+uniform vec3  uCamFwd;
+uniform float uTanHalf;
+uniform float uPixelAngle;
+uniform vec2  uJitter;
+uniform float uWeight;
+
+uniform float uCollapse;       // 0..1 codex tearing / funnel distortion
+uniform float uVortex;         // 0..1 equatorial spiral of equations
+uniform float uSheetAmount;    // 0..1 codex presence
+uniform float uSkyGain;
+
+uniform sampler2D uAtlas;
+uniform int   uAtlasMode;      // 0 = debug grayscale, 1 = RG (fine, hero)
+
+// scene tunables (allows live preview / QA without rebuilding)
+uniform float uDiskInner;
+uniform float uDiskOuter;
+uniform float uDiskBright;
+uniform float uDiskOpacity;
+uniform float uBeamExp;
+uniform float uDoppler;
+uniform float uTempFalloff;
+uniform float uOrbitSpeed;
+uniform float uSpiral;
+uniform float uCoronaGain;
+uniform float uRingGain;
+uniform float uStarGain;
+uniform float uSkyBand;
+uniform float uVortexGain;
+uniform float uSheetGain;
+
+const float PI  = 3.141592653589793;
+const float TAU = 6.283185307179586;
+const float BC  = 2.598076211353316;
+const float ESCAPE_R = 42.0;
+const float R_ESC = 42.0;
+#define MAX_STEPS 240
+
+// =============================================================================
+// Hashes / noises
+// =============================================================================
+float hash11(float p){ p = fract(p*0.1031); p *= p+33.33; p *= p+p; return fract(p); }
+float hash12(vec2 p){ vec3 p3 = fract(vec3(p.xyx)*0.1031); p3 += dot(p3,p3.yzx+33.33); return fract((p3.x+p3.y)*p3.z); }
+float hash13(vec3 p3){ p3 = fract(p3*0.1031); p3 += dot(p3,p3.zyx+31.32); return fract((p3.x+p3.y)*p3.z); }
+vec3 hash33(vec3 p3){ p3 = fract(p3*vec3(0.1031,0.1030,0.0973)); p3 += dot(p3,p3.yxz+33.33); return fract((p3.xxy+p3.yxx)*p3.zyx); }
+float hash21(vec2 p){ vec3 p3 = fract(vec3(p.xyx)*0.1031); p3 += dot(p3,p3.yzx+33.33); return fract((p3.x+p3.y)*p3.z); }
+vec2 hash22(vec2 p){ vec3 p3 = fract(vec3(p.xyx)*vec3(0.1031,0.1030,0.0973)); p3 += dot(p3,p3.yxz+33.33); return fract((p3.xx+p3.yz)*p3.zy); }
+vec3 hash32(vec2 p){ vec3 p3 = fract(vec3(p.xyx)*vec3(0.1031,0.1030,0.0973)); p3 += dot(p3,p3.yxz+33.33); return fract((p3.xxy+p3.yzz)*p3.zyx); }
+float hash31(vec3 p3){ p3 = fract(p3*0.1031); p3 += dot(p3,p3.zyx+31.32); return fract((p3.x+p3.y)*p3.z); }
+
+float noise2(vec2 p){
+  vec2 i=floor(p), f=fract(p); f=f*f*(3.0-2.0*f);
+  float a=hash12(i), b=hash12(i+vec2(1,0)), c=hash12(i+vec2(0,1)), d=hash12(i+vec2(1,1));
+  return mix(mix(a,b,f.x), mix(c,d,f.x), f.y);
+}
+float fbm2(vec2 p){
+  float s=0.0, a=0.5;
+  for(int i=0;i<4;i++){ s+=a*noise2(p); p=p*2.03+vec2(17.1,9.3); a*=0.5; }
+  return s/0.9375;
+}
+
+float cylNoise(vec2 p, float per){
+  vec2 i=floor(p), f=fract(p); f=f*f*(3.0-2.0*f);
+  float y0=mod(i.y,per), y1=mod(i.y+1.0,per);
+  float a=hash21(vec2(i.x,y0)), b=hash21(vec2(i.x+1.0,y0));
+  float c=hash21(vec2(i.x,y1)), d=hash21(vec2(i.x+1.0,y1));
+  return mix(mix(a,b,f.x), mix(c,d,f.x), f.y);
+}
+float fbmC(vec2 p, float per, int oct){
+  float s=0.0, amp=0.5, norm=0.0;
+  for(int i=0;i<oct;i++){
+    s += amp*cylNoise(p,per); norm += amp;
+    p = vec2(p.x*2.0+17.31, p.y*2.0); per*=2.0; amp*=0.5;
+  }
+  return s/norm;
+}
+float ridgedC(vec2 p, float per, int oct){
+  float s=0.0, amp=0.5, norm=0.0;
+  for(int i=0;i<oct;i++){
+    float v=cylNoise(p,per); v=1.0-abs(2.0*v-1.0);
+    s += amp*v*v; norm += amp;
+    p = vec2(p.x*2.0+9.71, p.y*2.0); per*=2.0; amp*=0.5;
+  }
+  return s/norm;
+}
+float vnoise3(vec3 p){
+  vec3 i=floor(p), f=fract(p); f=f*f*(3.0-2.0*f);
+  float n000=hash31(i), n100=hash31(i+vec3(1,0,0)), n010=hash31(i+vec3(0,1,0)), n110=hash31(i+vec3(1,1,0));
+  float n001=hash31(i+vec3(0,0,1)), n101=hash31(i+vec3(1,0,1)), n011=hash31(i+vec3(0,1,1)), n111=hash31(i+vec3(1,1,1));
+  return mix(mix(mix(n000,n100,f.x),mix(n010,n110,f.x),f.y), mix(mix(n001,n101,f.x),mix(n011,n111,f.x),f.y), f.z);
+}
+float fbm3(vec3 p, int oct){
+  float s=0.0, amp=0.5, norm=0.0;
+  for(int i=0;i<oct;i++){ s+=amp*vnoise3(p); norm+=amp; p=p*2.02+vec3(11.7,5.3,8.9); amp*=0.5; }
+  return s/norm;
+}
+
+// =============================================================================
+// Art-directed heat ramp: deep ember -> molten amber -> gold -> white hot -> blue-white
+// T ~ 0.25..1.9
+// =============================================================================
+vec3 heatRamp(float T){
+  vec3 c = vec3(0.30, 0.020, 0.002);
+  c = mix(c, vec3(0.86, 0.115, 0.010), smoothstep(0.16, 0.36, T));
+  c = mix(c, vec3(1.00, 0.320, 0.040), smoothstep(0.36, 0.54, T));
+  c = mix(c, vec3(1.00, 0.560, 0.145), smoothstep(0.54, 0.72, T));
+  c = mix(c, vec3(1.00, 0.770, 0.380), smoothstep(0.72, 0.90, T));
+  c = mix(c, vec3(1.00, 0.900, 0.700), smoothstep(0.90, 1.08, T));
+  c = mix(c, vec3(1.00, 0.960, 0.870), smoothstep(1.08, 1.26, T));
+  c = mix(c, vec3(0.82, 0.890, 1.000), smoothstep(1.26, 1.52, T));
+  c = mix(c, vec3(0.56, 0.750, 1.000), smoothstep(1.52, 1.90, T));
+  return c;
+}
+
+// =============================================================================
+// Sky: lensed procedural starfield + indigo galactic band. No stock sky.
+// =============================================================================
+vec2 cubeUV(vec3 d, out float face){
+  vec3 a=abs(d);
+  if(a.x>=a.y && a.x>=a.z){ face=d.x>0.0?0.0:1.0; return vec2(d.z,d.y)/a.x; }
+  else if(a.y>=a.z){ face=d.y>0.0?2.0:3.0; return vec2(d.x,d.z)/a.y; }
+  else { face=d.z>0.0?4.0:5.0; return vec2(d.x,d.y)/a.z; }
+}
+vec3 starLayer(vec3 dir, float scale, float seedOff, float density, float sigBase, float gain, float spikeAmt, float pxAng){
+  float face; vec2 uv=cubeUV(dir,face);
+  vec2 sp=uv*scale+0.5; vec2 cell=floor(sp);
+  vec3 rnd=hash32(cell+vec2(seedOff*37.0, face*53.0+seedOff*7.0));
+  if(rnd.x>density) return vec3(0.0);
+  vec2 jit=hash22(cell*1.37+vec2(seedOff*11.0+5.0, face*7.3));
+  vec2 starPos=cell+0.5+(jit-0.5)*0.62;
+  vec2 dpx=sp-starPos; vec2 da=dpx/scale; float ang=length(da);
+  float sig=max(sigBase*(0.65+0.9*rnd.y), pxAng*0.68);
+  float core=exp(-0.5*(ang*ang)/(sig*sig));
+  float halo=0.045*exp(-ang/(sig*3.0));
+  float spikes=0.0;
+  if(spikeAmt>0.0){
+    float sx=exp(-abs(da.x)/(sig*0.55))*exp(-abs(da.y)/(sig*5.5));
+    float sy=exp(-abs(da.y)/(sig*0.55))*exp(-abs(da.x)/(sig*5.5));
+    spikes=spikeAmt*(sx+sy);
+  }
+  float m=fract(rnd.x*13.71+rnd.y*7.37+rnd.z*3.13);
+  float bright=gain*(0.10+0.90*pow(m,4.0));
+  float tintMix=fract(rnd.z*5.37+rnd.y*2.17);
+  vec3 tint=mix(vec3(0.66,0.79,1.00), vec3(1.00,0.88,0.72), smoothstep(0.25,0.78,tintMix));
+  tint=mix(tint, vec3(1.0), 0.35*smoothstep(0.55,0.95,m));
+  return tint*bright*(core+halo+spikes);
+}
+vec3 skyColor(vec3 dir){
+  // dust-laced indigo galactic band, placed to cross the top-left negative space at hero
+  vec3 bn=normalize(vec3(0.60,0.69,0.40));
+  float lat=dot(dir,bn);
+  float band=exp(-0.5*(lat*lat)/(0.215*0.215));
+  float cl=fbm3(dir*3.1+vec3(2.7,8.1,4.4),4);
+  float cl2=fbm3(dir*7.4+vec3(9.1,1.3,3.3),3);
+  float dust=smoothstep(0.48,0.70,fbm3(dir*5.3+vec3(3.1,7.7,1.2),3));
+  float clouds=smoothstep(0.28,0.80,cl*0.72+cl2*0.28);
+  float dens=band*(0.18+0.95*clouds)*(1.0-0.78*dust);
+  vec3 indigo=vec3(0.030,0.046,0.094), teal=vec3(0.016,0.047,0.062), warm=vec3(0.075,0.048,0.030);
+  vec3 bandCol=mix(indigo,teal,smoothstep(0.25,0.8,cl2));
+  bandCol=mix(bandCol,warm,0.35*smoothstep(0.45,0.9,cl)*smoothstep(0.3,0.7,band));
+  vec3 col=bandCol*dens*uSkyBand*0.85;
+  col += vec3(0.005,0.008,0.014)*(0.4+0.6*fbm3(dir*1.6+3.0,2));
+  float ext=1.0-0.55*dust*band;
+  vec3 st=vec3(0.0);
+  st += starLayer(dir, 5.6, 1.0, 0.50, 0.0018, 24.0, 0.26, uPixelAngle);
+  st += starLayer(dir, 11.5, 2.0, 0.42, 0.0011, 7.0, 0.08, uPixelAngle);
+  st += starLayer(dir, 24.0, 3.0, 0.48, 0.00075, 1.9, 0.0, uPixelAngle);
+  st += starLayer(dir, 47.0, 4.0, 0.50, 0.00055, 0.60, 0.0, uPixelAngle);
+  col += st*uStarGain*ext;
+  return col*uSkyGain;
+}
+
+// =============================================================================
+// Accretion disk — called at each y = 0 plane crossing.
+// Turbulent ridged filaments, Keplerian shear, Doppler beaming, gravitational redshift.
+// =============================================================================
+float dens_helper(float clump, float streak, float gap){
+  return (0.3+0.7*streak)*(0.35+0.65*clump)*gap;
+}
+void addDisk(vec3 p, vec3 vp, float rCam, inout vec3 col, inout float trans){
+  float rr=length(p.xz);
+  float rIn=uDiskInner, rOut=uDiskOuter;
+  if(rr<rIn || rr>rOut) return;
+  float inner=smoothstep(rIn, rIn+0.20, rr);
+  float outer=1.0-smoothstep(rOut-3.0, rOut, rr);
+  float lr=log(rr);
+  float turn=atan(p.z,p.x)/TAU;
+  float om=sqrt(0.5/(rr*rr*rr));
+  float ws=turn + om*uTime*uOrbitSpeed/TAU + uSpiral*lr/TAU;
+
+  float u=lr*3.0, v=ws*5.0;
+  float w1=fbmC(vec2(u*0.75+3.1, v+0.7), 5.0, 3);
+  float w2=fbmC(vec2(u*1.45+7.7, v+2.5+w1*2.0), 5.0, 3);
+  float n1=fbmC(vec2(u*1.10+1.3+w1*1.4, v+w2*2.0), 5.0, 4);
+  float n2=fbmC(vec2(u*2.85+4.2+w2*0.9, v*2.0+w1*2.0), 10.0, 4);
+  float n3=fbmC(vec2(u*5.60+8.8+w1*1.2, v*3.0+1.7), 15.0, 3);
+  float lanes=fbmC(vec2(u*1.85+9.0, v+1.1+w2*1.7), 5.0, 3);
+
+  float ridgeA=pow(1.0-abs(2.0*n1-1.0), 2.3);
+  float ridgeB=pow(1.0-abs(2.0*n2-1.0), 2.0);
+  float clump=smoothstep(0.36,0.80,n1*0.62+n2*0.38);
+  float gap=smoothstep(0.30,0.60,lanes);
+  float fine=0.55+0.45*n3;
+
+  float rim=exp(-pow((rr-rIn-0.16)/0.34,2.0));
+  float rim2=exp(-pow((rr-rIn-1.20)/0.75,2.0));
+  float radialBand=0.55+0.45*smoothstep(0.25,0.85,fbmC(vec2(u*1.25+12.0,v*0.6+4.0),3.0,2));
+
+  vec3 ephi=normalize(cross(vec3(0.0,1.0,0.0), vec3(p.x,0.0,p.z)+vec3(1e-6,0.0,0.0)));
+  float beta=sqrt(0.5/rr)/sqrt(max(1.0-1.0/rr,0.02));
+  beta=min(beta,0.90);
+  float nphi=dot(-normalize(vp), ephi);
+  float gam=inversesqrt(1.0-beta*beta);
+  float delta=1.0/(gam*(1.0-beta*nphi));
+  float grav=sqrt(max(1.0-1.0/rr,0.01))/sqrt(max(1.0-1.0/rCam,0.01));
+  float g=mix(1.0, delta*grav, uDoppler);
+
+  float Tb=pow(rIn/rr, uTempFalloff)*(1.0+0.34*rim+0.12*rim2);
+  float Tobs=Tb*g;
+  vec3 c=heatRamp(Tobs);
+
+  float streak=ridgeA*0.85+ridgeB*0.70*(0.35+0.65*clump);
+  float emiss=(0.10+0.95*streak*fine)*(0.42+0.58*clump);
+  emiss*=mix(0.30,1.0,gap)*radialBand;
+  float env=pow(rIn/rr,1.38)*(1.0+1.25*rim+0.35*rim2)*inner*outer;
+  float lum=uDiskBright*2.3*env*emiss*pow(max(g,0.04),uBeamExp);
+  vec3 baseGlow=heatRamp(clamp(0.62*(0.55+0.45*g),0.0,1.2))*env*dens_helper(clump,streak,gap)*0.12;
+  vec3 radiance=c*lum+baseGlow*uDiskBright;
+
+  // cool-white accent on the approaching inner lip, warm ember on the receding side
+  float cool=pow(clamp((g-1.10)*2.2,0.0,1.0), 1.5)*(0.4+0.6*rim);
+  radiance += vec3(0.55,0.76,1.0)*lum*cool*vec3(0.8,0.95,1.1)*0.55;
+  radiance += vec3(1.0,0.36,0.07)*lum*0.14;
+
+  float alpha=clamp((0.18+0.85*streak*fine)*gap*inner*outer*uDiskOpacity*1.35,0.0,0.97);
+  col += trans*radiance;
+  trans *= (1.0-alpha);
+}
+
+// =============================================================================
+// Volumetric corona / disk atmosphere (never fills the shadow; removed for captured rays).
+// =============================================================================
+vec3 coronaAt(vec3 m, vec3 vm, float rCam){
+  float rc=length(m);
+  if(rc>26.0) return vec3(0.0);
+  float rr=length(m.xz);
+  float rrc=max(rr,1.8);
+  float H=0.16+0.050*rr;
+  float hz=exp(-(m.y*m.y)/(H*H));
+  float radial=smoothstep(uDiskInner*0.55, uDiskInner+0.2, rr)
+             * pow(uDiskInner/max(rr,uDiskInner),1.55)
+             * (1.0-smoothstep(uDiskOuter-3.0, uDiskOuter+2.0, rr));
+  float turn=atan(m.z,m.x)/TAU;
+  float om=sqrt(0.5/(rrc*rrc*rrc));
+  float ws=turn + om*uTime*uOrbitSpeed/TAU + uSpiral*log(rrc)/TAU;
+  float n=fbmC(vec2(log(rrc)*3.0+4.0, ws*4.0),4.0,2);
+  float dens=hz*radial*(0.30+0.95*n);
+  vec3 ephi=normalize(cross(vec3(0.0,1.0,0.0), vec3(m.x,0.0,m.z)+vec3(1e-6,0.0,0.0)));
+  float beta=min(sqrt(0.5/rrc)/sqrt(max(1.0-1.0/rrc,0.03)),0.85);
+  float nphi=dot(-normalize(vm),ephi);
+  float gam=inversesqrt(1.0-beta*beta);
+  float delta=1.0/(gam*(1.0-beta*nphi));
+  float grav=sqrt(max(1.0-1.0/rrc,0.02))/sqrt(max(1.0-1.0/rCam,0.01));
+  float g=mix(1.0,delta*grav,uDoppler);
+  vec3 cAtm=heatRamp(clamp(0.58*g+0.14,0.0,1.5));
+  return cAtm*dens*1.3*pow(max(g,0.1),2.0);
+}
+
+// =============================================================================
+// The Codex — a living gilded membrane z = H(x,y,t).
+// =============================================================================
+float sheetXMin(float y){
+  // boundary sweeps up-right, hugging the shadow at disk height and clearing the top-left sky
+  // below the disk plane the page recedes right, uncovering the lower-left starfield and keeping
+  // the accretion fire unobstructed.
+  return 0.92 + 6.3*smoothstep(0.2,5.4,y) + 3.5*smoothstep(5.4,8.6,y)
+       + 4.4*smoothstep(-0.4,-7.2,y) + 0.09*sin(y*1.1+0.7);
+}
+float sheetH(vec2 p, float t){
+  float x=p.x, y=p.y;
+  float z=0.30*x + 0.19*y - 0.80;
+  z += 0.64*sin(0.38*x+0.17*y-0.20*t) + 0.27*sin(0.77*y-0.30*x+0.14*t);
+  z += 0.16*sin(1.45*x+0.85*y+0.30*t)*smoothstep(0.0,6.0,x);
+  z += 1.55*smoothstep(5.0,10.5,y)*(0.62+0.38*sin(0.30*x+0.25*t+1.0));
+  z += 0.55*smoothstep(8.0,16.0,x)*(0.6+0.4*sin(0.5*y-0.2*t));
+  float rr=length(vec2(x-1.35,y-0.40));
+  z -= 2.25*exp(-rr*rr/12.0)*(0.85+0.15*sin(rr*1.2-0.8*t));
+  float ang=atan(y-0.5,x-1.2);
+  z += 0.30*sin(3.0*ang-0.85*log(max(rr,0.4))+0.35*t)*smoothstep(10.0,2.0,rr);
+  z += uCollapse*0.65*sin(2.1*ang-1.2*log(max(rr,0.3))+0.8*t)*exp(-rr*0.14);
+  return z;
+}
+vec3 sheetNormal(vec2 p, float t){
+  float e=0.035;
+  float hx=(sheetH(p+vec2(e,0.0),t)-sheetH(p-vec2(e,0.0),t))/(2.0*e);
+  float hy=(sheetH(p+vec2(0.0,e),t)-sheetH(p-vec2(0.0,e),t))/(2.0*e);
+  return normalize(vec3(-hx,-hy,1.0));
+}
+vec2 sheetUV(vec3 p, float t, out float edge){
+  float x=p.x, y=p.y;
+  float dx=x-sheetXMin(y);
+  edge=dx;
+  float flow=(0.020+0.011*uCollapse)*t;
+  float acc=exp(-max(dx,0.0)*0.30);
+  flow += 0.070*acc*smoothstep(3.0,11.5,t);
+  float u=(x+3.0)/22.0 - flow;
+  float v=(y+10.5)/22.0;
+  u += 0.0035*sin(y*1.3+t*0.7) + 0.0018*sin(x*2.1-t*0.4);
+  v += 0.0035*sin(x*0.9+0.3*t);
+  return vec2(u,v);
+}
+float sheetMask(vec3 p, float t, out float edge){
+  float x=p.x, y=p.y;
+  float xmin=sheetXMin(y);
+  edge=x-xmin;
+  if(edge<0.0 || y>11.4 || y<-10.5 || x>18.7) return 0.0;
+  float e1=smoothstep(0.0,0.55,edge);
+  float e2=smoothstep(0.0,0.8,11.4-y);
+  float e3=smoothstep(0.0,0.8,y+10.5);
+  float er=1.0-smoothstep(17.9,18.7,x);
+  float r=length(p);
+  float rm=smoothstep(1.85,3.35,r);
+  float tearN=fbm2(vec2(x*0.78+5.0, y*0.54-t*0.24));
+  float tearN2=fbm2(vec2(x*2.15-t*0.55, y*1.65+2.0));
+  float prox=exp(-max(edge,0.0)*0.26);
+  // ragged, ink-like fingers eating in from the left boundary
+  float rag=fbm2(vec2(y*2.3+t*0.12, 7.3+0.4*t));
+  float edgeCut=0.55*rag-0.12 + 0.35*prox*tearN;
+  e1=smoothstep(0.0,0.55,edge+edgeCut*0.62);
+  float tg=mix(0.26,0.62,uCollapse)*(0.32+0.68*prox);
+  float hole=smoothstep(tg,tg+0.17,tearN*0.68+tearN2*0.32);
+  float tearAmt=mix(0.10,0.93,uCollapse)+0.30*prox;
+  float mask=e1*e2*e3*er*rm*mix(1.0,hole,clamp(tearAmt,0.0,1.0));
+  return mask;
+}
+vec4 sheetShade(vec3 p, vec3 ray, float t, float mask, float edge){
+  vec2 uv=sheetUV(p,t,edge);
+  vec2 at=texture(uAtlas,uv).rg;
+  vec2 soft=textureLod(uAtlas,uv,3.2).rg;
+  float fine=at.r, hero=at.g;
+  if(uAtlasMode==0){ fine=at.r; hero=at.r*0.25; }
+  vec3 N=sheetNormal(p.xy,t);
+  vec3 V=normalize(uCamPos-p);
+  float side=dot(N,V);
+  if(side<0.0){ N=-N; side=-side; }
+  float ndv=clamp(side,0.0,1.0);
+  vec3 Lw=normalize(vec3(0.6,0.25,0.0)-p);
+  float rw=length(vec3(0.6,0.25,0.0)-p);
+  float aw=26.0/(4.0+rw*rw);
+  vec3 Lc=normalize(vec3(-4.0,9.0,9.0)-p);
+  float dw=clamp(dot(N,Lw)*0.78+0.22,0.0,1.0)*aw;
+  float dc=clamp(dot(N,Lc),0.0,1.0);
+  vec3 warm=vec3(1.0,0.46,0.15);
+  vec3 cool=vec3(0.28,0.56,1.0);
+  vec3 Hw=normalize(Lw+V);
+  float spec=pow(clamp(dot(N,Hw),0.0,1.0), 38.0);
+  float sheen=pow(clamp(dot(N,Hw),0.0,1.0), 7.0);
+  float fres=pow(1.0-ndv,3.5);
+  float boundary=exp(-max(edge,0.0)*1.7);
+  // moving cold key-light sweep across the page during reveal/descent
+  float sweepPos=mix(17.0, 2.0, smoothstep(2.1, 7.4, t));
+  float sweep=exp(-pow((p.x - sweepPos + 0.35*p.y)/2.4, 2.0));
+  float lit=0.22+1.0*dw+0.22*dc+0.28*sweep;
+  vec3 emit=vec3(0.0);
+  emit += fine*vec3(1.0,0.54,0.16)*(0.30+2.3*dw+spec*3.0)*1.55;
+  emit += fine*vec3(1.0,0.80,0.44)*spec*1.6;
+  emit += fine*cool*sweep*0.48;
+  emit += hero*vec3(1.0,0.80,0.50)*(0.65+2.3*dw+spec*4.0)*2.8;
+  emit += hero*cool*sweep*0.7;
+  emit += soft.r*vec3(1.0,0.40,0.11)*0.28 + soft.g*vec3(1.0,0.62,0.26)*0.42;
+  vec3 base=vec3(0.010,0.007,0.006);
+  emit += base*lit*(0.7+0.9*sheen);
+  vec3 rimCol=mix(vec3(1.0,0.42,0.13), vec3(0.32,0.62,1.0), clamp(0.42+0.55*N.y,0.0,1.0));
+  emit += rimCol*(fres*0.44+boundary*(0.35+0.65*fres)*0.58)*(0.55+0.45*smoothstep(-0.2,0.8,N.y));
+  emit += vec3(1.0,0.40,0.10)*boundary*exp(-max(edge,0.0)*0.3)*0.50;
+  // fine golden sparks on high-curvature ridges
+  emit += vec3(1.0,0.66,0.28)*pow(spec,2.0)*smoothstep(0.25,0.9,sin(p.x*4.7+p.y*2.3+t*0.9)*0.5+0.5)*0.9;
+  float alpha=clamp(0.972+0.028*max(fine,hero)+0.01*fres,0.0,1.0);
+  return vec4(emit,alpha);
+}
+
+// =============================================================================
+// Equatorial law vortex — spiral arms of gilded equations orbiting the black sun.
+// =============================================================================
+vec4 lawVortex(vec3 p, float t){
+  float r=length(p.xz);
+  if(r<6.5 || r>15.2) return vec4(0.0);
+  float phi=atan(p.z,p.x);
+  float s=phi + 2.20*log(r/6.5) + 0.085*t;
+  float armW=TAU/3.0;
+  float k=floor(s/armW);
+  float a=s-k*armW-armW*0.5;
+  float wAng=2.15/r + 0.055;
+  float an=a/wAng;
+  if(abs(an)>1.16) return vec4(0.0);
+  float rf=smoothstep(6.8,8.2,r)*(1.0-smoothstep(12.4,15.2,r));
+  float band=smoothstep(1.16,0.72,abs(an));
+  float tear=fbm2(vec2(s*2.2-0.55*t, r*0.78+2.0));
+  band*=smoothstep(0.26,0.50, tear*0.58+(1.0-abs(an))*0.56+0.06);
+  float u=0.115*t + 0.42*k + 0.52*phi/TAU*3.0 + 2.05*log(r/6.5) + 0.22*an;
+  float v=0.020 + 0.310*(0.5+0.5*an) + 0.330*mod(k,3.0);
+  vec2 at=texture(uAtlas,vec2(u,v)).rg;
+  vec2 soft=textureLod(uAtlas,vec2(u,v),3.4).rg;
+  vec3 c=at.r*vec3(1.0,0.60,0.22)*2.5 + at.g*vec3(1.0,0.84,0.58)*3.4 + soft.r*vec3(1.0,0.40,0.12)*0.30 + soft.g*vec3(1.0,0.60,0.25)*0.35;
+  c += vec3(1.0,0.55,0.20)*pow(max(1.0-abs(an),0.0),10.0)*0.10;
+  float a2=clamp(band*rf*0.95,0.0,0.95);
+  return vec4(c,a2);
+}
+
+// =============================================================================
+// Geodesic integration
+// =============================================================================
+vec3 accel(vec3 p, float h2){ float r2=dot(p,p); float r=sqrt(r2); return -1.5*h2*p/(r2*r2*r); }
+
+void main(){
+  vec2 frag=gl_FragCoord.xy + uJitter;
+  vec2 p2=(frag*2.0-uRes)/uRes.y;
+  vec3 dir=normalize(uCamFwd+p2.x*uTanHalf*uCamRight+p2.y*uTanHalf*uCamUp);
+  vec3 pos=uCamPos, vel=dir;
+  float rCam=length(pos);
+  float h2=dot(cross(pos,vel),cross(pos,vel));
+  vec3 col=vec3(0.0), volAccum=vec3(0.0);
+  float trans=1.0;
+  bool captured=false, escaped=false;
+  float sheetHit=0.0;
+  float prevF=1e9; bool prevFok=false;
+  vec3 prevPos=pos;
+
+  for(int i=0;i<MAX_STEPS;i++){
+    float r=length(pos);
+    if(r<1.005){ captured=true; break; }
+    if(r>R_ESC && dot(pos,vel)>0.0){ escaped=true; break; }
+    float dt=clamp(0.055*(r-0.52), 0.022, 0.47);
+    if(r<3.5) dt*=0.86;
+    if(abs(pos.y)<0.6 && r<20.0) dt=min(dt,0.22);
+
+    // RK4 for the null geodesic
+    vec3 k1x=vel, k1v=accel(pos,h2);
+    vec3 k2x=vel+0.5*dt*k1v, k2v=accel(pos+0.5*dt*k1x,h2);
+    vec3 k3x=vel+0.5*dt*k2v, k3v=accel(pos+0.5*dt*k2x,h2);
+    vec3 k4x=vel+dt*k3v, k4v=accel(pos+dt*k3x,h2);
+    vec3 npos=pos+dt*(k1x+2.0*k2x+2.0*k3x+k4x)/6.0;
+    vec3 nvel=vel+dt*(k1v+2.0*k2v+2.0*k3v+k4v)/6.0;
+
+    // volumetric corona (kept separate so it can be removed for captured rays / over the codex)
+    vec3 mp=0.5*(pos+npos);
+    if(length(mp)<26.0){
+      vec3 em=coronaAt(mp, 0.5*(vel+nvel), rCam);
+      float dts=dt*uCoronaGain;
+      col += trans*em*dts;
+      volAccum += trans*em*dts;
+    }
+
+    // disk plane crossing
+    if(pos.y*npos.y<0.0){
+      float f=pos.y/(pos.y-npos.y);
+      vec3 ip=mix(pos,npos,f);
+      vec3 iv=normalize(mix(vel,nvel,f));
+      addDisk(ip, iv, rCam, col, trans);
+      if(trans>0.01 && uVortex>0.0){
+        vec4 vc=lawVortex(ip,uTime);
+        col += trans*vc.rgb*vc.a*uVortex*uVortexGain;
+        trans *= 1.0-vc.a*uVortex*0.62;
+      }
+    }
+
+    // codex membrane crossing (heightfield sign test along the bent photon path)
+    if(trans>0.008 && npos.z<12.5 && npos.z>-10.0 && npos.y<13.0 && npos.y>-11.5 && npos.x>-4.5 && npos.x<19.5){
+      float f1=npos.z-sheetH(npos.xy,uTime);
+      if(prevFok && prevF*f1<0.0){
+        float lo=0.0, hi=1.0;
+        float flo=prevF;
+        for(int k=0;k<6;k++){
+          float mid=0.5*(lo+hi);
+          vec3 pp=mix(prevPos,npos,mid);
+          float fm=pp.z-sheetH(pp.xy,uTime);
+          if(flo*fm<=0.0) hi=mid; else { lo=mid; flo=fm; }
+        }
+        vec3 ip=mix(prevPos,npos,0.5*(lo+hi));
+        float ed; float sm=sheetMask(ip,uTime,ed);
+        if(sm>0.002){
+          vec4 sc=sheetShade(ip,vel,uTime,sm,ed);
+          float amt=sm*uSheetAmount;
+          col += trans*sc.rgb*amt*uSheetGain;
+          trans *= 1.0-clamp(sc.a*amt,0.0,0.985);
+          sheetHit=max(sheetHit,amt);
+        }
+      }
+      prevF=f1; prevFok=true;
+    } else { prevFok=false; }
+
+    prevPos=npos; pos=npos; vel=nvel;
+    if(trans<0.006){ break; }
+  }
+
+  if(!captured){
+    vec3 d=normalize(vel);
+    if(escaped || length(pos)>8.0) col += trans*skyColor(d);
+  }
+  // Keep the shadow black: corona and faint atmosphere are only integrated for escaping photons,
+  // and the codex haze never wipes across the vellum page.
+  if(captured || sheetHit>0.5) col=max(col-volAccum,0.0);
+
+  // Crisp photon ring around the critical impact parameter (with a warm halo).
+  float bimp=sqrt(h2);
+  float ring=exp(-pow((bimp-BC)/0.048,2.0));
+  float halo=exp(-pow((bimp-BC)/0.175,2.0));
+  col += trans*uRingGain*(ring*vec3(1.0,0.68,0.34)*3.2 + halo*vec3(1.0,0.32,0.08)*0.55);
+
+  outColor=vec4(max(col,0.0)*uWeight, uWeight);
+}
